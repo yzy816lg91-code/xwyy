@@ -212,6 +212,12 @@
     });
   }
 
+  function refresh() {
+    fillCities($("from-city"), $("from-city").value || "beijing");
+    fillCities($("to-city"), $("to-city").value || "chengdu");
+    renderHistory();
+  }
+
   function init() {
     fillCities($("from-city"), "beijing");
     fillCities($("to-city"), "chengdu");
@@ -222,5 +228,5 @@
     renderHistory();
   }
 
-  App.planner = { init: init, render: render };
+  App.planner = { init: init, render: render, refresh: refresh };
 })();

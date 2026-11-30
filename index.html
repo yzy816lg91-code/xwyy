@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>寻味云游 · 吃喝玩乐推荐与云游四方</title>
   <meta name="description" content="聚合高德扫街榜、美团必吃榜等榜单的吃喝玩乐推荐，智能攻略生成，以及博物馆云游系列。" />
-  <link rel="stylesheet" href="css/main.css?v=20261130i" />
+  <link rel="stylesheet" href="css/main.css?v=20261201a" />
   <link rel="stylesheet" href="css/print.css" media="print" />
 </head>
 <body>
@@ -15,13 +15,13 @@
         <span class="brand-mark">寻</span>
         <span class="brand-text">寻味云游<small>吃喝玩乐 · 云游四方</small></span>
       </a>
-      <nav class="tabs" id="tabs">
+      <nav class="tabs" id="tabs" aria-label="主导航">
         <a href="#home" class="tab" data-view="home">首页</a>
         <a href="#city" class="tab" data-view="city">城市推荐</a>
         <a href="#planner" class="tab" data-view="planner">攻略生成</a>
         <a href="#cloud" class="tab" data-view="cloud">云游系列</a>
       </nav>
-      <button class="icon-btn" id="settings-btn" title="大模型设置" aria-label="大模型设置">⚙</button>
+      <button type="button" class="icon-btn" id="settings-btn" title="大模型设置" aria-label="大模型设置" aria-haspopup="dialog" aria-controls="llm-modal">⚙</button>
     </div>
   </header>
 
@@ -70,7 +70,7 @@
           <span class="crumb-cur" id="crumb-prov"></span>
         </div>
         <div class="map-stage" id="map-stage">
-          <svg id="china-svg" class="china-svg" role="img" aria-label="中国地图，点击省份选择城市"></svg>
+          <svg id="china-svg" class="china-svg" role="group" aria-label="中国地图选城，可使用 Tab 键切换省份，按回车键确认"></svg>
           <div class="map-tip" id="map-tip" hidden></div>
         </div>
         <div class="province-panel" id="province-panel" hidden>
@@ -87,18 +87,18 @@
     <section class="view" id="view-city" hidden>
       <div class="search-bar">
         <div class="search-row">
-          <input type="search" id="city-search" placeholder="搜索全国 338 城，如 成都 / 蓉城 / cd" autocomplete="off" />
+          <input type="search" id="city-search" aria-label="搜索城市" placeholder="搜索全国 338 城，如 成都 / 蓉城 / cd" autocomplete="off" />
           <select id="province-filter" aria-label="按省份筛选城市"></select>
         </div>
-        <div class="city-chips" id="city-chips"></div>
+        <div class="city-chips" id="city-chips" role="group" aria-label="城市快捷选择"></div>
       </div>
       <div class="pref-bar">
         <span class="pref-label">偏好</span>
-        <div class="city-chips" id="city-pref"></div>
+        <div class="city-chips" id="city-pref" role="group" aria-label="旅行偏好"></div>
         <span class="pref-hint muted" id="pref-hint"></span>
       </div>
       <div class="city-hero" id="city-hero" hidden></div>
-      <div class="filters" id="city-filters" hidden>
+      <div class="filters" id="city-filters" role="group" aria-label="推荐筛选" hidden>
         <label>分类
           <select id="filter-category">
             <option value="all">全部</option>
@@ -127,7 +127,7 @@
           </select>
         </label>
         <label class="fav-filter"><input type="checkbox" id="filter-fav" /> 仅看感兴趣</label>
-        <span class="result-count" id="result-count"></span>
+        <span class="result-count" id="result-count" role="status" aria-live="polite"></span>
       </div>
       <div class="card-grid" id="city-results"></div>
 
@@ -183,7 +183,7 @@
           </label>
           <button type="submit" class="btn-primary" id="generate-btn">生成攻略</button>
         </form>
-        <div class="planner-status" id="planner-status" hidden></div>
+        <div class="planner-status" id="planner-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
       </div>
       <div id="itinerary-result"></div>
       <div class="history-panel" id="planner-history" hidden>
@@ -200,12 +200,12 @@
           <p class="muted">聚合博物馆与私立美术馆云端展览。热度为动态权重：基础热度 + 近期点击（随时间衰减），新展上线 90 天内额外加成。</p>
           <p class="muted cloud-tip">点击「开始云游」将在新标签页打开官方云游网页，本页面保留，游览后可随时切换返回。</p>
         </div>
-        <div class="segmented" id="cloud-sort">
-          <button class="seg-btn" data-sort="date">按发布时间</button>
-          <button class="seg-btn" data-sort="pop">按受欢迎程度</button>
+        <div class="segmented" id="cloud-sort" role="group" aria-label="云游排序方式">
+          <button type="button" class="seg-btn" data-sort="date">按发布时间</button>
+          <button type="button" class="seg-btn" data-sort="pop">按受欢迎程度</button>
         </div>
       </div>
-      <div class="city-chips cloud-type" id="cloud-type"></div>
+      <div class="city-chips cloud-type" id="cloud-type" role="group" aria-label="云游场馆类型"></div>
       <div class="card-grid cloud-grid" id="cloud-grid"></div>
     </section>
 
@@ -240,7 +240,7 @@
         <label>模型<input type="text" id="llm-model" placeholder="deepseek-chat" /></label>
         <div class="llm-test-row">
           <button type="button" class="btn-ghost" id="llm-test">测试连接</button>
-          <span id="llm-test-status"></span>
+          <span id="llm-test-status" role="status" aria-live="polite"></span>
         </div>
         <hr class="muted" />
         <h4 class="settings-sub">数据源</h4>
@@ -248,7 +248,7 @@
         <label>远程数据根目录<input type="text" id="remote-base" placeholder="留空默认 data/；或 https://cdn.example.com/xwyy/" /></label>
         <div class="llm-test-row">
           <button type="button" class="btn-ghost" id="remote-test">测试源头</button>
-          <span id="remote-test-status"></span>
+          <span id="remote-test-status" role="status" aria-live="polite"></span>
         </div>
       </div>
       <div class="modal-foot">
@@ -258,7 +258,7 @@
     </div>
   </div>
 
-  <div class="toast" id="toast" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
 
   <footer class="site-footer">
     <p>榜单信息为编辑整理，出行前请以各平台官方榜单为准。云游热度含本机累计口径。</p>
@@ -275,7 +275,7 @@
 
   <!-- 站点配置：remoteBase 指向 GitHub 上的 data 目录即可实现内容热更新；留空则使用本站 data/ -->
   <script>
-    window.XWYY_CONFIG = { remoteBase: "" };
+    window.XWYY_CONFIG = { remoteBase: "https://cdn.jsdelivr.net/gh/yzy816lg91-code/xwyy@main/data/" };
   </script>
   <script defer src="js/data/cities.js?v=20261130i"></script>
   <script defer src="js/data/pois.js?v=20261130i"></script>
@@ -299,5 +299,24 @@
   <script defer src="js/modules/home.js?v=20261130i"></script>
   <script defer src="js/modules/admin.js?v=20261130i"></script>
   <script defer src="js/app.js?v=20261130i"></script>
+  <script>
+    /* 动态视图图片统一使用异步解码；未声明加载策略的图片均为非首屏内容。 */
+    (function () {
+      function optimizeImages(root) {
+        if (root.nodeType !== 1) return;
+        var images = root.tagName === "IMG" ? [root] : root.querySelectorAll("img");
+        images.forEach(function (img) {
+          if (!img.hasAttribute("decoding")) img.setAttribute("decoding", "async");
+          if (!img.hasAttribute("loading")) img.setAttribute("loading", "lazy");
+        });
+      }
+      optimizeImages(document.documentElement);
+      new MutationObserver(function (records) {
+        records.forEach(function (record) {
+          record.addedNodes.forEach(optimizeImages);
+        });
+      }).observe(document.documentElement, { childList: true, subtree: true });
+    })();
+  </script>
 </body>
 </html>

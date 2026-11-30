@@ -348,6 +348,19 @@
     renderResults();
   }
 
+  function refresh() {
+    var selected = cityById(state.cityId);
+    if (state.cityId && !selected) {
+      state.cityId = null; state.province = "";
+      document.getElementById("city-search").value = "";
+    }
+    fillProvinces();
+    renderChips();
+    renderPrefChips();
+    if (selected) renderHero(selected);
+    renderResults();
+  }
+
   App.city = {
     init: function () {
       state.pref = App.store.getPrefs().cityPref || "balanced";
@@ -377,6 +390,7 @@
       document.getElementById("filter-fav").addEventListener("change", function () { state.favOnly = this.checked; renderResults(); });
       renderResults();
     },
-    selectCity: selectCity
+    selectCity: selectCity,
+    refresh: refresh
   };
 })();

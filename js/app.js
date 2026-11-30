@@ -4,6 +4,8 @@
   var VIEWS = ["home", "city", "planner", "cloud", "admin"];
   var toastTimer;
   var dataReady = false;
+  var loadedVersion = null;
+  var updateCheckInFlight = false;
 
   App.toast = function (msg) {
     var t = document.getElementById("toast");
@@ -174,6 +176,53 @@
   }
   App.renderFooter = renderFooter;
 
+  /* 自动更新：仅接受更高版本，避免 jsDelivr 主分支缓存导致重复刷新或版本回退。 */
+  function isNewerVersion(next, current) {
+    if (!next) return false;
+    if (!current) return true;
+    var a = String(next).match(/\d+/g) || [];
+    var b = String(current).match(/\d+/g) || [];
+    for (var i = 0; i < Math.max(a.length, b.length); i++) {
+      var diff = (parseInt(a[i], 10) || 0) - (parseInt(b[i], 10) || 0);
+      if (diff) return diff > 0;
+    }
+    return false;
+  }
+  function refreshDataViews() {
+    if (App.city && App.city.refresh) App.city.refresh();
+    if (App.planner && App.planner.refresh) App.planner.refresh();
+    if (App.cloud) App.cloud.render();
+    if (currentView() === "home" && App.home) App.home.onShow();
+    renderFooter();
+  }
+  function checkForUpdates() {
+    if (location.protocol === "file:" || updateCheckInFlight) return;
+    updateCheckInFlight = true;
+    var base = App.loader.getRemoteBase().replace(/\/+$/, "");
+    var url = (base ? base + "/" : "") + "version.json?t=" + Date.now();
+    App.loader.fetchRaw(url, 10000).then(function (remote) {
+      var next = remote && remote.version;
+      if (!isNewerVersion(next, loadedVersion)) return null;
+      return App.loader.load({ timestamp: Date.now() }).then(function () {
+        var errors = window.DATA._fetchErrors || {};
+        var failed = Object.keys(errors).some(function (k) { return !!errors[k]; });
+        if (failed || !window.DATA.version || window.DATA.version.version !== next) return;
+        loadedVersion = next;
+        refreshDataViews();
+        App.toast("内容已更新到 v" + next);
+      });
+    }).catch(function () { /* 网络或数据失败时保持现状并静默 */ }).finally(function () {
+      updateCheckInFlight = false;
+    });
+  }
+  function startAutoUpdate() {
+    if (location.protocol === "file:") return;
+    setInterval(checkForUpdates, 5 * 60 * 1000);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) checkForUpdates();
+    });
+  }
+
   function init() {
     window.addEventListener("hashchange", function () { showView(currentView()); });
 
@@ -201,6 +250,7 @@
     // 数据载入
     App.loader.load().then(function () {
       dataReady = true;
+      loadedVersion = window.DATA.version && window.DATA.version.version;
       if (App.city) App.city.init();
       if (App.planner) App.planner.init();
       if (App.cloud) App.cloud.init();
@@ -208,6 +258,7 @@
       if (App.admin) App.admin.init();
       showView(currentView());
       renderFooter();
+      startAutoUpdate();
     });
   }
 

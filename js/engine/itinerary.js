@@ -46,15 +46,16 @@
   /* 交通 lookup：城市对矩阵 → 目的地 schedules（from 匹配）→ fallback。
      schedule 转为统一 option 结构（含车次/航班号与参考时刻）。 */
   function lookupTransport(fromId, toId) {
+    var data = window.DATA.transport || {};
     var key = [fromId, toId].sort().join("|");
-    var mapped = window.DATA.transport.map[key];
+    var mapped = (data.map || {})[key];
     if (mapped && mapped.length) return mapped;
     var sc = (window.DATA.schedules || []).filter(function (s) { return s.cityId === toId && s.from === fromId; });
     if (sc.length) return sc.map(function (s) {
       return { mode: s.mode, no: s.no, depart: s.depart, arrive: s.arrive, station: s.station,
         duration: s.duration, cost: s.cost, note: "参考班次，以 12306 / 航司实时为准" };
     });
-    return window.DATA.transport.fallback;
+    return data.fallback || [];
   }
 
   /* 班次时刻解析：把 "07:00" / "约7.7小时" / "约3小时10分" 统一折算成分钟，
@@ -96,6 +97,7 @@
   }
 
   function pickFood(pool, used, areaId, mode, avoidId) {
+    if (!pool.length) return null;
     var base = avoidId ? pool.filter(function (p) { return p.id !== avoidId; }) : pool;
     if (!base.length) base = pool; /* 同一天不吃两顿同一家（池太小则放开） */
     var avail = base.filter(function (p) { return !used[p.id]; });
@@ -110,6 +112,7 @@
         var cityWide = avail.filter(function (p) { return p.slot !== "morning"; });
         if (!cityWide.length) cityWide = base.filter(function (p) { return p.slot !== "morning"; }); // 正餐池耗尽时允许复选正餐
         if (cityWide.length) cand = cityWide;
+        else return null;
       }
     }
     if (mode === "breakfast") {
@@ -125,6 +128,7 @@
     used[cand[0].id] = true; return cand[0];
   }
   function pickDrink(pool, used, areaId) {
+    if (!pool.length) return null;
     var avail = pool.filter(function (p) { return !used[p.id]; });
     if (!avail.length) avail = pool.slice();
     var inArea = avail.filter(function (p) { return p.area === areaId; });
@@ -258,9 +262,9 @@
       var area = d.areaId || (d.sights[0] && d.sights[0].area) || (d.fullDay && d.fullDay.area) || city.areas[0].id;
       var isFirst = idx === 0, isLast = idx === days - 1;
       var keepEvening = !isLast || transport.sameCity; // 返程日不排晚餐/夜游，保证返程缓冲
-      var earlyReturn = isLast && !transport.sameCity && travel.dur > 5 * 60; // 长途返程：当日只留早餐再出发
+      var earlyReturn = isLast && !transport.sameCity && travel && travel.dur > 5 * 60; // 长途返程：当日只留早餐再出发
       var acts = [];
-      if (isFirst && !transport.sameCity) {
+      if (isFirst && !transport.sameCity && travel) {
         acts.push(transportAct(from.name + " → " + city.name, from.hub + " → " + city.hub,
           travelLabel(travelOpt), travel.dep, travel.dur));
       }
@@ -312,7 +316,7 @@
           else { var nd = pickDrink(drinks, usedDrink, area); if (nd) acts.push(act(19 * 60 + 30, 60, function (s, e) { return mealItem(nd, "night", s, e - s, city, "夜饮 · " + nd.signature.join("、")); }, function (s) { return s >= 21 * 60 + 30; })); }
         }
       }
-      if (isLast && !transport.sameCity) {
+      if (isLast && !transport.sameCity && travel) {
         acts.push(transportAct(city.name + " → " + from.name + "（返程）", city.hub + " → " + from.hub,
           travelLabel(travelOpt, true), earlyReturn ? 9 * 60 : 15 * 60, travel.dur));
       }
