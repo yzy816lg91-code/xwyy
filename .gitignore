@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.trae-html-share-packages/
+
+# 本地部署包与临时文件
+*.zip
+.tmp_*/
+*.log
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

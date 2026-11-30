@@ -1,0 +1,303 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>寻味云游 · 吃喝玩乐推荐与云游四方</title>
+  <meta name="description" content="聚合高德扫街榜、美团必吃榜等榜单的吃喝玩乐推荐，智能攻略生成，以及博物馆云游系列。" />
+  <link rel="stylesheet" href="css/main.css?v=20261130i" />
+  <link rel="stylesheet" href="css/print.css" media="print" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">寻</span>
+        <span class="brand-text">寻味云游<small>吃喝玩乐 · 云游四方</small></span>
+      </a>
+      <nav class="tabs" id="tabs">
+        <a href="#home" class="tab" data-view="home">首页</a>
+        <a href="#city" class="tab" data-view="city">城市推荐</a>
+        <a href="#planner" class="tab" data-view="planner">攻略生成</a>
+        <a href="#cloud" class="tab" data-view="cloud">云游系列</a>
+      </nav>
+      <button class="icon-btn" id="settings-btn" title="大模型设置" aria-label="大模型设置">⚙</button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <!-- 首页入口 -->
+    <section class="view" id="view-home" hidden>
+      <div class="home-hero">
+        <svg class="hero-map" id="hero-map" aria-hidden="true"></svg>
+        <div class="home-hero-inner">
+          <div class="home-title">
+            <h1>寻味云游</h1>
+            <p class="home-slogan">一图览中华 · 寻味千万城 · 云游博览间</p>
+          </div>
+          <div class="home-modules">
+            <button type="button" class="module-card module-travel" id="module-travel">
+              <span class="module-ico" aria-hidden="true">🧭</span>
+              <span class="module-body">
+                <span class="module-name">寻味 · 旅行攻略</span>
+                <span class="module-desc">逛吃逛喝，一城一味。在下方地图选省 → 选城 → 看攻略</span>
+              </span>
+              <span class="module-go">开始寻味 →</span>
+            </button>
+            <button type="button" class="module-card module-cloud" id="module-cloud">
+              <span class="module-ico" aria-hidden="true">🏛️</span>
+              <span class="module-body">
+                <span class="module-name">云游 · 博览系列</span>
+                <span class="module-desc">足不出户，云端漫游博物馆与美术馆</span>
+              </span>
+              <span class="module-go">开始云游 →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-panel" id="map-panel">
+        <div class="map-head">
+          <div class="map-head-text">
+            <h2>地图选城 · 开启旅行攻略</h2>
+            <p class="muted">点击省 / 直辖市 / 自治区，查看下辖城市，再点城市进入攻略。</p>
+          </div>
+          <button type="button" class="btn-ghost btn-sm" id="map-reset" hidden>← 返回全国</button>
+        </div>
+        <div class="map-crumb" id="map-crumb" hidden>
+          <button type="button" class="crumb-link" id="crumb-country">全国</button>
+          <span class="crumb-sep">›</span>
+          <span class="crumb-cur" id="crumb-prov"></span>
+        </div>
+        <div class="map-stage" id="map-stage">
+          <svg id="china-svg" class="china-svg" role="img" aria-label="中国地图，点击省份选择城市"></svg>
+          <div class="map-tip" id="map-tip" hidden></div>
+        </div>
+        <div class="province-panel" id="province-panel" hidden>
+          <div class="pp-head">
+            <h3 id="pp-name"></h3>
+            <span class="muted" id="pp-count"></span>
+          </div>
+          <div class="pp-cities" id="pp-cities"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 城市推荐 -->
+    <section class="view" id="view-city" hidden>
+      <div class="search-bar">
+        <div class="search-row">
+          <input type="search" id="city-search" placeholder="搜索全国 338 城，如 成都 / 蓉城 / cd" autocomplete="off" />
+          <select id="province-filter" aria-label="按省份筛选城市"></select>
+        </div>
+        <div class="city-chips" id="city-chips"></div>
+      </div>
+      <div class="pref-bar">
+        <span class="pref-label">偏好</span>
+        <div class="city-chips" id="city-pref"></div>
+        <span class="pref-hint muted" id="pref-hint"></span>
+      </div>
+      <div class="city-hero" id="city-hero" hidden></div>
+      <div class="filters" id="city-filters" hidden>
+        <label>分类
+          <select id="filter-category">
+            <option value="all">全部</option>
+            <option value="sight">景点</option>
+            <option value="food">美食</option>
+            <option value="drink">饮品</option>
+          </select>
+        </label>
+        <label>榜单
+          <select id="filter-source">
+            <option value="all">全部榜单</option>
+            <option value="高德扫街榜">高德扫街榜</option>
+            <option value="美团必吃榜">美团必吃榜</option>
+            <option value="大众点评必吃榜">大众点评必吃榜</option>
+            <option value="黑珍珠餐厅指南">黑珍珠餐厅指南</option>
+            <option value="携程口碑榜">携程口碑榜</option>
+            <option value="新星榜">新星榜（新开/小众）</option>
+          </select>
+        </label>
+        <label>排序
+          <select id="filter-sort">
+            <option value="score">综合推荐</option>
+            <option value="rating">评分最高</option>
+            <option value="honor">榜单权重</option>
+            <option value="newstar">新星优先</option>
+          </select>
+        </label>
+        <label class="fav-filter"><input type="checkbox" id="filter-fav" /> 仅看感兴趣</label>
+        <span class="result-count" id="result-count"></span>
+      </div>
+      <div class="card-grid" id="city-results"></div>
+
+      <div class="city-section" id="hotel-section" hidden>
+        <div class="section-head">
+          <h3>住宿推荐</h3>
+          <span class="muted">按档位筛选 · 价格为参考区间，具体门店与价格以预订平台实时为准</span>
+        </div>
+        <div class="city-chips" id="hotel-tiers"></div>
+        <div class="card-grid" id="hotel-results"></div>
+      </div>
+
+      <div class="city-section" id="arrival-section" hidden>
+        <div class="section-head">
+          <h3>到达交通</h3>
+          <span class="muted" id="arrival-hub"></span>
+        </div>
+        <div class="schedule-list" id="arrival-results"></div>
+        <p class="muted schedule-note">参考班次，具体车次 / 航班与时刻以 12306 / 航司实时查询为准。</p>
+      </div>
+
+      <div class="empty-state" id="city-empty">
+        <p>输入或选择一个城市，查看景点、美食、饮品、住宿与到达交通推荐。</p>
+        <p class="muted">每条推荐均附判断依据；需预约景点附官方预约方式；点击「感兴趣」可收藏，再次点击取消。</p>
+      </div>
+    </section>
+
+    <!-- 攻略生成 -->
+    <section class="view" id="view-planner" hidden>
+      <div class="planner-panel">
+        <h2>智能攻略生成</h2>
+        <p class="muted">输入出发城市、游玩城市与时间，自动生成逐日攻略，可导出 Markdown / 打印，或导入日历。</p>
+        <form id="planner-form" class="planner-form">
+          <label>出发城市<select id="from-city" required></select></label>
+          <label>游玩城市<select id="to-city" required></select></label>
+          <label>出发日期<input type="date" id="start-date" required /></label>
+          <label>游玩天数<input type="number" id="days" min="1" max="7" value="3" required /></label>
+          <label>节奏
+            <select id="pace">
+              <option value="standard">标准（每天2景点）</option>
+              <option value="relaxed">悠闲（每天1景点）</option>
+            </select>
+          </label>
+          <label>偏好
+            <select id="preference">
+              <option value="balanced">均衡</option>
+              <option value="food">美食优先</option>
+              <option value="culture">人文优先</option>
+              <option value="night">夜景优先</option>
+              <option value="cafe">咖啡茶饮</option>
+              <option value="niche">小众探新</option>
+            </select>
+          </label>
+          <button type="submit" class="btn-primary" id="generate-btn">生成攻略</button>
+        </form>
+        <div class="planner-status" id="planner-status" hidden></div>
+      </div>
+      <div id="itinerary-result"></div>
+      <div class="history-panel" id="planner-history" hidden>
+        <h3>历史攻略</h3>
+        <div id="history-list"></div>
+      </div>
+    </section>
+
+    <!-- 云游系列 -->
+    <section class="view" id="view-cloud" hidden>
+      <div class="cloud-head">
+        <div>
+          <h2>云游系列</h2>
+          <p class="muted">聚合博物馆与私立美术馆云端展览。热度为动态权重：基础热度 + 近期点击（随时间衰减），新展上线 90 天内额外加成。</p>
+          <p class="muted cloud-tip">点击「开始云游」将在新标签页打开官方云游网页，本页面保留，游览后可随时切换返回。</p>
+        </div>
+        <div class="segmented" id="cloud-sort">
+          <button class="seg-btn" data-sort="date">按发布时间</button>
+          <button class="seg-btn" data-sort="pop">按受欢迎程度</button>
+        </div>
+      </div>
+      <div class="city-chips cloud-type" id="cloud-type"></div>
+      <div class="card-grid cloud-grid" id="cloud-grid"></div>
+    </section>
+
+    <!-- 数据管理 -->
+    <section class="view" id="view-admin" hidden>
+      <div id="admin-root"></div>
+    </section>
+  </main>
+
+  <!-- 大模型设置弹窗 -->
+  <div class="modal-overlay" id="llm-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="大模型设置">
+      <div class="modal-head">
+        <h3>大模型增强（可选）</h3>
+        <button class="icon-btn" id="llm-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="security-note">密钥仅明文保存在本机浏览器，仅发送至你填写的 baseURL。建议使用限额密钥，可随时清除。未启用或调用失败时自动回退内置引擎。</p>
+        <label class="switch-row"><input type="checkbox" id="llm-enabled" /> 启用大模型增强</label>
+        <label>平台预设
+          <select id="llm-preset">
+            <option value="">自定义</option>
+            <option value="deepseek">DeepSeek</option>
+            <option value="kimi">Kimi（月之暗面）</option>
+            <option value="zhipu">智谱清言</option>
+            <option value="tongyi">通义千问</option>
+            <option value="openai">OpenAI</option>
+          </select>
+        </label>
+        <label>Base URL<input type="text" id="llm-baseurl" placeholder="https://api.deepseek.com/v1" /></label>
+        <label>API Key<input type="password" id="llm-apikey" placeholder="sk-..." /></label>
+        <label>模型<input type="text" id="llm-model" placeholder="deepseek-chat" /></label>
+        <div class="llm-test-row">
+          <button type="button" class="btn-ghost" id="llm-test">测试连接</button>
+          <span id="llm-test-status"></span>
+        </div>
+        <hr class="muted" />
+        <h4 class="settings-sub">数据源</h4>
+        <p class="security-note">设置远程 JSON 源头 URL。留空默认 data/（相对路径）。支持部署后指向 GitHub raw、CDN、自建服务器，更新该 URL 上的 JSON 即自动生效。file:// 下 fetch 会被拦截 → 自动回退内嵌数据。</p>
+        <label>远程数据根目录<input type="text" id="remote-base" placeholder="留空默认 data/；或 https://cdn.example.com/xwyy/" /></label>
+        <div class="llm-test-row">
+          <button type="button" class="btn-ghost" id="remote-test">测试源头</button>
+          <span id="remote-test-status"></span>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn-ghost" id="llm-clear">清除密钥</button>
+        <button class="btn-primary" id="llm-save">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <footer class="site-footer">
+    <p>榜单信息为编辑整理，出行前请以各平台官方榜单为准。云游热度含本机累计口径。</p>
+    <p class="muted">寻味云游 · <span id="data-version">数据加载中…</span> · <a href="#admin" class="footer-link">数据管理</a></p>
+    <div class="data-row" id="data-row" hidden>
+      <span class="data-chip" id="dc-source">—</span>
+      <span class="data-chip" id="dc-pois">—</span>
+      <span class="data-chip" id="dc-hotels">—</span>
+      <span class="data-chip" id="dc-schedules">—</span>
+      <span class="data-chip" id="dc-exhibitions">—</span>
+      <button class="btn-ghost btn-sm" id="refresh-btn" title="绕过缓存重新拉取所有数据源">🔄 刷新数据</button>
+    </div>
+  </footer>
+
+  <!-- 站点配置：remoteBase 指向 GitHub 上的 data 目录即可实现内容热更新；留空则使用本站 data/ -->
+  <script>
+    window.XWYY_CONFIG = { remoteBase: "" };
+  </script>
+  <script defer src="js/data/cities.js?v=20261130i"></script>
+  <script defer src="js/data/pois.js?v=20261130i"></script>
+  <script defer src="js/data/hotels.js?v=20261130i"></script>
+  <script defer src="js/data/schedules.js?v=20261130i"></script>
+  <script defer src="js/data/exhibitions.js?v=20261130i"></script>
+  <script defer src="js/data/transport.js?v=20261130i"></script>
+  <script defer src="js/data/images.js?v=20261130i"></script>
+  <script defer src="js/data/china-map.js?v=20261130i"></script>
+  <script defer src="js/data/china-cities-map.js?v=20261130i"></script>
+  <script defer src="js/core/loader.js?v=20261130i"></script>
+  <script defer src="js/core/store.js?v=20261130i"></script>
+  <script defer src="js/core/utils.js?v=20261130i"></script>
+  <script defer src="js/core/ics.js?v=20261130i"></script>
+  <script defer src="js/core/exporter.js?v=20261130i"></script>
+  <script defer src="js/engine/itinerary.js?v=20261130i"></script>
+  <script defer src="js/engine/llm.js?v=20261130i"></script>
+  <script defer src="js/modules/city.js?v=20261130i"></script>
+  <script defer src="js/modules/planner.js?v=20261130i"></script>
+  <script defer src="js/modules/cloud.js?v=20261130i"></script>
+  <script defer src="js/modules/home.js?v=20261130i"></script>
+  <script defer src="js/modules/admin.js?v=20261130i"></script>
+  <script defer src="js/app.js?v=20261130i"></script>
+</body>
+</html>

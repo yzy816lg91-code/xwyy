@@ -1,0 +1,226 @@
+/* 攻略生成模块：表单 → 引擎/大模型 → 渲染时间轴 → 导出（MD/打印/ICS）→ 历史。 */
+(function () {
+  window.App = window.App || {};
+  var U = App.utils;
+  var TYPE_LABEL = { transport: "交通", breakfast: "早餐", sight: "游览", lunch: "午餐", tea: "下午茶", dinner: "晚餐", night: "夜游" };
+  var TYPE_COLOR = { transport: "#9a8f80", breakfast: "#d9a441", sight: "#1a8a7a", lunch: "#e8632b", tea: "#d9a441", dinner: "#e8632b", night: "#7a5ea8" };
+  var PACE_LABEL = { standard: "标准", relaxed: "悠闲" };
+  var PREF_LABEL = { balanced: "均衡", food: "美食优先", culture: "人文优先", night: "夜景优先", cafe: "咖啡茶饮", niche: "小众探新" };
+  var current = null;
+
+  /* 生成攻略后，把行程中选用的 POI 计入行为学习。 */
+  function learnFromItin(itin) {
+    var map = {};
+    window.DATA.pois.forEach(function (p) { map[p.id] = p; });
+    var seen = {};
+    itin.days.forEach(function (d) {
+      d.items.forEach(function (it) {
+        if (it.poiId && map[it.poiId] && !seen[it.poiId]) { seen[it.poiId] = true; App.store.trackPoi(map[it.poiId]); }
+      });
+    });
+  }
+
+  function $(id) { return document.getElementById(id); }
+  function cityName(id) { var c = window.DATA.cities.find(function (x) { return x.id === id; }); return c ? c.name : id; }
+
+  function fillCities(sel, chosen) {
+    sel.innerHTML = "";
+    var byProv = {};
+    window.DATA.cities.forEach(function (c) { (byProv[c.province] = byProv[c.province] || []).push(c); });
+    Object.keys(byProv).sort(function (a, b) { return a.localeCompare(b, "zh"); }).forEach(function (prov) {
+      var grp = U.h("optgroup", { label: prov });
+      byProv[prov].forEach(function (c) { grp.appendChild(U.h("option", { value: c.id }, c.name)); });
+      sel.appendChild(grp);
+    });
+    sel.value = chosen;
+  }
+
+  function readParams() {
+    return {
+      fromCity: $("from-city").value,
+      toCity: $("to-city").value,
+      startDate: $("start-date").value || U.todayStr(),
+      days: U.clamp(parseInt($("days").value, 10) || 3, 1, 7),
+      pace: $("pace").value,
+      preference: $("preference").value
+    };
+  }
+  function fillForm(p) {
+    $("from-city").value = p.fromCity;
+    $("to-city").value = p.toCity;
+    $("start-date").value = p.startDate;
+    $("days").value = p.days;
+    $("pace").value = p.pace;
+    $("preference").value = p.preference;
+  }
+
+  function setStatus(html) {
+    var el = $("planner-status");
+    if (!html) { el.hidden = true; el.innerHTML = ""; return; }
+    el.innerHTML = html;
+    el.hidden = false;
+  }
+
+  /* ---------- 渲染 ---------- */
+  function transportOption(o) {
+    var air = U.isAirMode(o.mode, o.no);
+    var links = U.bookingLinks(o.mode, o.no);
+    var children = [U.h("div", { class: "sc-head" }, [
+      U.h("span", { class: "sc-mode " + (air ? "mode-air" : "mode-rail") }, o.mode),
+      o.no && o.no !== "—" ? U.h("span", { class: "sc-no" }, o.no) : null,
+      o.station ? U.h("span", { class: "sc-route" }, o.station) : null
+    ])];
+    if (o.depart || o.arrive) {
+      children.push(U.h("div", { class: "sc-time" }, [
+        U.h("span", { class: "sc-depart" }, o.depart || "—"),
+        U.h("span", { class: "sc-arrow" }, "→"),
+        U.h("span", { class: "sc-arrive" }, o.arrive || "—"),
+        o.duration ? U.h("span", { class: "sc-duration" }, o.duration) : null
+      ]));
+    }
+    var meta = [];
+    if (!o.depart && o.duration) meta.push(o.duration);
+    if (o.cost) meta.push(o.cost);
+    if (o.note) meta.push(o.note);
+    if (meta.length) children.push(U.h("div", { class: "sc-meta" }, meta.map(function (t) { return U.h("span", {}, t); })));
+    children.push(U.h("div", { class: "sc-links" }, links.map(function (l) {
+      return U.h("a", { class: "sc-link", href: l.url, target: "_blank", rel: "noopener" }, l.text + " ↗");
+    })));
+    return U.h("div", { class: "schedule-card" }, children);
+  }
+  function renderItem(it) {
+    var badge = U.h("span", { class: "tl-type", style: "background:" + (TYPE_COLOR[it.type] || "#9a8f80") }, TYPE_LABEL[it.type] || it.type);
+    var title = U.h("div", { class: "tl-title" }, [it.title, badge]);
+    var body = [title];
+    if (it.location) body.push(U.h("div", { class: "tl-loc" }, it.location));
+    if (it.note) body.push(U.h("div", { class: "tl-note" }, it.note));
+    if (it.basis) body.push(U.h("div", { class: "tl-basis" }, "依据：" + it.basis));
+    return U.h("li", { class: "tl-item" }, [
+      U.h("div", { class: "tl-time" }, it.timeStart + "-" + (it.timeEnd || "")),
+      U.h("div", { class: "tl-body" }, body)
+    ]);
+  }
+
+  function render(itin) {
+    current = itin;
+    var p = itin.params;
+    var box = $("itinerary-result");
+    box.innerHTML = "";
+
+    var head = U.h("div", { class: "itin-head" }, [
+      U.h("h2", null, itin.city.name + " " + p.days + " 日攻略"),
+      U.h("p", { class: "muted" }, cityName(p.fromCity) + " → " + itin.city.name + " ｜ " + p.startDate + " 起 " + p.days + " 天 ｜ " +
+        (PACE_LABEL[p.pace] || p.pace) + "节奏 ｜ " + (PREF_LABEL[p.preference] || p.preference)),
+      U.h("span", { class: "source-badge " + (p.source === "llm" ? "source-llm" : "source-builtin") }, p.source === "llm" ? "大模型增强" : "内置行程引擎"),
+      U.h("div", { class: "itin-actions" }, [
+        U.h("button", { class: "btn-primary", onclick: function () { App.exporter.downloadMarkdown(itin); App.toast("Markdown 已导出"); } }, "导出 Markdown"),
+        U.h("button", { class: "btn-ghost", onclick: function () { App.exporter.print(); } }, "打印 / PDF"),
+        U.h("button", { class: "btn-ghost", onclick: function () { App.ics.download(itin); App.toast("日历文件已导出，可导入系统日历"); } }, "导入日历（.ics）")
+      ])
+    ]);
+
+    var transport;
+    if (itin.transport.sameCity) {
+      transport = U.h("div", { class: "itin-transport" }, [U.h("span", null, "同城出行，无需城际交通。")]);
+    } else {
+      transport = U.h("div", { class: "itin-transport" }, [
+        U.h("strong", null, "城际交通：" + itin.transport.from + " → " + itin.transport.to),
+        U.h("div", { class: "schedule-list" }, itin.transport.options.map(transportOption)),
+        U.h("p", { class: "muted schedule-note" }, "参考班次，具体车次 / 航班与时刻以 12306 / 航司实时查询为准。")
+      ]);
+    }
+
+    var dayBlocks = itin.days.map(function (day, i) {
+      return U.h("div", { class: "day-block" }, [
+        U.h("div", { class: "day-title" }, [
+          U.h("span", { class: "day-num" }, "第 " + (i + 1) + " 天"),
+          U.h("span", { class: "day-date" }, day.date + " " + day.weekday + " · " + day.areaName),
+          U.h("span", { class: "day-theme" }, day.theme)
+        ]),
+        U.h("ul", { class: "timeline" }, day.items.map(renderItem))
+      ]);
+    });
+
+    var tips = U.h("div", { class: "itin-tips" }, [
+      U.h("h3", null, "出行贴士"),
+      U.h("ul", null, itin.tips.map(function (t) { return U.h("li", null, t); }))
+    ]);
+
+    var alt = null;
+    if (itin.alternates && itin.alternates.length) {
+      var CAT = { sight: "景点", food: "美食", drink: "饮品" };
+      alt = U.h("div", { class: "itin-alt" }, [
+        U.h("h3", null, "备选推荐"),
+        U.h("div", { class: "alt-list" }, itin.alternates.map(function (a) {
+          return U.h("span", { class: "alt-chip", title: a.basis }, a.name + " · " + (CAT[a.category] || a.category));
+        }))
+      ]);
+    }
+
+    box.appendChild(U.h("div", { class: "itinerary" }, [head, transport].concat(dayBlocks, [tips], alt ? [alt] : [])));
+  }
+
+  /* ---------- 历史 ---------- */
+  function renderHistory() {
+    var list = App.store.getHistory();
+    var panel = $("planner-history");
+    var box = $("history-list");
+    box.innerHTML = "";
+    panel.hidden = !list.length;
+    list.forEach(function (itin) {
+      var p = itin.params;
+      var item = U.h("div", {
+        class: "history-item", role: "button", tabindex: "0",
+        onclick: function () { fillForm(p); render(itin); $("itinerary-result").scrollIntoView({ behavior: "smooth" }); }
+      }, [
+        U.h("div", null, [
+          U.h("div", { class: "hi-main" }, cityName(p.fromCity) + " → " + itin.city.name + " · " + p.days + " 天"),
+          U.h("div", { class: "hi-sub" }, p.startDate + " 出发 ｜ " + (p.source === "llm" ? "大模型" : "内置引擎") + " ｜ " + new Date(itin.createdAt).toLocaleString("zh-CN"))
+        ]),
+        U.h("span", { class: "hi-go" }, "查看 →")
+      ]);
+      box.appendChild(item);
+    });
+  }
+
+  /* ---------- 生成 ---------- */
+  function onSubmit(e) {
+    e.preventDefault();
+    var params = readParams();
+    if (!params.startDate) { App.toast("请选择出发日期"); return; }
+    var btn = $("generate-btn");
+    btn.disabled = true;
+    var llmOn = App.store.getLLM().enabled;
+    setStatus('<span class="spinner"></span> ' + (llmOn ? "大模型生成中，最长约 60 秒，失败将自动回退内置引擎…" : "内置引擎生成中…"));
+    App.llm.generate(params).then(function (itin) {
+      render(itin);
+      learnFromItin(itin);
+      App.store.addHistory(itin);
+      renderHistory();
+      setStatus("");
+      btn.disabled = false;
+      $("itinerary-result").scrollIntoView({ behavior: "smooth" });
+    }).catch(function () {
+      var itin = App.engine.generate(params);
+      render(itin);
+      learnFromItin(itin);
+      App.store.addHistory(itin);
+      renderHistory();
+      setStatus("");
+      btn.disabled = false;
+      App.toast("生成异常，已使用内置引擎");
+    });
+  }
+
+  function init() {
+    fillCities($("from-city"), "beijing");
+    fillCities($("to-city"), "chengdu");
+    var dateInput = $("start-date");
+    dateInput.value = U.addDays(U.todayStr(), 7);
+    dateInput.min = U.todayStr();
+    $("planner-form").addEventListener("submit", onSubmit);
+    renderHistory();
+  }
+
+  App.planner = { init: init, render: render };
+})();

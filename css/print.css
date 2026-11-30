@@ -1,0 +1,12 @@
+/* 打印：只输出攻略区 */
+@media print {
+  .site-header, .site-footer, .planner-panel, .history-panel,
+  .itin-actions, .toast, .modal-overlay, #view-city, #view-cloud { display: none !important; }
+  body { background: #fff; }
+  .site-main { max-width: 100%; padding: 0; }
+  #view-planner { display: block !important; }
+  .itinerary { box-shadow: none; border: none; }
+  .day-block { page-break-inside: avoid; }
+  .itin-head { background: #fff; }
+  .tl-item { page-break-inside: avoid; }
+}
