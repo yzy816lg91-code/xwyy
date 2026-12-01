@@ -38,7 +38,7 @@ jobs:
 
       - name: 提交修复
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
+          if [ -z "$(git status --porcelain --untracked-files=no)" ]; then
             echo "无需修复"
             exit 0
           fi

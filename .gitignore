@@ -13,3 +13,7 @@ dist/
 Thumbs.db
 .idea/
 .vscode/
+
+# Python 产物
+__pycache__/
+*.pyc
