@@ -16,7 +16,8 @@
   };
 
   function currentView() {
-    var hash = (location.hash || "#home").replace("#", "");
+    /* 兼容 #planner?from=... 这类分享链接：先去掉查询串再匹配视图 */
+    var hash = (location.hash || "#home").replace("#", "").split("?")[0];
     return VIEWS.indexOf(hash) >= 0 ? hash : "home";
   }
   function showView(name) {
@@ -224,6 +225,20 @@
   }
 
   function init() {
+    // 键盘可访问性：role=button 卡片支持 Enter/Space 激活；Esc 关闭顶层模态
+    document.addEventListener("keydown", function (e) {
+      var t = e.target;
+      if (t && t.closest && t.closest("input, textarea, select")) return;
+      if (e.key === "Escape") {
+        var ov = document.querySelector('.modal-overlay:not([hidden])');
+        if (ov) { ov.hidden = true; e.preventDefault(); }
+        return;
+      }
+      if (e.key === "Enter" || e.key === " ") {
+        var btn = t && t.closest && t.closest('[role="button"]:not(button):not(a)');
+        if (btn) { e.preventDefault(); btn.click(); }
+      }
+    });
     window.addEventListener("hashchange", function () { showView(currentView()); });
 
     // 设置弹窗
@@ -256,6 +271,8 @@
       if (App.cloud) App.cloud.init();
       if (App.home) App.home.init();
       if (App.admin) App.admin.init();
+      if (App.search) App.search.init();
+      if (App.favorites) App.favorites.init();
       showView(currentView());
       renderFooter();
       startAutoUpdate();
