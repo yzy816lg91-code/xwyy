@@ -105,6 +105,7 @@
 
   /* ---------- 点击 ripple（SVG 坐标圆圈从小扩散；ripple 在 map-root 内，path 也在 map-root 内所以坐标一致） ---------- */
   function showRipple(e) {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (!svgElMap) return;
     var pt = svgElMap.createSVGPoint();
     pt.x = e.clientX; pt.y = e.clientY;
@@ -126,6 +127,7 @@
 
   /* ---------- 省界描边 trace（stroke-dashoffset 动画，DataV 风格；trace 在 map-root 内与 path 同坐标） ---------- */
   function startTrace(pathEl, duration) {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var layer = root.querySelector(".fx-trace");
     if (!layer) return;
     var clone = svgEl("path", {
