@@ -32,6 +32,8 @@
       return m[id];
     },
     getExpoLog: function () { return read(KEYS.expoLog, []); },
+    /* 覆盖写入云展浏览日志：供数据健康中心清理已下架展览的孤立记录。 */
+    setExpoLog: function (log) { write(KEYS.expoLog, Array.isArray(log) ? log.slice(-500) : []); },
     getHistory: function () { return read(KEYS.history, []); },
     addHistory: function (item) {
       var list = read(KEYS.history, []);
@@ -83,6 +85,8 @@
       write(KEYS.favs, m);
       return on;
     },
+    /* 整体替换收藏表：用于收藏备份导入与失效项清理，避免逐条 toggle 的副作用。 */
+    setFavorites: function (m) { write(KEYS.favs, m && typeof m === "object" ? m : {}); },
     favoriteIds: function () {
       var m = read(KEYS.favs, {});
       return Object.keys(m).sort(function (a, b) { return m[b] - m[a]; });
