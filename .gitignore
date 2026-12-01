@@ -17,3 +17,10 @@ Thumbs.db
 # Python 产物
 __pycache__/
 *.pyc
+
+# 本地个人内容与截图
+life/
+.trae/
+.screenshots/
+christmas-tree.html
+christmas-tree-2d.html
