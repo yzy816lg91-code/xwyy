@@ -1,27 +1,71 @@
 {
-  "version": "1.5.0",
-  "updatedAt": "2026-11-30",
+  "version": "1.6.0",
+  "updatedAt": "2026-12-01",
   "channel": "remote",
   "counts": {
     "cities": 338,
     "pois": 1778,
     "hotels": 1273,
     "schedules": 475,
-    "exhibitions": 35
+    "exhibitions": 56
   },
   "sourceMap": {
-    "高德扫街榜": { "url": "https://www.amap.com/", "ext": true, "desc": "高德地图城市热门餐饮榜单" },
-    "美团必吃榜": { "url": "https://www.meituan.com/", "ext": true, "desc": "美团年度口碑餐厅推荐" },
-    "大众点评必吃榜": { "url": "https://www.dianping.com/", "ext": true, "desc": "大众点评年度必吃榜" },
-    "黑珍珠餐厅指南": { "url": "https://www.dianping.com/blackpearl", "ext": true, "desc": "精品餐厅权威榜单" },
-    "携程口碑榜": { "url": "https://hotels.ctrip.com/", "ext": true, "desc": "景点/酒店口碑综合推荐" },
-    "新星榜": { "url": "https://hotels.ctrip.com/", "ext": true, "desc": "新开业/小众新锐推荐" },
-    "编辑整理": { "url": "", "ext": false, "desc": "编辑综合整理" }
+    "高德扫街榜": {
+      "url": "https://www.amap.com/",
+      "ext": true,
+      "desc": "高德地图城市热门餐饮榜单"
+    },
+    "美团必吃榜": {
+      "url": "https://www.meituan.com/",
+      "ext": true,
+      "desc": "美团年度口碑餐厅推荐"
+    },
+    "大众点评必吃榜": {
+      "url": "https://www.dianping.com/",
+      "ext": true,
+      "desc": "大众点评年度必吃榜"
+    },
+    "黑珍珠餐厅指南": {
+      "url": "https://www.dianping.com/blackpearl",
+      "ext": true,
+      "desc": "精品餐厅权威榜单"
+    },
+    "携程口碑榜": {
+      "url": "https://hotels.ctrip.com/",
+      "ext": true,
+      "desc": "景点/酒店口碑综合推荐"
+    },
+    "新星榜": {
+      "url": "https://hotels.ctrip.com/",
+      "ext": true,
+      "desc": "新开业/小众新锐推荐"
+    },
+    "编辑整理": {
+      "url": "",
+      "ext": false,
+      "desc": "编辑综合整理"
+    }
   },
   "sources": [
-    { "name": "高德地图", "url": "https://www.amap.com/", "desc": "城市热门餐饮店铺榜单" },
-    { "name": "美团", "url": "https://www.meituan.com/", "desc": "年度口碑餐厅推荐" },
-    { "name": "大众点评", "url": "https://www.dianping.com/", "desc": "必吃榜 / 黑珍珠 / 口碑" },
-    { "name": "携程", "url": "https://hotels.ctrip.com/", "desc": "口碑榜 / 新星榜 / 酒店" }
+    {
+      "name": "高德地图",
+      "url": "https://www.amap.com/",
+      "desc": "城市热门餐饮店铺榜单"
+    },
+    {
+      "name": "美团",
+      "url": "https://www.meituan.com/",
+      "desc": "年度口碑餐厅推荐"
+    },
+    {
+      "name": "大众点评",
+      "url": "https://www.dianping.com/",
+      "desc": "必吃榜 / 黑珍珠 / 口碑"
+    },
+    {
+      "name": "携程",
+      "url": "https://hotels.ctrip.com/",
+      "desc": "口碑榜 / 新星榜 / 酒店"
+    }
   ]
 }
