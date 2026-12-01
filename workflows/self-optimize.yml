@@ -1,0 +1,49 @@
+name: self-optimize
+
+on:
+  schedule:
+    # 每天 20:40 UTC（北京时间次日 04:40）执行确定性自检与白名单修复
+    - cron: "40 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: self-optimize
+  cancel-in-progress: false
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 单元测试
+        run: python -m unittest discover -s tests -v
+
+      - name: 白名单修复（缓存戳 / 内嵌基线 / counts）
+        run: python scripts/self_optimize.py --fix --write-counts
+
+      - name: 复检（任何错误都会让工作流失败）
+        run: python scripts/self_optimize.py
+
+      - name: 提交修复
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "无需修复"
+            exit 0
+          fi
+          git config user.name "xwyy-optimize-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add index.html js/data/exhibitions.js data/version.json
+          git commit -m "chore(optimize): 确定性自检修复"
+          git push
