@@ -47,7 +47,7 @@ jobs:
           fi
           git config user.name "xwyy-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/exhibitions.json data/version.json js/data/exhibitions.js index.html
+          git add data/exhibitions.json data/version.json js/data/exhibitions.js js/data/version.js index.html
           git commit -m "chore(data): 同步官方云展 $(date -u +%Y-%m-%d)"
           git push
 
