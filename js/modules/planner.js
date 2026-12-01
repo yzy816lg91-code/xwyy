@@ -178,10 +178,12 @@
     box.innerHTML = "";
 
     var head = U.h("div", { class: "itin-head" }, [
-      U.h("h2", null, itin.city.name + " " + p.days + " 日攻略"),
+      U.h("h2", null, itin.city.name + " " + p.days + " 日攻略" + (itin.isFallback ? "（通用框架）" : "")),
       U.h("p", { class: "muted" }, cityName(p.fromCity) + " → " + itin.city.name + " ｜ " + p.startDate + " 起 " + p.days + " 天 ｜ " +
         (PACE_LABEL[p.pace] || p.pace) + "节奏 ｜ " + (PREF_LABEL[p.preference] || p.preference)),
-      U.h("span", { class: "source-badge " + (p.source === "llm" ? "source-llm" : "source-builtin") }, p.source === "llm" ? "大模型增强" : "内置行程引擎"),
+      itin.isFallback
+        ? U.h("span", { class: "source-badge source-fallback" }, "自由城市 · 通用攻略")
+        : U.h("span", { class: "source-badge " + (p.source === "llm" ? "source-llm" : "source-builtin") }, p.source === "llm" ? "大模型增强" : "内置行程引擎"),
       U.h("div", { class: "itin-actions" }, [
         U.h("button", { class: "btn-ghost", onclick: copyShare }, "复制攻略链接"),
         U.h("button", { class: "btn-primary", onclick: function () { App.exporter.downloadMarkdown(itin); App.toast("Markdown 已导出"); } }, "导出 Markdown"),
@@ -189,6 +191,11 @@
         U.h("button", { class: "btn-ghost", onclick: function () { App.ics.download(itin); App.toast("日历文件已导出，可导入系统日历"); } }, "导入日历（.ics）")
       ])
     ]);
+
+    if (itin.isFallback) {
+      head.appendChild(U.h("div", { class: "fallback-notice" },
+        "「" + itin.city.name + "」暂无详细 POI 数据，已生成通用攻略框架。建议尝试已有数据的城市（如北京、成都、上海、广州等），可获得景点、餐厅、交通的完整推荐。"));
+    }
 
     var transport;
     if (itin.transport.sameCity) {
@@ -276,10 +283,14 @@
       try { itin = App.engine.generate(params); }
       catch (e) { App.toast("生成失败，请检查出发/到达城市与日期后重试"); return; }
       render(itin);
-      learnFromItin(itin);
+      if (!itin.isFallback) { learnFromItin(itin); }
       App.store.addHistory(itin);
       renderHistory();
-      App.toast("生成异常，已使用内置引擎");
+      if (itin.isFallback) {
+        App.toast("「" + itin.city.name + "」暂无 POI 数据，已生成通用攻略框架", 4000);
+      } else {
+        App.toast("生成异常，已使用内置引擎");
+      }
     }).finally(function () {
       btn.disabled = false;
       setStatus("");

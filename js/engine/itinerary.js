@@ -146,10 +146,16 @@
       location: areaName(city, poi.area) + " · " + poi.address, note: note || ("招牌：" + poi.signature.join("、")), basis: basisStr(poi) };
   }
 
+  /* 城市不存在时构造虚拟城市，让引擎走「自由城市」降级模式 */
+  function fallbackCity(raw) {
+    var name = raw || "目的地";
+    return { id: name, name: name, province: "", areas: [{ id: "_free", name: "市区", hint: "自由探索，建议提前查阅当地攻略" }], hub: name + "市区" };
+  }
+
   /* ---------- 主流程 ---------- */
   function generate(params) {
-    var city = cityById(params.toCity);
-    var from = cityById(params.fromCity);
+    var city = cityById(params.toCity) || fallbackCity(params.toCity);
+    var from = cityById(params.fromCity) || fallbackCity(params.fromCity);
     var days = U.clamp(params.days || 3, 1, 7);
     var pace = params.pace || "standard";
     var pref = params.preference || "balanced";
@@ -345,8 +351,9 @@
     var closed = all.filter(function (p) { return p.closedDays && p.closedDays.length; });
     if (closed.length) tips.push("周一闭馆场馆较多（如博物馆），行程已尽量规避，出行前请再确认官方公告。");
     if (/chengdu|chongqing|changsha/.test(city.id)) tips.push("川渝湘菜偏辣，肠胃敏感者建议备肠胃药并选择微辣。");
-    tips.push("最佳出行季节：" + city.bestSeason + "。");
+    tips.push("最佳出行季节：" + (city.bestSeason || "春秋两季") + "。");
     tips.push("市内交通参考：" + areaHint(city, dayMeta[0].areaId || city.areas[0].id));
+    if (!cityById(params.toCity)) tips.unshift("该城市暂无详细 POI 数据，以下为通用攻略框架，建议提前查阅当地景点与餐厅信息。");
 
     // 备选
     var usedAll = Object.assign({}, usedSight, usedNight, usedMeal, usedDrink);
@@ -359,6 +366,7 @@
       createdAt: new Date().toISOString(),
       params: { fromCity: params.fromCity, toCity: params.toCity, startDate: startDate, days: days, pace: pace, preference: pref, source: "builtin" },
       city: { id: city.id, name: city.name },
+      isFallback: !cityById(params.toCity),
       transport: transport,
       days: daysOut,
       tips: tips,
