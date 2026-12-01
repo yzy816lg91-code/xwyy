@@ -1,11 +1,12 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>寻味云游 · 吃喝玩乐推荐与云游四方</title>
   <meta name="description" content="聚合高德扫街榜、美团必吃榜等榜单的吃喝玩乐推荐，智能攻略生成，以及博物馆云游系列。" />
-  <link rel="stylesheet" href="css/main.css?v=20261201a" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8632b'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%E5%AF%BB%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/main.css?v=c47dd4b83fd" />
   <link rel="stylesheet" href="css/print.css" media="print" />
 </head>
 <body>
@@ -21,6 +22,8 @@
         <a href="#planner" class="tab" data-view="planner">攻略生成</a>
         <a href="#cloud" class="tab" data-view="cloud">云游系列</a>
       </nav>
+      <button type="button" class="icon-btn" id="search-btn" title="全站搜索（Ctrl+K）" aria-label="全站搜索" aria-haspopup="dialog" aria-controls="search-modal">🔍</button>
+      <button type="button" class="icon-btn" id="fav-btn" title="我的收藏" aria-label="我的收藏" aria-haspopup="dialog" aria-controls="fav-modal">♥</button>
       <button type="button" class="icon-btn" id="settings-btn" title="大模型设置" aria-label="大模型设置" aria-haspopup="dialog" aria-controls="llm-modal">⚙</button>
     </div>
   </header>
@@ -197,7 +200,7 @@
       <div class="cloud-head">
         <div>
           <h2>云游系列</h2>
-          <p class="muted">聚合博物馆与私立美术馆云端展览。热度为动态权重：基础热度 + 近期点击（随时间衰减），新展上线 90 天内额外加成。</p>
+          <p class="muted">聚合国内数字展厅与海外官方在线馆藏。热度为动态权重：基础热度 + 近期点击（随时间衰减），新展上线 90 天内额外加成；「为你推荐」仅依据本机浏览记录，可随时关闭。</p>
           <p class="muted cloud-tip">点击「开始云游」将在新标签页打开官方云游网页，本页面保留，游览后可随时切换返回。</p>
         </div>
         <div class="segmented" id="cloud-sort" role="group" aria-label="云游排序方式">
@@ -205,7 +208,22 @@
           <button type="button" class="seg-btn" data-sort="pop">按受欢迎程度</button>
         </div>
       </div>
-      <div class="city-chips cloud-type" id="cloud-type" role="group" aria-label="云游场馆类型"></div>
+      <div class="cloud-toolbar">
+        <div class="search-row">
+          <input type="search" id="cloud-search" aria-label="搜索云游展览" placeholder="搜索展览 / 机构 / 国家 / 标签，如 卢浮宫 / 日本 / 壁画" autocomplete="off" />
+          <select id="cloud-country" aria-label="按国家或地区筛选"></select>
+        </div>
+        <div class="cloud-filters">
+          <div class="city-chips cloud-type" id="cloud-type" role="group" aria-label="云游场馆类型"></div>
+          <div class="city-chips cloud-type" id="cloud-region" role="group" aria-label="国内或海外"></div>
+          <div class="city-chips cloud-type" id="cloud-access" role="group" aria-label="访问方式"></div>
+        </div>
+        <div class="cloud-switches">
+          <label class="fav-filter"><input type="checkbox" id="cloud-fav" /> 仅看收藏</label>
+          <label class="fav-filter"><input type="checkbox" id="cloud-smart" /> 本机智能推荐</label>
+          <span class="muted" id="cloud-summary" role="status" aria-live="polite"></span>
+        </div>
+      </div>
       <div class="card-grid cloud-grid" id="cloud-grid"></div>
     </section>
 
@@ -258,6 +276,44 @@
     </div>
   </div>
 
+  <!-- 全站搜索 -->
+  <div class="modal-overlay" id="search-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="全站搜索">
+      <div class="modal-head">
+        <h3>全站搜索</h3>
+        <button class="icon-btn" data-close="search-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" id="global-search-input" class="search-input" aria-label="搜索城市、店铺、酒店与展览" placeholder="搜索城市 / 店铺 / 酒店 / 展览，如 成都、火锅、外滩、卢浮宫" autocomplete="off" />
+        <p class="security-note">快捷键 Ctrl / ⌘ + K 可随时打开；结果点击后直接跳转到对应页面。</p>
+        <div id="global-search-results" class="search-results" role="region" aria-label="搜索结果"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 我的收藏 -->
+  <div class="modal-overlay" id="fav-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="我的收藏">
+      <div class="modal-head">
+        <h3>我的收藏</h3>
+        <button class="icon-btn" data-close="fav-modal" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="fav-toolbar">
+          <span class="muted" id="fav-summary">—</span>
+          <span class="fav-toolbar-actions">
+            <button class="btn-ghost btn-sm" id="fav-export">导出备份</button>
+            <button class="btn-ghost btn-sm" id="fav-import">导入备份</button>
+            <button class="btn-ghost btn-sm" id="fav-clear-orphan">清理失效项</button>
+            <input type="file" id="fav-file" accept=".json,application/json" hidden />
+          </span>
+        </div>
+        <div id="fav-list" class="search-results"></div>
+        <p class="security-note">收藏仅保存在本机浏览器，不上传服务器。清理失效项会移除已下架城市 / 店铺 / 展览的收藏记录。</p>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
 
   <footer class="site-footer">
@@ -277,28 +333,31 @@
   <script>
     window.XWYY_CONFIG = { remoteBase: "https://cdn.jsdelivr.net/gh/yzy816lg91-code/xwyy@main/data/" };
   </script>
-  <script defer src="js/data/cities.js?v=20261130i"></script>
-  <script defer src="js/data/pois.js?v=20261130i"></script>
-  <script defer src="js/data/hotels.js?v=20261130i"></script>
-  <script defer src="js/data/schedules.js?v=20261130i"></script>
-  <script defer src="js/data/exhibitions.js?v=20261130i"></script>
-  <script defer src="js/data/transport.js?v=20261130i"></script>
-  <script defer src="js/data/images.js?v=20261130i"></script>
-  <script defer src="js/data/china-map.js?v=20261130i"></script>
-  <script defer src="js/data/china-cities-map.js?v=20261130i"></script>
-  <script defer src="js/core/loader.js?v=20261130i"></script>
-  <script defer src="js/core/store.js?v=20261130i"></script>
-  <script defer src="js/core/utils.js?v=20261130i"></script>
-  <script defer src="js/core/ics.js?v=20261130i"></script>
-  <script defer src="js/core/exporter.js?v=20261130i"></script>
-  <script defer src="js/engine/itinerary.js?v=20261130i"></script>
-  <script defer src="js/engine/llm.js?v=20261130i"></script>
-  <script defer src="js/modules/city.js?v=20261130i"></script>
-  <script defer src="js/modules/planner.js?v=20261130i"></script>
-  <script defer src="js/modules/cloud.js?v=20261130i"></script>
-  <script defer src="js/modules/home.js?v=20261130i"></script>
-  <script defer src="js/modules/admin.js?v=20261130i"></script>
-  <script defer src="js/app.js?v=20261130i"></script>
+  <script defer src="js/data/version.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/cities.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/pois.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/hotels.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/schedules.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/exhibitions.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/transport.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/images.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/china-map.js?v=c47dd4b83fd"></script>
+  <script defer src="js/data/china-cities-map.js?v=c47dd4b83fd"></script>
+  <script defer src="js/core/loader.js?v=c47dd4b83fd"></script>
+  <script defer src="js/core/store.js?v=c47dd4b83fd"></script>
+  <script defer src="js/core/utils.js?v=c47dd4b83fd"></script>
+  <script defer src="js/core/ics.js?v=c47dd4b83fd"></script>
+  <script defer src="js/core/exporter.js?v=c47dd4b83fd"></script>
+  <script defer src="js/engine/itinerary.js?v=c47dd4b83fd"></script>
+  <script defer src="js/engine/llm.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/city.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/planner.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/cloud.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/home.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/admin.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/search.js?v=c47dd4b83fd"></script>
+  <script defer src="js/modules/favorites.js?v=c47dd4b83fd"></script>
+  <script defer src="js/app.js?v=c47dd4b83fd"></script>
   <script>
     /* 动态视图图片统一使用异步解码；未声明加载策略的图片均为非首屏内容。 */
     (function () {
