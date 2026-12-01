@@ -15,7 +15,8 @@
     { key: "schedules", label: "交通班次" },
     { key: "exhibitions", label: "云展" },
     { key: "remote", label: "远程合入" },
-    { key: "gap", label: "覆盖度" }
+    { key: "gap", label: "覆盖度" },
+    { key: "health", label: "健康" }
   ];
   var GROUP_LABEL = { cities: "城市", pois: "店铺·景点", hotels: "住宿", schedules: "交通班次", exhibitions: "云展" };
   var TIERS = [["economy", "经济"], ["comfort", "舒适"], ["upscale", "高档"], ["luxury", "豪华"]];
@@ -269,16 +270,24 @@
 
   /* ---------- 云展表单 ---------- */
   function formExpo(it) {
-    var e = it || { type: "museum", launchDate: "", seedPopularity: 10000 };
+    var e = it || { type: "museum", region: "domestic", access: "online", launchDate: "", seedPopularity: 10000 };
     var html = '<div class="af-grid">';
     html += f("展览标题 *", inp("af-title", e.title));
     html += f("类型", sel("af-type", [["museum", "博物馆"], ["private", "私立美术馆"]], e.type));
+    html += f("地区", sel("af-region", [["domestic", "国内"], ["overseas", "海外"]], e.region || "domestic"));
+    html += f("访问方式", sel("af-access", [["online", "线上云游"], ["onsite", "线下参观"], ["hybrid", "线上+线下"]], e.access || "online"));
     html += f("机构名称 *", inp("af-museum", e.museum));
     html += f("平台", inp("af-platform", e.platform));
-    html += f("上线月份 *", inp("af-launch", e.launchDate, "month"));
+    html += f("国家 / 地区", inp("af-country", e.country));
+    html += f("城市", inp("af-city", e.city));
+    html += f("上线月份（海外可留空）", inp("af-launch", e.launchDate, "month"));
     html += f("基础热度", inp("af-pop", e.seedPopularity, "number", ' min="0" step="1000"'));
     html += f("展览链接 *", inp("af-url", e.url, "url", ' placeholder="https://…"'), true);
     html += f("封面 key", inp("af-cover", e.coverKey || "", "text", ' placeholder="留空则用展览 id，对应 images.js"'));
+    html += f("标签（逗号分隔）", inp("af-tags", (e.tags || []).join("，"), "text", ' placeholder="如 艺术，绘画"'));
+    html += f("官方来源名称", inp("af-srcname", e.sourceName));
+    html += f("官方来源链接", inp("af-srcurl", e.sourceUrl, "url", ' placeholder="https://…"'), true);
+    html += f("核验日期", inp("af-verified", e.verifiedAt, "date"));
     html += f("简介", '<textarea id="af-desc" rows="3">' + esc(e.description || "") + "</textarea>", true);
     html += "</div>";
     return html;
@@ -287,17 +296,32 @@
     var g = function (id) { return document.getElementById(id); };
     var title = g("af-title").value.trim(), museum = g("af-museum").value.trim();
     var url = g("af-url").value.trim(), launch = g("af-launch").value;
+    var region = g("af-region").value;
     if (!title || !museum) { App.toast("请填写展览标题与机构名称"); return null; }
     if (!/^https?:\/\//.test(url)) { App.toast("展览链接需以 http:// 或 https:// 开头"); return null; }
-    if (!/^\d{4}-\d{2}$/.test(launch)) { App.toast("请选择上线月份"); return null; }
+    if (launch && !/^\d{4}-\d{2}$/.test(launch)) { App.toast("上线月份格式应为 YYYY-MM，或留空"); return null; }
+    if (!launch && region !== "overseas") { App.toast("国内展览请选择上线月份"); return null; }
+    var srcUrl = g("af-srcurl").value.trim();
+    if (srcUrl && !/^https?:\/\//.test(srcUrl)) { App.toast("官方来源链接需以 http:// 或 https:// 开头"); return null; }
     var id = orig ? orig.id : genId("expo", window.DATA.exhibitions);
+    var country = g("af-country").value.trim() || (region === "overseas" ? "" : "中国");
     return {
       id: id, type: g("af-type").value, title: title, museum: museum,
       platform: g("af-platform").value.trim(), launchDate: launch,
       description: g("af-desc").value.trim(),
       coverKey: g("af-cover").value.trim() || id,
       url: url,
-      seedPopularity: Math.max(0, parseInt(g("af-pop").value, 10) || 0)
+      seedPopularity: Math.max(0, parseInt(g("af-pop").value, 10) || 0),
+      region: region,
+      access: g("af-access").value,
+      country: country,
+      countryCode: (orig && orig.countryCode) || (region === "overseas" ? "" : "CN"),
+      city: g("af-city").value.trim(),
+      languages: (orig && orig.languages) || (region === "overseas" ? ["en"] : ["zh"]),
+      tags: splitList(g("af-tags").value),
+      sourceName: g("af-srcname").value.trim() || g("af-platform").value.trim(),
+      sourceUrl: srcUrl || url,
+      verifiedAt: g("af-verified").value || ""
     };
   }
 
@@ -475,7 +499,8 @@
       '<input type="file" id="admin-file" accept=".json,application/json" hidden /></div></div>';
     html += '<p class="admin-note">增删改保存在本机浏览器草稿（优先级最高，保存后自动刷新生效）。「导出 JSON」可交给维护者替换服务器 data/*.json，实现全站动态更新；「重置」清除本机草稿恢复线上数据。</p>';
     html += '<div class="city-chips admin-tabs">' + TABS.map(function (t) {
-      var countHtml = (t.key !== "remote" && t.key !== "gap") ? "（" + D[t.key].length + "）" : "";
+      var special = t.key === "remote" || t.key === "gap" || t.key === "health";
+      var countHtml = special ? "" : "（" + D[t.key].length + "）";
       return '<button class="chip' + (state.tab === t.key ? " active" : "") + '" data-action="tab" data-tab="' + t.key + '">' +
         t.label + countHtml + '</button>';
     }).join("") + "</div>";
@@ -483,6 +508,8 @@
       html += renderRemoteBlock();
     } else if (state.tab === "gap") {
       html += renderGapBlock();
+    } else if (state.tab === "health") {
+      html += renderHealthBlock();
     } else {
       html += '<div class="admin-toolbar"><input type="search" id="admin-search" placeholder="搜索名称 / 机构 / 城市…" value="' +
         esc(state.q) + '" /><button class="btn-primary" data-action="new">＋ 新增' + tabLabel + "</button></div>";
@@ -490,7 +517,7 @@
       html += '<div class="admin-table-wrap" id="admin-table"></div>';
     }
     root.innerHTML = html;
-    if (state.tab !== "remote" && state.tab !== "gap") renderTable();
+    if (state.tab !== "remote" && state.tab !== "gap" && state.tab !== "health") renderTable();
   }
 
   /* ---------- 远程合入（从远程 JSON URL 抓取，按集合合入草稿） ---------- */
@@ -584,6 +611,93 @@
     return html;
   }
 
+  /* ---------- 数据健康：来源 / 更新时间 / 校验问题 / 缺失封面 / 待核验 / 本机记录 ---------- */
+  function renderHealthBlock() {
+    var D = window.DATA;
+    var v = D.version || {};
+    var fetched = D._fetchedAt || {};
+    var errors = D._fetchErrors || {};
+    var sets = [
+      ["cities", "城市"], ["pois", "店铺·景点"], ["hotels", "住宿"],
+      ["schedules", "交通班次"], ["exhibitions", "云展"], ["transport", "交通"], ["version", "版本"]
+    ];
+    var srcLabel = { remote: "远程", embedded: "内嵌", draft: "本机草稿" }[D.source] || D.source || "?";
+    var html = '<div class="admin-health"><h3>数据健康</h3>';
+    html += '<p class="muted">版本 ' + esc(v.version || "?") + " · 更新于 " + esc(v.updatedAt || "?") +
+      " · 当前来源 " + esc(srcLabel) +
+      (D.lastLoadAt ? " · 本次载入 " + esc(String(D.lastLoadAt).slice(0, 19).replace("T", " ")) : "") + "</p>";
+
+    html += '<table class="gap-table"><thead><tr><th>集合</th><th>条数</th><th>状态</th><th>最近拉取</th></tr></thead><tbody>';
+    sets.forEach(function (s) {
+      var k = s[0], arr = D[k];
+      var n = Array.isArray(arr) ? arr.length : (k === "version" && arr ? 1 : 0);
+      var err = errors[k];
+      html += "<tr><td>" + esc(s[1]) + "</td><td>" + n + "</td><td>" +
+        (err ? '<span class="h-err">' + esc(err) + "</span>" : '<span class="h-ok">正常</span>') +
+        "</td><td>" + esc(fetched[k] ? String(fetched[k]).slice(0, 19).replace("T", " ") : "—") + "</td></tr>";
+    });
+    html += "</tbody></table>";
+
+    var iss = D._expoIssues || {};
+    html += '<h4 class="settings-sub">云展校验</h4><div class="gap-summary">' +
+      '<span class="gap-chip">有效 ' + ((D.exhibitions || []).length) + " 个</span>" +
+      '<span class="gap-chip">剔除脏数据 ' + (iss.dropped || 0) + " 条</span>" +
+      '<span class="gap-chip">自动修正 ' + (iss.fixed || 0) + " 条</span>" +
+      '<span class="gap-chip">重复合并 ' + (iss.duplicates || 0) + " 条</span>" +
+      (iss.restored ? '<span class="gap-chip">已回退最近快照</span>' : "") + "</div>";
+
+    var noCover = [], stale = [], badUrl = [], today = Date.now();
+    (D.exhibitions || []).forEach(function (e) {
+      if (!(window.DATA.images || {})[e.coverKey]) noCover.push(e.title);
+      if (!/^https?:\/\//.test(e.url)) badUrl.push(e.title);
+      if (e.region === "overseas") {
+        var t = e.verifiedAt ? new Date(e.verifiedAt + "T00:00:00").getTime() : NaN;
+        if (!isFinite(t) || (today - t) / 86400000 > 180) stale.push(e.title);
+      }
+    });
+    function brief(arr) {
+      if (!arr.length) return "无";
+      return esc(arr.slice(0, 8).join("、")) + (arr.length > 8 ? " 等 " + arr.length + " 个" : "");
+    }
+    html += '<h4 class="settings-sub">待处理</h4>';
+    html += '<p class="muted">缺少封面（自动回退默认图）：' + brief(noCover) + "</p>";
+    html += '<p class="muted">海外展待人工核验（无核验日期或超过 180 天）：' + brief(stale) + "</p>";
+    html += '<p class="muted">外链格式异常：' + brief(badUrl) + "</p>";
+
+    var poiIds = {}, expoIds = {}, logIds = {};
+    (D.pois || []).forEach(function (p) { poiIds[p.id] = 1; });
+    (D.exhibitions || []).forEach(function (e) { expoIds["expo:" + e.id] = 1; logIds[e.id] = 1; });
+    var favs = App.store.favoriteIds();
+    var orphanFav = favs.filter(function (id) { return !poiIds[id] && !expoIds[id]; });
+    var orphanLog = App.store.getExpoLog().filter(function (x) { return !logIds[x.id]; }).length;
+    html += '<h4 class="settings-sub">本机记录</h4><div class="gap-summary">' +
+      '<span class="gap-chip">收藏 ' + favs.length + " 项</span>" +
+      '<span class="gap-chip">失效收藏 ' + orphanFav.length + " 项</span>" +
+      '<span class="gap-chip">失效浏览日志 ' + orphanLog + " 条</span>" +
+      '<button class="btn-ghost btn-sm" data-action="clean-orphan">清理失效本机记录</button></div>';
+    html += "</div>";
+    return html;
+  }
+
+  function cleanOrphan() {
+    var D = window.DATA;
+    var poiIds = {}, expoIds = {}, logIds = {};
+    (D.pois || []).forEach(function (p) { poiIds[p.id] = 1; });
+    (D.exhibitions || []).forEach(function (e) { expoIds["expo:" + e.id] = 1; logIds[e.id] = 1; });
+    var favs = App.store.getFavorites();
+    var removedFav = 0;
+    Object.keys(favs).forEach(function (id) {
+      if (!poiIds[id] && !expoIds[id]) { delete favs[id]; removedFav++; }
+    });
+    App.store.setFavorites(favs);
+    var log = App.store.getExpoLog();
+    var kept = log.filter(function (x) { return logIds[x.id]; });
+    var removedLog = log.length - kept.length;
+    App.store.setExpoLog(kept);
+    render();
+    App.toast("已清理 " + removedFav + " 项失效收藏、" + removedLog + " 条失效浏览日志");
+  }
+
   function saveForm() {
     var ed = state.editing;
     if (!ed) return;
@@ -625,6 +739,7 @@
         if (confirm("确定清除本机草稿，恢复为线上 / 内嵌数据？")) { App.loader.clearDraft(); location.reload(); }
       }
       else if (act === "merge-remote") { mergeRemote(); }
+      else if (act === "clean-orphan") { cleanOrphan(); }
     });
 
     root.addEventListener("input", function (e) {
