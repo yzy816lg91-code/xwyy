@@ -486,6 +486,8 @@ code { background: rgba(0,0,0,.05); padding: .05rem .35rem; border-radius: 4px; 
 .map-head h2 { margin: 0 0 .2rem; font-size: 1.3rem; }
 .map-head .muted { margin: 0; font-size: .85rem; }
 .map-head-actions { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.map-zoom-controls { display: flex; gap: 2px; }
+.map-zoom-controls .btn-sm { min-width: 32px; padding: .25rem .4rem; font-size: .9rem; }
 .btn-blindbox { font-weight: 600; letter-spacing: .02em; }
 .map-stage { position: relative; margin-top: .8rem; }
 .china-svg { width: 100%; height: auto; max-height: 640px; display: block; }

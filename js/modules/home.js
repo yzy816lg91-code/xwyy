@@ -12,8 +12,8 @@
   var state = { province: null, built: false, scale: 1, transform: { tx: 0, ty: 0, s: 1 }, rafId: 0 };
   var root = null, cityLayer = null, svgElMap = null;
   var LABEL_OFFSET = { "北京": [9, -7], "天津": [11, 9], "上海": [13, 3], "海南": [0, 5], "宁夏": [0, 0] };
-  var LABEL_HIDE = { "香港": 1, "澳门": 1 };
-  var LABEL_SMALL = { "北京": 1, "天津": 1, "上海": 1, "宁夏": 1, "海南": 1, "重庆": 1 };
+  var LABEL_HIDE = {};
+  var LABEL_SMALL = { "北京": 1, "天津": 1, "上海": 1, "宁夏": 1, "海南": 1, "重庆": 1, "香港": 1, "澳门": 1, "台湾": 1 };
 
   /* ---------- 缓动（参考 Mapbox flyTo ease） ---------- */
   var E = {
@@ -280,7 +280,7 @@
     var p = m.provinces.find(function (x) { return x.key === key; });
     if (!p) return;
     var list = citiesOf(key);
-    if (list.length === 1) { goCity(list[0].id); return; }  /* 直辖市直达攻略 */
+    if (list.length === 1 && key !== "香港" && key !== "澳门" && key !== "台湾") { goCity(list[0].id); return; }  /* 直辖市直达攻略 */
     hideTip();
     if (state.province === key) { resetMap(); return; }  /* 同省二次点击 = 取消 */
 
@@ -359,6 +359,7 @@
   function resetMap() {
     if (state.rafId) cancelAnimationFrame(state.rafId); state.rafId = 0;
     state.province = null;
+    state.scale = 1;
     var panel = document.getElementById("province-panel");
     panel.classList.remove("show"); panel.hidden = true;
     document.getElementById("map-reset").hidden = true;
@@ -367,7 +368,7 @@
     clearCityLayer(false);
     setTimeout(function () {
       root.classList.remove("has-active");
-      flyBack();
+      flyBack(function () { applyTransform({ tx: 0, ty: 0, s: 1 }); state.transform = { tx: 0, ty: 0, s: 1 }; });
     }, 260);
   }
 
@@ -391,6 +392,29 @@
         if (App.city && App.city.selectCity) App.city.selectCity(pick.id);
       }, 600);
     });
+
+    /* 缩放控制 */
+    function zoomTo(s) {
+      var m = md();
+      var cur = state.transform;
+      var target = { tx: m.width / 2 - s * (m.width / 2 - cur.tx) / cur.s, ty: m.height / 2 - s * (m.height / 2 - cur.ty) / cur.s, s: s };
+      flyTo(target, { duration: 350 });
+    }
+    document.getElementById("map-zoom-in").addEventListener("click", function () {
+      zoomTo(Math.min(state.transform.s * 1.5, 12));
+    });
+    document.getElementById("map-zoom-out").addEventListener("click", function () {
+      zoomTo(Math.max(state.transform.s / 1.5, 1));
+    });
+    document.getElementById("map-zoom-reset").addEventListener("click", function () {
+      resetMap();
+    });
+    /* 滚轮缩放 */
+    document.getElementById("map-stage").addEventListener("wheel", function (e) {
+      e.preventDefault();
+      var delta = e.deltaY > 0 ? 0.9 : 1.1;
+      zoomTo(U.clamp(state.transform.s * delta, 1, 12));
+    }, { passive: false });
   }
   function build() {
     if (state.built || !md()) return;
