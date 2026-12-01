@@ -303,7 +303,7 @@
   }
 
   function init() {
-    fillCities("beijing", "chengdu");
+    fillCities("", "");
     var dateInput = $("start-date");
     dateInput.value = U.addDays(U.todayStr(), 7);
     dateInput.min = U.todayStr();

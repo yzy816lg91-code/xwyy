@@ -1,4 +1,4 @@
-/* 参考交通班次（车次/航班号+参考时刻，共 472 条）。以 12306/航司实时为准。 */
+/* 参考交通路线（共 487 条）。以 12306、台铁、高铁及航司实时信息为准。 */
 (function () {
   window.DATA = window.DATA || {};
   window.DATA.schedules = [
@@ -5665,9 +5665,8 @@
     "cost": "二等座约99元",
     "cityId": "suzhou",
     "id": "suzhou_sc3"
-  }
-,
-{
+  },
+  {
     "id": "tianjin_sc1",
     "cityId": "tianjin",
     "from": "beijing",
@@ -5702,6 +5701,126 @@
     "station": "白云T2—滨海T2",
     "duration": "约3小时20分",
     "cost": "经济舱约800-1500元"
+  },
+  {
+    "cityId": "hongkong",
+    "from": "shenzhen",
+    "mode": "高铁",
+    "station": "深圳北—香港西九龙",
+    "duration": "约18-25分钟",
+    "cost": "二等座约75元人民币",
+    "note": "多班次；出入境手续与时刻以12306及口岸公告为准",
+    "id": "hongkong_sc1"
+  },
+  {
+    "cityId": "hongkong",
+    "from": "guangzhou",
+    "mode": "高铁",
+    "station": "广州南—香港西九龙",
+    "duration": "约1小时",
+    "cost": "二等座约215元人民币",
+    "note": "多班次；出入境手续与时刻以12306及口岸公告为准",
+    "id": "hongkong_sc2"
+  },
+  {
+    "cityId": "macau",
+    "from": "zhuhai",
+    "mode": "口岸接驳",
+    "station": "珠海拱北口岸—澳门关闸",
+    "duration": "过关时间视客流而定",
+    "cost": "步行过关，市内交通另计",
+    "note": "携带有效证件，以口岸实时开放安排为准",
+    "id": "macau_sc1"
+  },
+  {
+    "cityId": "macau",
+    "from": "hongkong",
+    "mode": "高速客轮",
+    "station": "香港港澳码头—澳门外港或氹仔客运码头",
+    "duration": "约1小时",
+    "cost": "普通舱约175-220港币",
+    "note": "船班、码头及票价以船公司实时公告为准",
+    "id": "macau_sc2"
+  },
+  {
+    "cityId": "taipei",
+    "from": "shanghai",
+    "mode": "飞机",
+    "station": "上海浦东—台湾桃园",
+    "duration": "约2小时",
+    "cost": "经济舱价格浮动",
+    "note": "航线与出入境要求以航司及主管机关公告为准",
+    "id": "taipei_sc1"
+  },
+  {
+    "cityId": "taipei",
+    "from": "kaohsiung",
+    "mode": "高铁",
+    "station": "左营—台北",
+    "duration": "约1小时45分至2小时",
+    "cost": "标准车厢约1490新台币",
+    "note": "以台湾高铁实时班次与票价为准",
+    "id": "taipei_sc2"
+  },
+  {
+    "cityId": "taichung",
+    "from": "taipei",
+    "mode": "高铁",
+    "station": "台北—台中",
+    "duration": "约1小时",
+    "cost": "标准车厢约700新台币",
+    "note": "以台湾高铁实时班次与票价为准",
+    "id": "taichung_sc1"
+  },
+  {
+    "cityId": "taichung",
+    "from": "kaohsiung",
+    "mode": "高铁",
+    "station": "左营—台中",
+    "duration": "约45-60分钟",
+    "cost": "标准车厢约790新台币",
+    "note": "以台湾高铁实时班次与票价为准",
+    "id": "taichung_sc2"
+  },
+  {
+    "cityId": "kaohsiung",
+    "from": "taipei",
+    "mode": "高铁",
+    "station": "台北—左营",
+    "duration": "约1小时45分至2小时",
+    "cost": "标准车厢约1490新台币",
+    "note": "以台湾高铁实时班次与票价为准",
+    "id": "kaohsiung_sc1"
+  },
+  {
+    "cityId": "kaohsiung",
+    "from": "taichung",
+    "mode": "高铁",
+    "station": "台中—左营",
+    "duration": "约45-60分钟",
+    "cost": "标准车厢约790新台币",
+    "note": "以台湾高铁实时班次与票价为准",
+    "id": "kaohsiung_sc2"
+  },
+  {
+    "cityId": "tainan",
+    "from": "taipei",
+    "mode": "高铁",
+    "station": "台北—台南",
+    "duration": "约1小时45分",
+    "cost": "标准车厢约1350新台币",
+    "note": "高铁台南站距市区较远，需转乘台铁或接驳车",
+    "id": "tainan_sc1"
+  },
+  {
+    "cityId": "tainan",
+    "from": "kaohsiung",
+    "mode": "台铁",
+    "station": "高雄—台南",
+    "duration": "约30-50分钟",
+    "cost": "约100-140新台币",
+    "note": "车型与时刻以台铁实时信息为准",
+    "id": "tainan_sc2"
   }
 ];
 })();

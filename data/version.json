@@ -1,12 +1,12 @@
 {
-  "version": "1.6.0",
-  "updatedAt": "2026-12-01",
+  "version": "1.7.0",
+  "updatedAt": "2026-12-02",
   "channel": "remote",
   "counts": {
-    "cities": 338,
-    "pois": 1778,
-    "hotels": 1273,
-    "schedules": 475,
+    "cities": 344,
+    "pois": 3507,
+    "hotels": 2752,
+    "schedules": 487,
     "exhibitions": 56
   },
   "sourceMap": {

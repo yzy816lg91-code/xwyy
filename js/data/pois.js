@@ -1,4 +1,4 @@
-/* POI 数据（景点/美食/饮品，共 1760 条）。sources 为判断依据核心字段。 */
+/* POI 数据（景点/美食/饮品，共 3507 条）。 */
 (function () {
   window.DATA = window.DATA || {};
   window.DATA.pois = [
@@ -58638,9 +58638,8 @@
       "民俗"
     ],
     "cityId": "zhongwei"
-  }
-,
-{
+  },
+  {
     "id": "tj_s1",
     "category": "sight",
     "name": "五大道历史文化街区",
@@ -59227,6 +59226,50200 @@
       "民俗"
     ],
     "cityId": "tianjin"
+  },
+  {
+    "id": "hongkong_s1",
+    "category": "sight",
+    "name": "维多利亚港",
+    "cityId": "hongkong",
+    "area": "kowloon",
+    "address": "尖沙咀海滨至湾仔海滨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "星光大道",
+      "幻彩咏香江"
+    ],
+    "reason": "两岸天际线与渡轮构成香港代表性城市景观",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_s2",
+    "category": "sight",
+    "name": "太平山顶",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "中环山顶缆车总站换乘",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "凌霄阁",
+      "狮子亭"
+    ],
+    "reason": "俯瞰维港与港岛建筑群，黄昏前后景色层次丰富",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_s3",
+    "category": "sight",
+    "name": "香港迪士尼乐园",
+    "cityId": "hongkong",
+    "area": "lantau",
+    "address": "大屿山竹篙湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "奇妙梦想城堡",
+      "灰熊山谷"
+    ],
+    "reason": "以主题园区与现场表演为特色的度假区",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_s4",
+    "category": "sight",
+    "name": "香港海洋公园",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "香港岛黄竹坑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "海洋奇观",
+      "登山缆车"
+    ],
+    "reason": "结合动物展馆、海景与机动游乐设施",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_f1",
+    "category": "food",
+    "name": "兰芳园（中环店）",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "中环结志街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "丝袜奶茶",
+      "猪扒包"
+    ],
+    "reason": "以丝袜奶茶和港式茶餐闻名的老店",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_f2",
+    "category": "food",
+    "name": "添好运（深水埗店）",
+    "cityId": "hongkong",
+    "area": "kowloon",
+    "address": "深水埗福荣街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "酥皮焗叉烧包",
+      "虾饺"
+    ],
+    "reason": "港式点心代表，酥皮叉烧包尤其知名",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_f3",
+    "category": "food",
+    "name": "澳洲牛奶公司",
+    "cityId": "hongkong",
+    "area": "kowloon",
+    "address": "佐敦白加士街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "炒蛋多士",
+      "炖鲜奶"
+    ],
+    "reason": "快节奏茶餐厅体验，炒蛋多士是经典组合",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_f4",
+    "category": "food",
+    "name": "镛记酒家",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "中环威灵顿街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "烧鹅",
+      "皮蛋酸姜"
+    ],
+    "reason": "以炭烧烧鹅闻名的粤菜酒家",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_d1",
+    "category": "drink",
+    "name": "% Arabica（坚尼地城店）",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "坚尼地城海旁",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "拿铁",
+      "海旁咖啡"
+    ],
+    "reason": "在海旁喝咖啡并感受坚尼地城街景",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hongkong_d2",
+    "category": "drink",
+    "name": "公利真料竹蔗水",
+    "cityId": "hongkong",
+    "area": "hongkong_island",
+    "address": "中环荷李活道",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "竹蔗水",
+      "蔗汁糕"
+    ],
+    "reason": "以传统竹蔗水和蔗汁糕闻名的老式凉茶铺",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_s1",
+    "category": "sight",
+    "name": "大三巴牌坊",
+    "cityId": "macau",
+    "area": "peninsula",
+    "address": "澳门半岛大三巴街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "前壁雕刻",
+      "哪吒庙"
+    ],
+    "reason": "圣保禄教堂遗址，是澳门历史城区的重要地标",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_s2",
+    "category": "sight",
+    "name": "澳门威尼斯人度假村",
+    "cityId": "macau",
+    "area": "taipa",
+    "address": "路氹金光大道",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "大运河购物中心",
+      "贡多拉船"
+    ],
+    "reason": "室内运河与综合度假设施形成特色体验",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_s3",
+    "category": "sight",
+    "name": "官也街",
+    "cityId": "macau",
+    "area": "taipa",
+    "address": "氹仔旧城区官也街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "手信店",
+      "葡式建筑"
+    ],
+    "reason": "短小街区汇集澳门小吃、手信与氹仔旧街风貌",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_s4",
+    "category": "sight",
+    "name": "澳门旅游塔",
+    "cityId": "macau",
+    "area": "peninsula",
+    "address": "南湾新填海区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "观光层",
+      "空中漫步"
+    ],
+    "reason": "可从高空俯瞰澳门半岛、氹仔与珠江口",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_f1",
+    "category": "food",
+    "name": "安德鲁饼店（路环总店）",
+    "cityId": "macau",
+    "area": "coloane",
+    "address": "路环市中心",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "葡式蛋挞"
+    ],
+    "reason": "路环老店，酥皮与焦糖蛋奶馅是其标志",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_f2",
+    "category": "food",
+    "name": "玛嘉烈蛋挞（马统领街店）",
+    "cityId": "macau",
+    "area": "peninsula",
+    "address": "澳门半岛马统领街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "葡式蛋挞"
+    ],
+    "reason": "澳门经典蛋挞店之一，适合即买即食",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_f3",
+    "category": "food",
+    "name": "大利来记猪扒包（官也街店）",
+    "cityId": "macau",
+    "area": "taipa",
+    "address": "氹仔官也街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "猪扒包"
+    ],
+    "reason": "以厚实猪扒和香脆面包闻名的澳门小吃",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_f4",
+    "category": "food",
+    "name": "黄枝记（议事亭前地店）",
+    "cityId": "macau",
+    "area": "peninsula",
+    "address": "议事亭前地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "虾子捞面",
+      "鲜虾云吞"
+    ],
+    "reason": "竹升面与鲜虾云吞体现粤式面食传统",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_d1",
+    "category": "drink",
+    "name": "世记咖啡（氹仔店）",
+    "cityId": "macau",
+    "area": "taipa",
+    "address": "氹仔旧城区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "瓦煲咖啡",
+      "咸牛肉厚蛋多士"
+    ],
+    "reason": "以瓦煲咖啡与炭炉小食为特色",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "macau_d2",
+    "category": "drink",
+    "name": "义顺牛奶公司（新马路店）",
+    "cityId": "macau",
+    "area": "peninsula",
+    "address": "新马路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "双皮奶",
+      "姜汁撞奶"
+    ],
+    "reason": "港澳乳制品甜品老店，双皮奶细腻香浓",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_s1",
+    "category": "sight",
+    "name": "台北101",
+    "cityId": "taipei",
+    "area": "xinyi",
+    "address": "信义区信义路五段7号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "观景台",
+      "跨年烟花"
+    ],
+    "reason": "台北天际线地标，可俯瞰盆地与城市街景",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_s2",
+    "category": "sight",
+    "name": "国立故宫博物院",
+    "cityId": "taipei",
+    "area": "shilin",
+    "address": "士林区至善路二段221号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "翠玉白菜",
+      "肉形石"
+    ],
+    "reason": "典藏丰富的中华艺术博物馆，宜预留半天",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_s3",
+    "category": "sight",
+    "name": "艋舺龙山寺",
+    "cityId": "taipei",
+    "area": "wanhua",
+    "address": "万华区广州街211号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "传统庙宇建筑",
+      "艋舺街区"
+    ],
+    "reason": "历史悠久的重要庙宇，木雕与剪黏工艺细致",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_s4",
+    "category": "sight",
+    "name": "象山步道",
+    "cityId": "taipei",
+    "area": "xinyi",
+    "address": "信义区象山步道",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "六巨石",
+      "台北101夜景"
+    ],
+    "reason": "短程登山路可眺望台北101，适合傍晚前往",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_f1",
+    "category": "food",
+    "name": "鼎泰丰（信义店）",
+    "cityId": "taipei",
+    "area": "daan",
+    "address": "大安区信义路二段194号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "小笼包",
+      "红油抄手"
+    ],
+    "reason": "以小笼包皮薄汁多和稳定服务闻名",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_f2",
+    "category": "food",
+    "name": "阜杭豆浆",
+    "cityId": "taipei",
+    "area": "zhongzheng",
+    "address": "中正区忠孝东路一段108号2楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "厚烧饼",
+      "咸豆浆"
+    ],
+    "reason": "台北经典早餐，现做烧饼搭配豆浆",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_f3",
+    "category": "food",
+    "name": "金峰卤肉饭",
+    "cityId": "taipei",
+    "area": "zhongzheng",
+    "address": "中正区罗斯福路一段",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "卤肉饭",
+      "控肉饭"
+    ],
+    "reason": "卤汁咸香、米饭分明，是府城以外的人气台式小吃",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_f4",
+    "category": "food",
+    "name": "士林夜市",
+    "cityId": "taipei",
+    "area": "shilin",
+    "address": "士林区大东路与大南路一带",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "豪大鸡排",
+      "生煎包"
+    ],
+    "reason": "大型夜市集合多种台湾小吃，适合晚间逛吃",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_d1",
+    "category": "drink",
+    "name": "50岚（台北门店）",
+    "cityId": "taipei",
+    "area": "xinyi",
+    "address": "台北市实际营业门店以品牌查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "波霸奶茶",
+      "四季春茶"
+    ],
+    "reason": "台湾连锁手摇茶品牌，糖度冰量可按喜好调整",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taipei_d2",
+    "category": "drink",
+    "name": "春水堂（台北门店）",
+    "cityId": "taipei",
+    "area": "zhongzheng",
+    "address": "台北市实际营业门店以品牌查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "珍珠奶茶",
+      "功夫面"
+    ],
+    "reason": "源自台中的茶馆品牌，以珍珠奶茶和茶餐闻名",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_s1",
+    "category": "sight",
+    "name": "台中国家歌剧院",
+    "cityId": "taichung",
+    "area": "xitun",
+    "address": "西屯区惠来路二段101号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "曲墙建筑",
+      "屋顶花园"
+    ],
+    "reason": "伊东丰雄设计的表演艺术场馆，内部曲面空间独特",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_s2",
+    "category": "sight",
+    "name": "彩虹眷村",
+    "cityId": "taichung",
+    "area": "nantun",
+    "address": "南屯区春安路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "彩绘墙面",
+      "眷村故事"
+    ],
+    "reason": "以鲜明彩绘保留眷村记忆的小型街区",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_s3",
+    "category": "sight",
+    "name": "高美湿地",
+    "cityId": "taichung",
+    "area": "qingshui",
+    "address": "清水区高美湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "木栈道",
+      "风车夕照"
+    ],
+    "reason": "潮间带生态与夕阳景色著名，需留意开放与潮汐信息",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_s4",
+    "category": "sight",
+    "name": "宫原眼科",
+    "cityId": "taichung",
+    "area": "central",
+    "address": "中区中山路20号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "历史建筑",
+      "冰淇淋"
+    ],
+    "reason": "旧眼科建筑活化而成的甜点与伴手礼空间",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_f1",
+    "category": "food",
+    "name": "逢甲夜市",
+    "cityId": "taichung",
+    "area": "xitun",
+    "address": "西屯区逢甲路一带",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "大肠包小肠",
+      "日船章鱼小丸子"
+    ],
+    "reason": "台中大型夜市，小吃选择密集",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_f2",
+    "category": "food",
+    "name": "阿水狮猪脚大王",
+    "cityId": "taichung",
+    "area": "central",
+    "address": "台中市中区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "猪脚面线",
+      "卤猪脚"
+    ],
+    "reason": "以卤猪脚和猪脚面线闻名的台中老店",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_f3",
+    "category": "food",
+    "name": "台中肉员",
+    "cityId": "taichung",
+    "area": "central",
+    "address": "台中市中区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "肉圆",
+      "米糕"
+    ],
+    "reason": "经营多年的传统肉圆店，搭配甜辣酱食用",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_f4",
+    "category": "food",
+    "name": "庙东清水排骨酥面",
+    "cityId": "taichung",
+    "area": "fengyuan",
+    "address": "丰原区庙东夜市",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "清水排骨酥面"
+    ],
+    "reason": "庙东夜市代表小吃，排骨酥香、汤头浓郁",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_d1",
+    "category": "drink",
+    "name": "春水堂（四维店）",
+    "cityId": "taichung",
+    "area": "west",
+    "address": "西区四维街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "珍珠奶茶",
+      "冻顶乌龙茶"
+    ],
+    "reason": "珍珠奶茶发源地之一，能体验台中茶馆文化",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taichung_d2",
+    "category": "drink",
+    "name": "吃茶三千（台中概念店）",
+    "cityId": "taichung",
+    "area": "nantun",
+    "address": "南屯区大英街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "国王珍珠奶茶",
+      "现萃茶"
+    ],
+    "reason": "以现萃茶与品牌茶空间为特色的台中茶饮店",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_s1",
+    "category": "sight",
+    "name": "驳二艺术特区",
+    "cityId": "kaohsiung",
+    "area": "yancheng",
+    "address": "盐埕区大勇路1号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "仓库群",
+      "轻轨艺术街区"
+    ],
+    "reason": "旧港仓库转型为展览、设计与文创空间",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_s2",
+    "category": "sight",
+    "name": "爱河",
+    "cityId": "kaohsiung",
+    "area": "yancheng",
+    "address": "高雄爱河沿岸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "爱河湾",
+      "夜景"
+    ],
+    "reason": "贯穿市区的河川景观带，入夜后适合散步",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_s3",
+    "category": "sight",
+    "name": "旗津半岛",
+    "cityId": "kaohsiung",
+    "area": "qijin",
+    "address": "旗津区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "旗津老街",
+      "旗后灯塔"
+    ],
+    "reason": "乘渡轮体验港都风光，可串联老街与海岸",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_s4",
+    "category": "sight",
+    "name": "莲池潭龙虎塔",
+    "cityId": "kaohsiung",
+    "area": "zuoying",
+    "address": "左营区莲潭路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "龙虎塔",
+      "湖畔庙宇"
+    ],
+    "reason": "左营代表景点，湖中双塔色彩鲜明",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_f1",
+    "category": "food",
+    "name": "六合观光夜市",
+    "cityId": "kaohsiung",
+    "area": "xinxing",
+    "address": "新兴区六合二路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "海鲜粥",
+      "盐蒸虾"
+    ],
+    "reason": "高雄知名观光夜市，交通方便、小吃集中",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_f2",
+    "category": "food",
+    "name": "老牌白糖粿",
+    "cityId": "kaohsiung",
+    "area": "lingya",
+    "address": "高雄市苓雅区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "白糖粿"
+    ],
+    "reason": "现炸糯米点心外酥内软，裹花生粉与糖粉",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_f3",
+    "category": "food",
+    "name": "鸭肉珍",
+    "cityId": "kaohsiung",
+    "area": "yancheng",
+    "address": "盐埕区五福四路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "鸭腿饭",
+      "鸭肉切盘"
+    ],
+    "reason": "以鸭肉饭与切盘闻名的在地老店",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_f4",
+    "category": "food",
+    "name": "港园牛肉面",
+    "cityId": "kaohsiung",
+    "area": "yancheng",
+    "address": "盐埕区大成街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "牛肉拌面",
+      "牛肉面"
+    ],
+    "reason": "盐埕人气面食店，拌面与牛肉汤头皆有特色",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_d1",
+    "category": "drink",
+    "name": "桦达奶茶（盐埕总店）",
+    "cityId": "kaohsiung",
+    "area": "yancheng",
+    "address": "盐埕区新乐街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "桦达奶茶",
+      "普洱茶"
+    ],
+    "reason": "高雄老牌奶茶店，以固定比例调配的茶奶风味闻名",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaohsiung_d2",
+    "category": "drink",
+    "name": "郑老牌木瓜牛乳（六合夜市店）",
+    "cityId": "kaohsiung",
+    "area": "xinxing",
+    "address": "新兴区六合夜市",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "木瓜牛乳"
+    ],
+    "reason": "六合夜市常见饮品代表，现打木瓜与牛奶香气浓郁",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_s1",
+    "category": "sight",
+    "name": "赤崁楼",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区民族路二段212号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "普罗民遮城遗址",
+      "碑林"
+    ],
+    "reason": "台南历史地标，建筑与碑刻呈现府城变迁",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_s2",
+    "category": "sight",
+    "name": "安平古堡",
+    "cityId": "tainan",
+    "area": "anping",
+    "address": "安平区国胜路82号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "热兰遮城遗址",
+      "瞭望台"
+    ],
+    "reason": "荷兰时期城堡遗址，可与安平老街串联",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_s3",
+    "category": "sight",
+    "name": "台南孔子庙",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区南门路2号",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "大成殿",
+      "明伦堂"
+    ],
+    "reason": "有全台首学之称，建筑格局庄严完整",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_s4",
+    "category": "sight",
+    "name": "四草绿色隧道",
+    "cityId": "tainan",
+    "area": "annan",
+    "address": "安南区四草大众庙周边",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.7,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "红树林",
+      "竹筏游船"
+    ],
+    "reason": "乘船穿行红树林水道，观察湿地生态",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 3,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_f1",
+    "category": "food",
+    "name": "阿堂咸粥",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区西门路二段",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "综合咸粥",
+      "油条"
+    ],
+    "reason": "台南经典早餐，虱目鱼咸粥配油条",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_f2",
+    "category": "food",
+    "name": "文章牛肉汤",
+    "cityId": "tainan",
+    "area": "anping",
+    "address": "台南市安平区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "牛肉汤",
+      "牛腩汤"
+    ],
+    "reason": "以温体牛肉现冲热汤呈现鲜甜口感",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_f3",
+    "category": "food",
+    "name": "度小月担仔面（中正店）",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区中正路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "担仔面",
+      "肉燥"
+    ],
+    "reason": "百年担仔面品牌，小碗面食讲究肉燥与虾汤",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_f4",
+    "category": "food",
+    "name": "国华街小吃",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区国华街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "碗粿",
+      "春卷"
+    ],
+    "reason": "府城小吃密集街区，适合分次少量品尝",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_d1",
+    "category": "drink",
+    "name": "双生绿豆沙牛奶",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "台南市中西区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "绿豆沙牛奶"
+    ],
+    "reason": "以细致绿豆沙搭配鲜奶，是台南人气饮品",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tainan_d2",
+    "category": "drink",
+    "name": "义丰冬瓜茶（武庙店）",
+    "cityId": "tainan",
+    "area": "westcentral",
+    "address": "中西区永福路二段",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "编辑精选·真实知名地点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以官方或门店实时信息为准",
+    "signature": [
+      "冬瓜茶",
+      "冬瓜柠檬"
+    ],
+    "reason": "传统冬瓜茶店，甜香清爽适合府城漫步时饮用",
+    "openHours": "以官方或门店实时公告为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "茶饮咖啡",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shijiazhuang_s3",
+    "category": "sight",
+    "name": "西柏坡",
+    "cityId": "shijiazhuang",
+    "area": "center",
+    "address": "石家庄·西柏坡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西柏坡"
+    ],
+    "reason": "西柏坡是石家庄具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shijiazhuang_s4",
+    "category": "sight",
+    "name": "赵州桥",
+    "cityId": "shijiazhuang",
+    "area": "center",
+    "address": "石家庄·赵州桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "赵州桥"
+    ],
+    "reason": "赵州桥是石家庄具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shijiazhuang_f3",
+    "category": "food",
+    "name": "金凤扒鸡",
+    "cityId": "shijiazhuang",
+    "area": "center",
+    "address": "石家庄·金凤扒鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "金凤扒鸡"
+    ],
+    "reason": "金凤扒鸡体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shijiazhuang_f4",
+    "category": "food",
+    "name": "正定缸炉烧饼",
+    "cityId": "shijiazhuang",
+    "area": "center",
+    "address": "石家庄·正定缸炉烧饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "正定缸炉烧饼"
+    ],
+    "reason": "正定缸炉烧饼体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shijiazhuang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（石家庄门店）",
+    "cityId": "shijiazhuang",
+    "area": "center",
+    "address": "石家庄实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tangshan_s3",
+    "category": "sight",
+    "name": "唐山南湖旅游景区",
+    "cityId": "tangshan",
+    "area": "scenic",
+    "address": "唐山·唐山南湖旅游景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "唐山南湖旅游景区"
+    ],
+    "reason": "唐山南湖旅游景区是唐山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tangshan_s4",
+    "category": "sight",
+    "name": "滦州古城",
+    "cityId": "tangshan",
+    "area": "scenic",
+    "address": "唐山·滦州古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "滦州古城"
+    ],
+    "reason": "滦州古城是唐山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tangshan_f3",
+    "category": "food",
+    "name": "唐山棋子烧饼",
+    "cityId": "tangshan",
+    "area": "center",
+    "address": "唐山·唐山棋子烧饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "唐山棋子烧饼"
+    ],
+    "reason": "唐山棋子烧饼体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tangshan_f4",
+    "category": "food",
+    "name": "迁西板栗",
+    "cityId": "tangshan",
+    "area": "center",
+    "address": "唐山·迁西板栗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "迁西板栗"
+    ],
+    "reason": "迁西板栗体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tangshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（唐山门店）",
+    "cityId": "tangshan",
+    "area": "center",
+    "address": "唐山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qinhuangdao_s3",
+    "category": "sight",
+    "name": "祖山风景区",
+    "cityId": "qinhuangdao",
+    "area": "scenic",
+    "address": "秦皇岛·祖山风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "祖山风景区"
+    ],
+    "reason": "祖山风景区是秦皇岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinhuangdao_s4",
+    "category": "sight",
+    "name": "秦皇岛野生动物园",
+    "cityId": "qinhuangdao",
+    "area": "scenic",
+    "address": "秦皇岛·秦皇岛野生动物园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "秦皇岛野生动物园"
+    ],
+    "reason": "秦皇岛野生动物园是秦皇岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinhuangdao_f3",
+    "category": "food",
+    "name": "秦皇岛浑锅",
+    "cityId": "qinhuangdao",
+    "area": "center",
+    "address": "秦皇岛·秦皇岛浑锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "秦皇岛浑锅"
+    ],
+    "reason": "秦皇岛浑锅体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinhuangdao_f4",
+    "category": "food",
+    "name": "杨肠子火腿",
+    "cityId": "qinhuangdao",
+    "area": "center",
+    "address": "秦皇岛·杨肠子火腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "杨肠子火腿"
+    ],
+    "reason": "杨肠子火腿体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinhuangdao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（秦皇岛门店）",
+    "cityId": "qinhuangdao",
+    "area": "center",
+    "address": "秦皇岛实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "handan_s3",
+    "category": "sight",
+    "name": "娲皇宫",
+    "cityId": "handan",
+    "area": "scenic",
+    "address": "邯郸·娲皇宫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "娲皇宫"
+    ],
+    "reason": "娲皇宫是邯郸具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "handan_s4",
+    "category": "sight",
+    "name": "响堂山石窟",
+    "cityId": "handan",
+    "area": "scenic",
+    "address": "邯郸·响堂山石窟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "响堂山石窟"
+    ],
+    "reason": "响堂山石窟是邯郸具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "handan_f3",
+    "category": "food",
+    "name": "大名二毛烧鸡",
+    "cityId": "handan",
+    "area": "center",
+    "address": "邯郸·大名二毛烧鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大名二毛烧鸡"
+    ],
+    "reason": "大名二毛烧鸡体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "handan_f4",
+    "category": "food",
+    "name": "武安拉面",
+    "cityId": "handan",
+    "area": "center",
+    "address": "邯郸·武安拉面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "武安拉面"
+    ],
+    "reason": "武安拉面体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "handan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（邯郸门店）",
+    "cityId": "handan",
+    "area": "center",
+    "address": "邯郸实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xingtai_s3",
+    "category": "sight",
+    "name": "崆山白云洞",
+    "cityId": "xingtai",
+    "area": "scenic",
+    "address": "邢台·崆山白云洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "崆山白云洞"
+    ],
+    "reason": "崆山白云洞是邢台具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingtai_s4",
+    "category": "sight",
+    "name": "天河山",
+    "cityId": "xingtai",
+    "area": "scenic",
+    "address": "邢台·天河山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天河山"
+    ],
+    "reason": "天河山是邢台具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingtai_f3",
+    "category": "food",
+    "name": "黑家饺子",
+    "cityId": "xingtai",
+    "area": "center",
+    "address": "邢台·黑家饺子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黑家饺子"
+    ],
+    "reason": "黑家饺子体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingtai_f4",
+    "category": "food",
+    "name": "内丘挂汁肉",
+    "cityId": "xingtai",
+    "area": "center",
+    "address": "邢台·内丘挂汁肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "内丘挂汁肉"
+    ],
+    "reason": "内丘挂汁肉体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingtai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（邢台门店）",
+    "cityId": "xingtai",
+    "area": "center",
+    "address": "邢台实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baoding_s3",
+    "category": "sight",
+    "name": "野三坡",
+    "cityId": "baoding",
+    "area": "scenic",
+    "address": "保定·野三坡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "野三坡"
+    ],
+    "reason": "野三坡是保定具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoding_s4",
+    "category": "sight",
+    "name": "狼牙山",
+    "cityId": "baoding",
+    "area": "scenic",
+    "address": "保定·狼牙山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "狼牙山"
+    ],
+    "reason": "狼牙山是保定具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoding_f3",
+    "category": "food",
+    "name": "保定牛肉罩饼",
+    "cityId": "baoding",
+    "area": "center",
+    "address": "保定·保定牛肉罩饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "保定牛肉罩饼"
+    ],
+    "reason": "保定牛肉罩饼体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoding_f4",
+    "category": "food",
+    "name": "定州焖子",
+    "cityId": "baoding",
+    "area": "center",
+    "address": "保定·定州焖子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "定州焖子"
+    ],
+    "reason": "定州焖子体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoding_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（保定门店）",
+    "cityId": "baoding",
+    "area": "center",
+    "address": "保定实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhangjiakou_s3",
+    "category": "sight",
+    "name": "张北草原天路",
+    "cityId": "zhangjiakou",
+    "area": "scenic",
+    "address": "张家口·张北草原天路",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张北草原天路"
+    ],
+    "reason": "张北草原天路是张家口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiakou_s4",
+    "category": "sight",
+    "name": "暖泉古镇",
+    "cityId": "zhangjiakou",
+    "area": "scenic",
+    "address": "张家口·暖泉古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "暖泉古镇"
+    ],
+    "reason": "暖泉古镇是张家口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiakou_f3",
+    "category": "food",
+    "name": "蔚县黄糕",
+    "cityId": "zhangjiakou",
+    "area": "center",
+    "address": "张家口·蔚县黄糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "蔚县黄糕"
+    ],
+    "reason": "蔚县黄糕体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiakou_f4",
+    "category": "food",
+    "name": "怀安豆腐皮",
+    "cityId": "zhangjiakou",
+    "area": "center",
+    "address": "张家口·怀安豆腐皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "怀安豆腐皮"
+    ],
+    "reason": "怀安豆腐皮体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiakou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（张家口门店）",
+    "cityId": "zhangjiakou",
+    "area": "center",
+    "address": "张家口实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chengde_s3",
+    "category": "sight",
+    "name": "金山岭长城",
+    "cityId": "chengde",
+    "area": "scenic",
+    "address": "承德·金山岭长城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金山岭长城"
+    ],
+    "reason": "金山岭长城是承德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chengde_s4",
+    "category": "sight",
+    "name": "木兰围场",
+    "cityId": "chengde",
+    "area": "scenic",
+    "address": "承德·木兰围场",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "木兰围场"
+    ],
+    "reason": "木兰围场是承德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chengde_f3",
+    "category": "food",
+    "name": "承德荞面饸饹",
+    "cityId": "chengde",
+    "area": "center",
+    "address": "承德·承德荞面饸饹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "承德荞面饸饹"
+    ],
+    "reason": "承德荞面饸饹体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chengde_f4",
+    "category": "food",
+    "name": "承德驴打滚",
+    "cityId": "chengde",
+    "area": "center",
+    "address": "承德·承德驴打滚",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "承德驴打滚"
+    ],
+    "reason": "承德驴打滚体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chengde_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（承德门店）",
+    "cityId": "chengde",
+    "area": "center",
+    "address": "承德实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "cangzhou_s3",
+    "category": "sight",
+    "name": "南大港湿地",
+    "cityId": "cangzhou",
+    "area": "scenic",
+    "address": "沧州·南大港湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南大港湿地"
+    ],
+    "reason": "南大港湿地是沧州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "cangzhou_s4",
+    "category": "sight",
+    "name": "河间府署",
+    "cityId": "cangzhou",
+    "area": "scenic",
+    "address": "沧州·河间府署",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "河间府署"
+    ],
+    "reason": "河间府署是沧州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "cangzhou_f3",
+    "category": "food",
+    "name": "沧州羊肠汤",
+    "cityId": "cangzhou",
+    "area": "center",
+    "address": "沧州·沧州羊肠汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沧州羊肠汤"
+    ],
+    "reason": "沧州羊肠汤体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "cangzhou_f4",
+    "category": "food",
+    "name": "泊头老豆腐",
+    "cityId": "cangzhou",
+    "area": "center",
+    "address": "沧州·泊头老豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泊头老豆腐"
+    ],
+    "reason": "泊头老豆腐体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "cangzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（沧州门店）",
+    "cityId": "cangzhou",
+    "area": "center",
+    "address": "沧州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "langfang_s3",
+    "category": "sight",
+    "name": "胜芳古镇",
+    "cityId": "langfang",
+    "area": "scenic",
+    "address": "廊坊·胜芳古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "胜芳古镇"
+    ],
+    "reason": "胜芳古镇是廊坊具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "langfang_s4",
+    "category": "sight",
+    "name": "大厂民族宫",
+    "cityId": "langfang",
+    "area": "scenic",
+    "address": "廊坊·大厂民族宫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大厂民族宫"
+    ],
+    "reason": "大厂民族宫是廊坊具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "langfang_f3",
+    "category": "food",
+    "name": "三河熏鸡",
+    "cityId": "langfang",
+    "area": "center",
+    "address": "廊坊·三河熏鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三河熏鸡"
+    ],
+    "reason": "三河熏鸡体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "langfang_f4",
+    "category": "food",
+    "name": "固安炖吊子",
+    "cityId": "langfang",
+    "area": "center",
+    "address": "廊坊·固安炖吊子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "固安炖吊子"
+    ],
+    "reason": "固安炖吊子体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "langfang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（廊坊门店）",
+    "cityId": "langfang",
+    "area": "center",
+    "address": "廊坊实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hengshui_s3",
+    "category": "sight",
+    "name": "武强年画博物馆",
+    "cityId": "hengshui",
+    "area": "scenic",
+    "address": "衡水·武强年画博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "武强年画博物馆"
+    ],
+    "reason": "武强年画博物馆是衡水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengshui_s4",
+    "category": "sight",
+    "name": "宝云寺",
+    "cityId": "hengshui",
+    "area": "scenic",
+    "address": "衡水·宝云寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宝云寺"
+    ],
+    "reason": "宝云寺是衡水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengshui_f3",
+    "category": "food",
+    "name": "饶阳豆腐脑",
+    "cityId": "hengshui",
+    "area": "center",
+    "address": "衡水·饶阳豆腐脑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "饶阳豆腐脑"
+    ],
+    "reason": "饶阳豆腐脑体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengshui_f4",
+    "category": "food",
+    "name": "深州蜜桃",
+    "cityId": "hengshui",
+    "area": "center",
+    "address": "衡水·深州蜜桃",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "深州蜜桃"
+    ],
+    "reason": "深州蜜桃体现河北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengshui_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（衡水门店）",
+    "cityId": "hengshui",
+    "area": "center",
+    "address": "衡水实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "taiyuan_s3",
+    "category": "sight",
+    "name": "双塔寺",
+    "cityId": "taiyuan",
+    "area": "scenic",
+    "address": "太原·双塔寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "双塔寺"
+    ],
+    "reason": "双塔寺是太原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taiyuan_s4",
+    "category": "sight",
+    "name": "晋阳古城考古博物馆",
+    "cityId": "taiyuan",
+    "area": "scenic",
+    "address": "太原·晋阳古城考古博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "晋阳古城考古博物馆"
+    ],
+    "reason": "晋阳古城考古博物馆是太原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taiyuan_f3",
+    "category": "food",
+    "name": "太原过油肉",
+    "cityId": "taiyuan",
+    "area": "center",
+    "address": "太原·太原过油肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "太原过油肉"
+    ],
+    "reason": "太原过油肉体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taiyuan_f4",
+    "category": "food",
+    "name": "认一力蒸饺",
+    "cityId": "taiyuan",
+    "area": "center",
+    "address": "太原·认一力蒸饺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "认一力蒸饺"
+    ],
+    "reason": "认一力蒸饺体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taiyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（太原门店）",
+    "cityId": "taiyuan",
+    "area": "center",
+    "address": "太原实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "datong_s3",
+    "category": "sight",
+    "name": "华严寺",
+    "cityId": "datong",
+    "area": "scenic",
+    "address": "大同·华严寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "华严寺"
+    ],
+    "reason": "华严寺是大同具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "datong_s4",
+    "category": "sight",
+    "name": "大同古城墙",
+    "cityId": "datong",
+    "area": "scenic",
+    "address": "大同·大同古城墙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大同古城墙"
+    ],
+    "reason": "大同古城墙是大同具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "datong_f3",
+    "category": "food",
+    "name": "大同羊杂",
+    "cityId": "datong",
+    "area": "center",
+    "address": "大同·大同羊杂",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大同羊杂"
+    ],
+    "reason": "大同羊杂体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "datong_f4",
+    "category": "food",
+    "name": "百花烧麦",
+    "cityId": "datong",
+    "area": "center",
+    "address": "大同·百花烧麦",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "百花烧麦"
+    ],
+    "reason": "百花烧麦体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "datong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（大同门店）",
+    "cityId": "datong",
+    "area": "center",
+    "address": "大同实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yangquan_s3",
+    "category": "sight",
+    "name": "大汖古村",
+    "cityId": "yangquan",
+    "area": "scenic",
+    "address": "阳泉·大汖古村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大汖古村"
+    ],
+    "reason": "大汖古村是阳泉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangquan_s4",
+    "category": "sight",
+    "name": "平定冠山",
+    "cityId": "yangquan",
+    "area": "scenic",
+    "address": "阳泉·平定冠山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "平定冠山"
+    ],
+    "reason": "平定冠山是阳泉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangquan_f3",
+    "category": "food",
+    "name": "阳泉压饼",
+    "cityId": "yangquan",
+    "area": "center",
+    "address": "阳泉·阳泉压饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阳泉压饼"
+    ],
+    "reason": "阳泉压饼体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangquan_f4",
+    "category": "food",
+    "name": "盂县桃仁月饼",
+    "cityId": "yangquan",
+    "area": "center",
+    "address": "阳泉·盂县桃仁月饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盂县桃仁月饼"
+    ],
+    "reason": "盂县桃仁月饼体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangquan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阳泉门店）",
+    "cityId": "yangquan",
+    "area": "center",
+    "address": "阳泉实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changzhi_s3",
+    "category": "sight",
+    "name": "通天峡",
+    "cityId": "changzhi",
+    "area": "scenic",
+    "address": "长治·通天峡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "通天峡"
+    ],
+    "reason": "通天峡是长治具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhi_s4",
+    "category": "sight",
+    "name": "黄崖洞",
+    "cityId": "changzhi",
+    "area": "scenic",
+    "address": "长治·黄崖洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黄崖洞"
+    ],
+    "reason": "黄崖洞是长治具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhi_f3",
+    "category": "food",
+    "name": "长子炒饼",
+    "cityId": "changzhi",
+    "area": "center",
+    "address": "长治·长子炒饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "长子炒饼"
+    ],
+    "reason": "长子炒饼体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhi_f4",
+    "category": "food",
+    "name": "沁县干馍",
+    "cityId": "changzhi",
+    "area": "center",
+    "address": "长治·沁县干馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沁县干馍"
+    ],
+    "reason": "沁县干馍体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（长治门店）",
+    "cityId": "changzhi",
+    "area": "center",
+    "address": "长治实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jincheng_s3",
+    "category": "sight",
+    "name": "珏山",
+    "cityId": "jincheng",
+    "area": "scenic",
+    "address": "晋城·珏山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "珏山"
+    ],
+    "reason": "珏山是晋城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jincheng_s4",
+    "category": "sight",
+    "name": "司徒小镇",
+    "cityId": "jincheng",
+    "area": "scenic",
+    "address": "晋城·司徒小镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "司徒小镇"
+    ],
+    "reason": "司徒小镇是晋城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jincheng_f3",
+    "category": "food",
+    "name": "晋城十大碗",
+    "cityId": "jincheng",
+    "area": "center",
+    "address": "晋城·晋城十大碗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "晋城十大碗"
+    ],
+    "reason": "晋城十大碗体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jincheng_f4",
+    "category": "food",
+    "name": "晋城馔面",
+    "cityId": "jincheng",
+    "area": "center",
+    "address": "晋城·晋城馔面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "晋城馔面"
+    ],
+    "reason": "晋城馔面体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jincheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（晋城门店）",
+    "cityId": "jincheng",
+    "area": "center",
+    "address": "晋城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shuozhou_s3",
+    "category": "sight",
+    "name": "杀虎口",
+    "cityId": "shuozhou",
+    "area": "scenic",
+    "address": "朔州·杀虎口",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "杀虎口"
+    ],
+    "reason": "杀虎口是朔州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuozhou_s4",
+    "category": "sight",
+    "name": "广武长城",
+    "cityId": "shuozhou",
+    "area": "scenic",
+    "address": "朔州·广武长城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "广武长城"
+    ],
+    "reason": "广武长城是朔州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuozhou_f3",
+    "category": "food",
+    "name": "朔州烫面饺",
+    "cityId": "shuozhou",
+    "area": "center",
+    "address": "朔州·朔州烫面饺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "朔州烫面饺"
+    ],
+    "reason": "朔州烫面饺体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuozhou_f4",
+    "category": "food",
+    "name": "应县凉粉",
+    "cityId": "shuozhou",
+    "area": "center",
+    "address": "朔州·应县凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "应县凉粉"
+    ],
+    "reason": "应县凉粉体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuozhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（朔州门店）",
+    "cityId": "shuozhou",
+    "area": "center",
+    "address": "朔州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jinzhong_s3",
+    "category": "sight",
+    "name": "绵山",
+    "cityId": "jinzhong",
+    "area": "scenic",
+    "address": "晋中·绵山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "绵山"
+    ],
+    "reason": "绵山是晋中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhong_s4",
+    "category": "sight",
+    "name": "王家大院",
+    "cityId": "jinzhong",
+    "area": "scenic",
+    "address": "晋中·王家大院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "王家大院"
+    ],
+    "reason": "王家大院是晋中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhong_f3",
+    "category": "food",
+    "name": "榆次灌肠",
+    "cityId": "jinzhong",
+    "area": "center",
+    "address": "晋中·榆次灌肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "榆次灌肠"
+    ],
+    "reason": "榆次灌肠体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhong_f4",
+    "category": "food",
+    "name": "寿阳豆腐干",
+    "cityId": "jinzhong",
+    "area": "center",
+    "address": "晋中·寿阳豆腐干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "寿阳豆腐干"
+    ],
+    "reason": "寿阳豆腐干体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（晋中门店）",
+    "cityId": "jinzhong",
+    "area": "center",
+    "address": "晋中实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yuncheng_s3",
+    "category": "sight",
+    "name": "永乐宫",
+    "cityId": "yuncheng",
+    "area": "scenic",
+    "address": "运城·永乐宫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "永乐宫"
+    ],
+    "reason": "永乐宫是运城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuncheng_s4",
+    "category": "sight",
+    "name": "普救寺",
+    "cityId": "yuncheng",
+    "area": "scenic",
+    "address": "运城·普救寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "普救寺"
+    ],
+    "reason": "普救寺是运城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuncheng_f3",
+    "category": "food",
+    "name": "运城大盘鸡",
+    "cityId": "yuncheng",
+    "area": "center",
+    "address": "运城·运城大盘鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "运城大盘鸡"
+    ],
+    "reason": "运城大盘鸡体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuncheng_f4",
+    "category": "food",
+    "name": "稷山麻花",
+    "cityId": "yuncheng",
+    "area": "center",
+    "address": "运城·稷山麻花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "稷山麻花"
+    ],
+    "reason": "稷山麻花体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuncheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（运城门店）",
+    "cityId": "yuncheng",
+    "area": "center",
+    "address": "运城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xinzhou_s3",
+    "category": "sight",
+    "name": "芦芽山",
+    "cityId": "xinzhou",
+    "area": "scenic",
+    "address": "忻州·芦芽山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "芦芽山"
+    ],
+    "reason": "芦芽山是忻州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinzhou_s4",
+    "category": "sight",
+    "name": "老牛湾",
+    "cityId": "xinzhou",
+    "area": "scenic",
+    "address": "忻州·老牛湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "老牛湾"
+    ],
+    "reason": "老牛湾是忻州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinzhou_f3",
+    "category": "food",
+    "name": "神池月饼",
+    "cityId": "xinzhou",
+    "area": "center",
+    "address": "忻州·神池月饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "神池月饼"
+    ],
+    "reason": "神池月饼体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinzhou_f4",
+    "category": "food",
+    "name": "原平锅魁",
+    "cityId": "xinzhou",
+    "area": "center",
+    "address": "忻州·原平锅魁",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "原平锅魁"
+    ],
+    "reason": "原平锅魁体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（忻州门店）",
+    "cityId": "xinzhou",
+    "area": "center",
+    "address": "忻州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "linfen_s3",
+    "category": "sight",
+    "name": "云丘山",
+    "cityId": "linfen",
+    "area": "scenic",
+    "address": "临汾·云丘山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云丘山"
+    ],
+    "reason": "云丘山是临汾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linfen_s4",
+    "category": "sight",
+    "name": "尧庙",
+    "cityId": "linfen",
+    "area": "scenic",
+    "address": "临汾·尧庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "尧庙"
+    ],
+    "reason": "尧庙是临汾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linfen_f3",
+    "category": "food",
+    "name": "翼城生炒面",
+    "cityId": "linfen",
+    "area": "center",
+    "address": "临汾·翼城生炒面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "翼城生炒面"
+    ],
+    "reason": "翼城生炒面体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linfen_f4",
+    "category": "food",
+    "name": "曲沃羊汤",
+    "cityId": "linfen",
+    "area": "center",
+    "address": "临汾·曲沃羊汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "曲沃羊汤"
+    ],
+    "reason": "曲沃羊汤体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linfen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（临汾门店）",
+    "cityId": "linfen",
+    "area": "center",
+    "address": "临汾实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lvliang_s3",
+    "category": "sight",
+    "name": "北武当山",
+    "cityId": "lvliang",
+    "area": "scenic",
+    "address": "吕梁·北武当山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北武当山"
+    ],
+    "reason": "北武当山是吕梁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lvliang_s4",
+    "category": "sight",
+    "name": "庞泉沟",
+    "cityId": "lvliang",
+    "area": "scenic",
+    "address": "吕梁·庞泉沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "庞泉沟"
+    ],
+    "reason": "庞泉沟是吕梁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lvliang_f3",
+    "category": "food",
+    "name": "临县大烩菜",
+    "cityId": "lvliang",
+    "area": "center",
+    "address": "吕梁·临县大烩菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临县大烩菜"
+    ],
+    "reason": "临县大烩菜体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lvliang_f4",
+    "category": "food",
+    "name": "孝义火烧",
+    "cityId": "lvliang",
+    "area": "center",
+    "address": "吕梁·孝义火烧",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "孝义火烧"
+    ],
+    "reason": "孝义火烧体现山西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lvliang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（吕梁门店）",
+    "cityId": "lvliang",
+    "area": "center",
+    "address": "吕梁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huhehaote_s3",
+    "category": "sight",
+    "name": "昭君博物院",
+    "cityId": "huhehaote",
+    "area": "scenic",
+    "address": "呼和浩特·昭君博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "昭君博物院"
+    ],
+    "reason": "昭君博物院是呼和浩特具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huhehaote_s4",
+    "category": "sight",
+    "name": "将军衙署博物院",
+    "cityId": "huhehaote",
+    "area": "scenic",
+    "address": "呼和浩特·将军衙署博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "将军衙署博物院"
+    ],
+    "reason": "将军衙署博物院是呼和浩特具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huhehaote_f3",
+    "category": "food",
+    "name": "托县炖鱼",
+    "cityId": "huhehaote",
+    "area": "center",
+    "address": "呼和浩特·托县炖鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "托县炖鱼"
+    ],
+    "reason": "托县炖鱼体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huhehaote_f4",
+    "category": "food",
+    "name": "和林炖羊肉",
+    "cityId": "huhehaote",
+    "area": "center",
+    "address": "呼和浩特·和林炖羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "和林炖羊肉"
+    ],
+    "reason": "和林炖羊肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huhehaote_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（呼和浩特门店）",
+    "cityId": "huhehaote",
+    "area": "center",
+    "address": "呼和浩特实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baotou_s3",
+    "category": "sight",
+    "name": "北方兵器城",
+    "cityId": "baotou",
+    "area": "scenic",
+    "address": "包头·北方兵器城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北方兵器城"
+    ],
+    "reason": "北方兵器城是包头具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baotou_s4",
+    "category": "sight",
+    "name": "美岱召",
+    "cityId": "baotou",
+    "area": "scenic",
+    "address": "包头·美岱召",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "美岱召"
+    ],
+    "reason": "美岱召是包头具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baotou_f3",
+    "category": "food",
+    "name": "固阳莜面",
+    "cityId": "baotou",
+    "area": "center",
+    "address": "包头·固阳莜面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "固阳莜面"
+    ],
+    "reason": "固阳莜面体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baotou_f4",
+    "category": "food",
+    "name": "达茂手把肉",
+    "cityId": "baotou",
+    "area": "center",
+    "address": "包头·达茂手把肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "达茂手把肉"
+    ],
+    "reason": "达茂手把肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baotou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（包头门店）",
+    "cityId": "baotou",
+    "area": "center",
+    "address": "包头实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuhai_s3",
+    "category": "sight",
+    "name": "甘德尔山",
+    "cityId": "wuhai",
+    "area": "scenic",
+    "address": "乌海·甘德尔山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "甘德尔山"
+    ],
+    "reason": "甘德尔山是乌海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhai_s4",
+    "category": "sight",
+    "name": "当代中国书法艺术馆",
+    "cityId": "wuhai",
+    "area": "scenic",
+    "address": "乌海·当代中国书法艺术馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "当代中国书法艺术馆"
+    ],
+    "reason": "当代中国书法艺术馆是乌海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhai_f3",
+    "category": "food",
+    "name": "乌海葡萄",
+    "cityId": "wuhai",
+    "area": "center",
+    "address": "乌海·乌海葡萄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乌海葡萄"
+    ],
+    "reason": "乌海葡萄体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhai_f4",
+    "category": "food",
+    "name": "乌海炖羊肉",
+    "cityId": "wuhai",
+    "area": "center",
+    "address": "乌海·乌海炖羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乌海炖羊肉"
+    ],
+    "reason": "乌海炖羊肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（乌海门店）",
+    "cityId": "wuhai",
+    "area": "center",
+    "address": "乌海实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chifeng_s3",
+    "category": "sight",
+    "name": "玉龙沙湖",
+    "cityId": "chifeng",
+    "area": "scenic",
+    "address": "赤峰·玉龙沙湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玉龙沙湖"
+    ],
+    "reason": "玉龙沙湖是赤峰具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chifeng_s4",
+    "category": "sight",
+    "name": "辽上京遗址",
+    "cityId": "chifeng",
+    "area": "scenic",
+    "address": "赤峰·辽上京遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "辽上京遗址"
+    ],
+    "reason": "辽上京遗址是赤峰具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chifeng_f3",
+    "category": "food",
+    "name": "赤峰小米",
+    "cityId": "chifeng",
+    "area": "center",
+    "address": "赤峰·赤峰小米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "赤峰小米"
+    ],
+    "reason": "赤峰小米体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chifeng_f4",
+    "category": "food",
+    "name": "敖汉拨面",
+    "cityId": "chifeng",
+    "area": "center",
+    "address": "赤峰·敖汉拨面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "敖汉拨面"
+    ],
+    "reason": "敖汉拨面体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chifeng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（赤峰门店）",
+    "cityId": "chifeng",
+    "area": "center",
+    "address": "赤峰实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tongliao_s3",
+    "category": "sight",
+    "name": "库伦三大寺",
+    "cityId": "tongliao",
+    "area": "scenic",
+    "address": "通辽·库伦三大寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "库伦三大寺"
+    ],
+    "reason": "库伦三大寺是通辽具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongliao_s4",
+    "category": "sight",
+    "name": "珠日河草原",
+    "cityId": "tongliao",
+    "area": "scenic",
+    "address": "通辽·珠日河草原",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "珠日河草原"
+    ],
+    "reason": "珠日河草原是通辽具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongliao_f3",
+    "category": "food",
+    "name": "库伦荞面",
+    "cityId": "tongliao",
+    "area": "center",
+    "address": "通辽·库伦荞面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "库伦荞面"
+    ],
+    "reason": "库伦荞面体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongliao_f4",
+    "category": "food",
+    "name": "奈曼小米",
+    "cityId": "tongliao",
+    "area": "center",
+    "address": "通辽·奈曼小米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "奈曼小米"
+    ],
+    "reason": "奈曼小米体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongliao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（通辽门店）",
+    "cityId": "tongliao",
+    "area": "center",
+    "address": "通辽实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "eerduosi_s3",
+    "category": "sight",
+    "name": "康巴什旅游区",
+    "cityId": "eerduosi",
+    "area": "scenic",
+    "address": "鄂尔多斯·康巴什旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "康巴什旅游区"
+    ],
+    "reason": "康巴什旅游区是鄂尔多斯具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "eerduosi_s4",
+    "category": "sight",
+    "name": "准格尔黄河大峡谷",
+    "cityId": "eerduosi",
+    "area": "scenic",
+    "address": "鄂尔多斯·准格尔黄河大峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "准格尔黄河大峡谷"
+    ],
+    "reason": "准格尔黄河大峡谷是鄂尔多斯具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "eerduosi_f3",
+    "category": "food",
+    "name": "准格尔碗托",
+    "cityId": "eerduosi",
+    "area": "center",
+    "address": "鄂尔多斯·准格尔碗托",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "准格尔碗托"
+    ],
+    "reason": "准格尔碗托体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "eerduosi_f4",
+    "category": "food",
+    "name": "阿尔巴斯炖羊肉",
+    "cityId": "eerduosi",
+    "area": "center",
+    "address": "鄂尔多斯·阿尔巴斯炖羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿尔巴斯炖羊肉"
+    ],
+    "reason": "阿尔巴斯炖羊肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "eerduosi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鄂尔多斯门店）",
+    "cityId": "eerduosi",
+    "area": "center",
+    "address": "鄂尔多斯实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hulunbeier_s3",
+    "category": "sight",
+    "name": "额尔古纳湿地",
+    "cityId": "hulunbeier",
+    "area": "scenic",
+    "address": "呼伦贝尔·额尔古纳湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "额尔古纳湿地"
+    ],
+    "reason": "额尔古纳湿地是呼伦贝尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hulunbeier_s4",
+    "category": "sight",
+    "name": "敖鲁古雅使鹿部落",
+    "cityId": "hulunbeier",
+    "area": "scenic",
+    "address": "呼伦贝尔·敖鲁古雅使鹿部落",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "敖鲁古雅使鹿部落"
+    ],
+    "reason": "敖鲁古雅使鹿部落是呼伦贝尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hulunbeier_f3",
+    "category": "food",
+    "name": "扎兰屯沙果",
+    "cityId": "hulunbeier",
+    "area": "center",
+    "address": "呼伦贝尔·扎兰屯沙果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "扎兰屯沙果"
+    ],
+    "reason": "扎兰屯沙果体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hulunbeier_f4",
+    "category": "food",
+    "name": "根河蓝莓",
+    "cityId": "hulunbeier",
+    "area": "center",
+    "address": "呼伦贝尔·根河蓝莓",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "根河蓝莓"
+    ],
+    "reason": "根河蓝莓体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hulunbeier_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（呼伦贝尔门店）",
+    "cityId": "hulunbeier",
+    "area": "center",
+    "address": "呼伦贝尔实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bayannaoer_s3",
+    "category": "sight",
+    "name": "三盛公水利枢纽",
+    "cityId": "bayannaoer",
+    "area": "scenic",
+    "address": "巴彦淖尔·三盛公水利枢纽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "三盛公水利枢纽"
+    ],
+    "reason": "三盛公水利枢纽是巴彦淖尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayannaoer_s4",
+    "category": "sight",
+    "name": "河套文化博物院",
+    "cityId": "bayannaoer",
+    "area": "scenic",
+    "address": "巴彦淖尔·河套文化博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "河套文化博物院"
+    ],
+    "reason": "河套文化博物院是巴彦淖尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayannaoer_f3",
+    "category": "food",
+    "name": "五原灯笼红香瓜",
+    "cityId": "bayannaoer",
+    "area": "center",
+    "address": "巴彦淖尔·五原灯笼红香瓜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "五原灯笼红香瓜"
+    ],
+    "reason": "五原灯笼红香瓜体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayannaoer_f4",
+    "category": "food",
+    "name": "杭锦后旗肉焙子",
+    "cityId": "bayannaoer",
+    "area": "center",
+    "address": "巴彦淖尔·杭锦后旗肉焙子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "杭锦后旗肉焙子"
+    ],
+    "reason": "杭锦后旗肉焙子体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayannaoer_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（巴彦淖尔门店）",
+    "cityId": "bayannaoer",
+    "area": "center",
+    "address": "巴彦淖尔实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wulanchabu_s3",
+    "category": "sight",
+    "name": "乌兰哈达火山地质公园",
+    "cityId": "wulanchabu",
+    "area": "scenic",
+    "address": "乌兰察布·乌兰哈达火山地质公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乌兰哈达火山地质公园"
+    ],
+    "reason": "乌兰哈达火山地质公园是乌兰察布具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wulanchabu_s4",
+    "category": "sight",
+    "name": "苏木山",
+    "cityId": "wulanchabu",
+    "area": "scenic",
+    "address": "乌兰察布·苏木山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "苏木山"
+    ],
+    "reason": "苏木山是乌兰察布具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wulanchabu_f3",
+    "category": "food",
+    "name": "卓资山熏鸡",
+    "cityId": "wulanchabu",
+    "area": "center",
+    "address": "乌兰察布·卓资山熏鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "卓资山熏鸡"
+    ],
+    "reason": "卓资山熏鸡体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wulanchabu_f4",
+    "category": "food",
+    "name": "四子王旗手把肉",
+    "cityId": "wulanchabu",
+    "area": "center",
+    "address": "乌兰察布·四子王旗手把肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "四子王旗手把肉"
+    ],
+    "reason": "四子王旗手把肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wulanchabu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（乌兰察布门店）",
+    "cityId": "wulanchabu",
+    "area": "center",
+    "address": "乌兰察布实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xingan_s2",
+    "category": "sight",
+    "name": "成吉思汗庙",
+    "cityId": "xingan",
+    "area": "scenic",
+    "address": "兴安盟·成吉思汗庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "成吉思汗庙"
+    ],
+    "reason": "成吉思汗庙是兴安盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_s3",
+    "category": "sight",
+    "name": "乌兰毛都草原",
+    "cityId": "xingan",
+    "area": "scenic",
+    "address": "兴安盟·乌兰毛都草原",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乌兰毛都草原"
+    ],
+    "reason": "乌兰毛都草原是兴安盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_s4",
+    "category": "sight",
+    "name": "阿尔山五里泉",
+    "cityId": "xingan",
+    "area": "scenic",
+    "address": "兴安盟·阿尔山五里泉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阿尔山五里泉"
+    ],
+    "reason": "阿尔山五里泉是兴安盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_f2",
+    "category": "food",
+    "name": "兴安盟大米",
+    "cityId": "xingan",
+    "area": "center",
+    "address": "兴安盟·兴安盟大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "兴安盟大米"
+    ],
+    "reason": "兴安盟大米体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_f3",
+    "category": "food",
+    "name": "阿尔山野菜",
+    "cityId": "xingan",
+    "area": "center",
+    "address": "兴安盟·阿尔山野菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿尔山野菜"
+    ],
+    "reason": "阿尔山野菜体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_f4",
+    "category": "food",
+    "name": "乌兰浩特蒙古馅饼",
+    "cityId": "xingan",
+    "area": "center",
+    "address": "兴安盟·乌兰浩特蒙古馅饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乌兰浩特蒙古馅饼"
+    ],
+    "reason": "乌兰浩特蒙古馅饼体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xingan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（兴安盟门店）",
+    "cityId": "xingan",
+    "area": "center",
+    "address": "兴安盟实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xilingol_s2",
+    "category": "sight",
+    "name": "元上都遗址",
+    "cityId": "xilingol",
+    "area": "scenic",
+    "address": "锡林郭勒盟·元上都遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "元上都遗址"
+    ],
+    "reason": "元上都遗址是锡林郭勒盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_s3",
+    "category": "sight",
+    "name": "贝子庙",
+    "cityId": "xilingol",
+    "area": "scenic",
+    "address": "锡林郭勒盟·贝子庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贝子庙"
+    ],
+    "reason": "贝子庙是锡林郭勒盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_s4",
+    "category": "sight",
+    "name": "锡林浩特平顶山",
+    "cityId": "xilingol",
+    "area": "scenic",
+    "address": "锡林郭勒盟·锡林浩特平顶山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "锡林浩特平顶山"
+    ],
+    "reason": "锡林浩特平顶山是锡林郭勒盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_f2",
+    "category": "food",
+    "name": "正蓝旗奶豆腐",
+    "cityId": "xilingol",
+    "area": "center",
+    "address": "锡林郭勒盟·正蓝旗奶豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "正蓝旗奶豆腐"
+    ],
+    "reason": "正蓝旗奶豆腐体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_f3",
+    "category": "food",
+    "name": "锡林郭勒石头烤肉",
+    "cityId": "xilingol",
+    "area": "center",
+    "address": "锡林郭勒盟·锡林郭勒石头烤肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "锡林郭勒石头烤肉"
+    ],
+    "reason": "锡林郭勒石头烤肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_f4",
+    "category": "food",
+    "name": "酸马奶",
+    "cityId": "xilingol",
+    "area": "center",
+    "address": "锡林郭勒盟·酸马奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "酸马奶"
+    ],
+    "reason": "酸马奶体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xilingol_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（锡林郭勒盟门店）",
+    "cityId": "xilingol",
+    "area": "center",
+    "address": "锡林郭勒盟实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "alxa_s2",
+    "category": "sight",
+    "name": "巴丹吉林沙漠",
+    "cityId": "alxa",
+    "area": "scenic",
+    "address": "阿拉善盟·巴丹吉林沙漠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴丹吉林沙漠"
+    ],
+    "reason": "巴丹吉林沙漠是阿拉善盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_s3",
+    "category": "sight",
+    "name": "贺兰山广宗寺",
+    "cityId": "alxa",
+    "area": "scenic",
+    "address": "阿拉善盟·贺兰山广宗寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贺兰山广宗寺"
+    ],
+    "reason": "贺兰山广宗寺是阿拉善盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_s4",
+    "category": "sight",
+    "name": "居延海",
+    "cityId": "alxa",
+    "area": "scenic",
+    "address": "阿拉善盟·居延海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "居延海"
+    ],
+    "reason": "居延海是阿拉善盟具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_f2",
+    "category": "food",
+    "name": "阿拉善驼肉馅饼",
+    "cityId": "alxa",
+    "area": "center",
+    "address": "阿拉善盟·阿拉善驼肉馅饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿拉善驼肉馅饼"
+    ],
+    "reason": "阿拉善驼肉馅饼体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_f3",
+    "category": "food",
+    "name": "苁蓉炖羊肉",
+    "cityId": "alxa",
+    "area": "center",
+    "address": "阿拉善盟·苁蓉炖羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "苁蓉炖羊肉"
+    ],
+    "reason": "苁蓉炖羊肉体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_f4",
+    "category": "food",
+    "name": "沙葱",
+    "cityId": "alxa",
+    "area": "center",
+    "address": "阿拉善盟·沙葱",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沙葱"
+    ],
+    "reason": "沙葱体现内蒙古地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "alxa_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阿拉善盟门店）",
+    "cityId": "alxa",
+    "area": "center",
+    "address": "阿拉善盟实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lanzhou_s3",
+    "category": "sight",
+    "name": "白塔山公园",
+    "cityId": "lanzhou",
+    "area": "scenic",
+    "address": "兰州·白塔山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白塔山公园"
+    ],
+    "reason": "白塔山公园是兰州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lanzhou_s4",
+    "category": "sight",
+    "name": "五泉山公园",
+    "cityId": "lanzhou",
+    "area": "scenic",
+    "address": "兰州·五泉山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "五泉山公园"
+    ],
+    "reason": "五泉山公园是兰州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lanzhou_f3",
+    "category": "food",
+    "name": "兰州灰豆子",
+    "cityId": "lanzhou",
+    "area": "center",
+    "address": "兰州·兰州灰豆子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "兰州灰豆子"
+    ],
+    "reason": "兰州灰豆子体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lanzhou_f4",
+    "category": "food",
+    "name": "兰州甜醅子",
+    "cityId": "lanzhou",
+    "area": "center",
+    "address": "兰州·兰州甜醅子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "兰州甜醅子"
+    ],
+    "reason": "兰州甜醅子体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lanzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（兰州门店）",
+    "cityId": "lanzhou",
+    "area": "center",
+    "address": "兰州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiayuguan_s3",
+    "category": "sight",
+    "name": "长城第一墩",
+    "cityId": "jiayuguan",
+    "area": "scenic",
+    "address": "嘉峪关·长城第一墩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "长城第一墩"
+    ],
+    "reason": "长城第一墩是嘉峪关具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiayuguan_s4",
+    "category": "sight",
+    "name": "新城魏晋墓",
+    "cityId": "jiayuguan",
+    "area": "scenic",
+    "address": "嘉峪关·新城魏晋墓",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "新城魏晋墓"
+    ],
+    "reason": "新城魏晋墓是嘉峪关具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiayuguan_f3",
+    "category": "food",
+    "name": "嘉峪关酿皮",
+    "cityId": "jiayuguan",
+    "area": "center",
+    "address": "嘉峪关·嘉峪关酿皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嘉峪关酿皮"
+    ],
+    "reason": "嘉峪关酿皮体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiayuguan_f4",
+    "category": "food",
+    "name": "嘉峪关炮仗面",
+    "cityId": "jiayuguan",
+    "area": "center",
+    "address": "嘉峪关·嘉峪关炮仗面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嘉峪关炮仗面"
+    ],
+    "reason": "嘉峪关炮仗面体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiayuguan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（嘉峪关门店）",
+    "cityId": "jiayuguan",
+    "area": "center",
+    "address": "嘉峪关实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jinchang_s3",
+    "category": "sight",
+    "name": "紫金花海",
+    "cityId": "jinchang",
+    "area": "scenic",
+    "address": "金昌·紫金花海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "紫金花海"
+    ],
+    "reason": "紫金花海是金昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinchang_s4",
+    "category": "sight",
+    "name": "永昌钟鼓楼",
+    "cityId": "jinchang",
+    "area": "scenic",
+    "address": "金昌·永昌钟鼓楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "永昌钟鼓楼"
+    ],
+    "reason": "永昌钟鼓楼是金昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinchang_f3",
+    "category": "food",
+    "name": "永昌面皮",
+    "cityId": "jinchang",
+    "area": "center",
+    "address": "金昌·永昌面皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "永昌面皮"
+    ],
+    "reason": "永昌面皮体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinchang_f4",
+    "category": "food",
+    "name": "金昌灰香豆",
+    "cityId": "jinchang",
+    "area": "center",
+    "address": "金昌·金昌灰香豆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "金昌灰香豆"
+    ],
+    "reason": "金昌灰香豆体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinchang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（金昌门店）",
+    "cityId": "jinchang",
+    "area": "center",
+    "address": "金昌实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baiyin_s3",
+    "category": "sight",
+    "name": "白银火焰山国家矿山公园",
+    "cityId": "baiyin",
+    "area": "scenic",
+    "address": "白银·白银火焰山国家矿山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白银火焰山国家矿山公园"
+    ],
+    "reason": "白银火焰山国家矿山公园是白银具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baiyin_s4",
+    "category": "sight",
+    "name": "永泰古城",
+    "cityId": "baiyin",
+    "area": "scenic",
+    "address": "白银·永泰古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "永泰古城"
+    ],
+    "reason": "永泰古城是白银具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baiyin_f3",
+    "category": "food",
+    "name": "会宁杂粮饭",
+    "cityId": "baiyin",
+    "area": "center",
+    "address": "白银·会宁杂粮饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "会宁杂粮饭"
+    ],
+    "reason": "会宁杂粮饭体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baiyin_f4",
+    "category": "food",
+    "name": "景泰五佛豆腐",
+    "cityId": "baiyin",
+    "area": "center",
+    "address": "白银·景泰五佛豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "景泰五佛豆腐"
+    ],
+    "reason": "景泰五佛豆腐体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baiyin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（白银门店）",
+    "cityId": "baiyin",
+    "area": "center",
+    "address": "白银实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tianshui_s3",
+    "category": "sight",
+    "name": "仙人崖",
+    "cityId": "tianshui",
+    "area": "scenic",
+    "address": "天水·仙人崖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "仙人崖"
+    ],
+    "reason": "仙人崖是天水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tianshui_s4",
+    "category": "sight",
+    "name": "南郭寺",
+    "cityId": "tianshui",
+    "area": "scenic",
+    "address": "天水·南郭寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南郭寺"
+    ],
+    "reason": "南郭寺是天水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tianshui_f3",
+    "category": "food",
+    "name": "天水浆水面",
+    "cityId": "tianshui",
+    "area": "center",
+    "address": "天水·天水浆水面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "天水浆水面"
+    ],
+    "reason": "天水浆水面体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tianshui_f4",
+    "category": "food",
+    "name": "天水杂烩",
+    "cityId": "tianshui",
+    "area": "center",
+    "address": "天水·天水杂烩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "天水杂烩"
+    ],
+    "reason": "天水杂烩体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tianshui_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（天水门店）",
+    "cityId": "tianshui",
+    "area": "center",
+    "address": "天水实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuwei_s3",
+    "category": "sight",
+    "name": "天梯山石窟",
+    "cityId": "wuwei",
+    "area": "scenic",
+    "address": "武威·天梯山石窟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天梯山石窟"
+    ],
+    "reason": "天梯山石窟是武威具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuwei_s4",
+    "category": "sight",
+    "name": "鸠摩罗什寺",
+    "cityId": "wuwei",
+    "area": "scenic",
+    "address": "武威·鸠摩罗什寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鸠摩罗什寺"
+    ],
+    "reason": "鸠摩罗什寺是武威具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuwei_f3",
+    "category": "food",
+    "name": "凉州行面",
+    "cityId": "wuwei",
+    "area": "center",
+    "address": "武威·凉州行面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "凉州行面"
+    ],
+    "reason": "凉州行面体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuwei_f4",
+    "category": "food",
+    "name": "民勤蜜瓜",
+    "cityId": "wuwei",
+    "area": "center",
+    "address": "武威·民勤蜜瓜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "民勤蜜瓜"
+    ],
+    "reason": "民勤蜜瓜体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuwei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（武威门店）",
+    "cityId": "wuwei",
+    "area": "center",
+    "address": "武威实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhangye_s3",
+    "category": "sight",
+    "name": "平山湖大峡谷",
+    "cityId": "zhangye",
+    "area": "scenic",
+    "address": "张掖·平山湖大峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "平山湖大峡谷"
+    ],
+    "reason": "平山湖大峡谷是张掖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangye_s4",
+    "category": "sight",
+    "name": "马蹄寺",
+    "cityId": "zhangye",
+    "area": "scenic",
+    "address": "张掖·马蹄寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "马蹄寺"
+    ],
+    "reason": "马蹄寺是张掖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangye_f3",
+    "category": "food",
+    "name": "张掖牛肉小饭",
+    "cityId": "zhangye",
+    "area": "center",
+    "address": "张掖·张掖牛肉小饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "张掖牛肉小饭"
+    ],
+    "reason": "张掖牛肉小饭体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangye_f4",
+    "category": "food",
+    "name": "张掖炒炮",
+    "cityId": "zhangye",
+    "area": "center",
+    "address": "张掖·张掖炒炮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "张掖炒炮"
+    ],
+    "reason": "张掖炒炮体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangye_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（张掖门店）",
+    "cityId": "zhangye",
+    "area": "center",
+    "address": "张掖实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "pingliang_s3",
+    "category": "sight",
+    "name": "柳湖公园",
+    "cityId": "pingliang",
+    "area": "scenic",
+    "address": "平凉·柳湖公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "柳湖公园"
+    ],
+    "reason": "柳湖公园是平凉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingliang_s4",
+    "category": "sight",
+    "name": "云崖寺",
+    "cityId": "pingliang",
+    "area": "scenic",
+    "address": "平凉·云崖寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云崖寺"
+    ],
+    "reason": "云崖寺是平凉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingliang_f3",
+    "category": "food",
+    "name": "平凉饸饹面",
+    "cityId": "pingliang",
+    "area": "center",
+    "address": "平凉·平凉饸饹面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "平凉饸饹面"
+    ],
+    "reason": "平凉饸饹面体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingliang_f4",
+    "category": "food",
+    "name": "庄浪暖锅",
+    "cityId": "pingliang",
+    "area": "center",
+    "address": "平凉·庄浪暖锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "庄浪暖锅"
+    ],
+    "reason": "庄浪暖锅体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingliang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（平凉门店）",
+    "cityId": "pingliang",
+    "area": "center",
+    "address": "平凉实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiuquan_s3",
+    "category": "sight",
+    "name": "阳关遗址",
+    "cityId": "jiuquan",
+    "area": "scenic",
+    "address": "酒泉·阳关遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阳关遗址"
+    ],
+    "reason": "阳关遗址是酒泉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiuquan_s4",
+    "category": "sight",
+    "name": "玉门关",
+    "cityId": "jiuquan",
+    "area": "scenic",
+    "address": "酒泉·玉门关",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玉门关"
+    ],
+    "reason": "玉门关是酒泉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiuquan_f3",
+    "category": "food",
+    "name": "敦煌臊子面",
+    "cityId": "jiuquan",
+    "area": "center",
+    "address": "酒泉·敦煌臊子面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "敦煌臊子面"
+    ],
+    "reason": "敦煌臊子面体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiuquan_f4",
+    "category": "food",
+    "name": "酒泉糊锅",
+    "cityId": "jiuquan",
+    "area": "center",
+    "address": "酒泉·酒泉糊锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "酒泉糊锅"
+    ],
+    "reason": "酒泉糊锅体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiuquan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（酒泉门店）",
+    "cityId": "jiuquan",
+    "area": "center",
+    "address": "酒泉实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qingyang_s3",
+    "category": "sight",
+    "name": "南梁革命纪念馆",
+    "cityId": "qingyang",
+    "area": "scenic",
+    "address": "庆阳·南梁革命纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南梁革命纪念馆"
+    ],
+    "reason": "南梁革命纪念馆是庆阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyang_s4",
+    "category": "sight",
+    "name": "庆阳市博物馆",
+    "cityId": "qingyang",
+    "area": "scenic",
+    "address": "庆阳·庆阳市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "庆阳市博物馆"
+    ],
+    "reason": "庆阳市博物馆是庆阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyang_f3",
+    "category": "food",
+    "name": "庆阳土暖锅",
+    "cityId": "qingyang",
+    "area": "center",
+    "address": "庆阳·庆阳土暖锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "庆阳土暖锅"
+    ],
+    "reason": "庆阳土暖锅体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyang_f4",
+    "category": "food",
+    "name": "镇原糖油饼",
+    "cityId": "qingyang",
+    "area": "center",
+    "address": "庆阳·镇原糖油饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇原糖油饼"
+    ],
+    "reason": "镇原糖油饼体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（庆阳门店）",
+    "cityId": "qingyang",
+    "area": "center",
+    "address": "庆阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dingxi_s3",
+    "category": "sight",
+    "name": "李家龙宫",
+    "cityId": "dingxi",
+    "area": "scenic",
+    "address": "定西·李家龙宫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "李家龙宫"
+    ],
+    "reason": "李家龙宫是定西具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dingxi_s4",
+    "category": "sight",
+    "name": "贵清山",
+    "cityId": "dingxi",
+    "area": "scenic",
+    "address": "定西·贵清山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贵清山"
+    ],
+    "reason": "贵清山是定西具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dingxi_f3",
+    "category": "food",
+    "name": "定西宽粉",
+    "cityId": "dingxi",
+    "area": "center",
+    "address": "定西·定西宽粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "定西宽粉"
+    ],
+    "reason": "定西宽粉体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dingxi_f4",
+    "category": "food",
+    "name": "岷县点心",
+    "cityId": "dingxi",
+    "area": "center",
+    "address": "定西·岷县点心",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "岷县点心"
+    ],
+    "reason": "岷县点心体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dingxi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（定西门店）",
+    "cityId": "dingxi",
+    "area": "center",
+    "address": "定西实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "longnan_s3",
+    "category": "sight",
+    "name": "西狭颂",
+    "cityId": "longnan",
+    "area": "scenic",
+    "address": "陇南·西狭颂",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西狭颂"
+    ],
+    "reason": "西狭颂是陇南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longnan_s4",
+    "category": "sight",
+    "name": "文县天池",
+    "cityId": "longnan",
+    "area": "scenic",
+    "address": "陇南·文县天池",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "文县天池"
+    ],
+    "reason": "文县天池是陇南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longnan_f3",
+    "category": "food",
+    "name": "成县馄饨",
+    "cityId": "longnan",
+    "area": "center",
+    "address": "陇南·成县馄饨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "成县馄饨"
+    ],
+    "reason": "成县馄饨体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longnan_f4",
+    "category": "food",
+    "name": "宕昌红军锅盔",
+    "cityId": "longnan",
+    "area": "center",
+    "address": "陇南·宕昌红军锅盔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宕昌红军锅盔"
+    ],
+    "reason": "宕昌红军锅盔体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longnan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（陇南门店）",
+    "cityId": "longnan",
+    "area": "center",
+    "address": "陇南实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "linxia_s3",
+    "category": "sight",
+    "name": "松鸣岩",
+    "cityId": "linxia",
+    "area": "scenic",
+    "address": "临夏州·松鸣岩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "松鸣岩"
+    ],
+    "reason": "松鸣岩是临夏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linxia_s4",
+    "category": "sight",
+    "name": "刘家峡水库",
+    "cityId": "linxia",
+    "area": "scenic",
+    "address": "临夏州·刘家峡水库",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "刘家峡水库"
+    ],
+    "reason": "刘家峡水库是临夏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linxia_f3",
+    "category": "food",
+    "name": "临夏酿皮",
+    "cityId": "linxia",
+    "area": "center",
+    "address": "临夏州·临夏酿皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临夏酿皮"
+    ],
+    "reason": "临夏酿皮体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linxia_f4",
+    "category": "food",
+    "name": "东乡土豆片",
+    "cityId": "linxia",
+    "area": "center",
+    "address": "临夏州·东乡土豆片",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东乡土豆片"
+    ],
+    "reason": "东乡土豆片体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linxia_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（临夏州门店）",
+    "cityId": "linxia",
+    "area": "center",
+    "address": "临夏州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "gannan_s3",
+    "category": "sight",
+    "name": "郎木寺",
+    "cityId": "gannan",
+    "area": "scenic",
+    "address": "甘南州·郎木寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "郎木寺"
+    ],
+    "reason": "郎木寺是甘南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "gannan_s4",
+    "category": "sight",
+    "name": "桑科草原",
+    "cityId": "gannan",
+    "area": "scenic",
+    "address": "甘南州·桑科草原",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "桑科草原"
+    ],
+    "reason": "桑科草原是甘南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "gannan_f3",
+    "category": "food",
+    "name": "酥油糌粑",
+    "cityId": "gannan",
+    "area": "center",
+    "address": "甘南州·酥油糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "酥油糌粑"
+    ],
+    "reason": "酥油糌粑体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "gannan_f4",
+    "category": "food",
+    "name": "迭部藏香猪",
+    "cityId": "gannan",
+    "area": "center",
+    "address": "甘南州·迭部藏香猪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "迭部藏香猪"
+    ],
+    "reason": "迭部藏香猪体现甘肃地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "gannan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（甘南州门店）",
+    "cityId": "gannan",
+    "area": "center",
+    "address": "甘南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xining_s3",
+    "category": "sight",
+    "name": "青海省博物馆",
+    "cityId": "xining",
+    "area": "scenic",
+    "address": "西宁·青海省博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "青海省博物馆"
+    ],
+    "reason": "青海省博物馆是西宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xining_s4",
+    "category": "sight",
+    "name": "南山公园",
+    "cityId": "xining",
+    "area": "scenic",
+    "address": "西宁·南山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南山公园"
+    ],
+    "reason": "南山公园是西宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xining_f3",
+    "category": "food",
+    "name": "西宁尕面片",
+    "cityId": "xining",
+    "area": "center",
+    "address": "西宁·西宁尕面片",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "西宁尕面片"
+    ],
+    "reason": "西宁尕面片体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xining_f4",
+    "category": "food",
+    "name": "西宁甜醅",
+    "cityId": "xining",
+    "area": "center",
+    "address": "西宁·西宁甜醅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "西宁甜醅"
+    ],
+    "reason": "西宁甜醅体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xining_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（西宁门店）",
+    "cityId": "xining",
+    "area": "center",
+    "address": "西宁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "haidong_s3",
+    "category": "sight",
+    "name": "柳湾彩陶博物馆",
+    "cityId": "haidong",
+    "area": "scenic",
+    "address": "海东·柳湾彩陶博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "柳湾彩陶博物馆"
+    ],
+    "reason": "柳湾彩陶博物馆是海东具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haidong_s4",
+    "category": "sight",
+    "name": "喇家遗址",
+    "cityId": "haidong",
+    "area": "scenic",
+    "address": "海东·喇家遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "喇家遗址"
+    ],
+    "reason": "喇家遗址是海东具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haidong_f3",
+    "category": "food",
+    "name": "青海拉面",
+    "cityId": "haidong",
+    "area": "center",
+    "address": "海东·青海拉面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "青海拉面"
+    ],
+    "reason": "青海拉面体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haidong_f4",
+    "category": "food",
+    "name": "海东狗浇尿",
+    "cityId": "haidong",
+    "area": "center",
+    "address": "海东·海东狗浇尿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海东狗浇尿"
+    ],
+    "reason": "海东狗浇尿体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haidong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（海东门店）",
+    "cityId": "haidong",
+    "area": "center",
+    "address": "海东实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "haibei_s3",
+    "category": "sight",
+    "name": "金银滩草原",
+    "cityId": "haibei",
+    "area": "scenic",
+    "address": "海北州·金银滩草原",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金银滩草原"
+    ],
+    "reason": "金银滩草原是海北州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haibei_s4",
+    "category": "sight",
+    "name": "卓尔山",
+    "cityId": "haibei",
+    "area": "scenic",
+    "address": "海北州·卓尔山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "卓尔山"
+    ],
+    "reason": "卓尔山是海北州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haibei_f3",
+    "category": "food",
+    "name": "门源奶皮",
+    "cityId": "haibei",
+    "area": "center",
+    "address": "海北州·门源奶皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "门源奶皮"
+    ],
+    "reason": "门源奶皮体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haibei_f4",
+    "category": "food",
+    "name": "祁连黄蘑菇",
+    "cityId": "haibei",
+    "area": "center",
+    "address": "海北州·祁连黄蘑菇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "祁连黄蘑菇"
+    ],
+    "reason": "祁连黄蘑菇体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haibei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（海北州门店）",
+    "cityId": "haibei",
+    "area": "center",
+    "address": "海北州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huangnan_s3",
+    "category": "sight",
+    "name": "热贡艺术博物馆",
+    "cityId": "huangnan",
+    "area": "scenic",
+    "address": "黄南州·热贡艺术博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "热贡艺术博物馆"
+    ],
+    "reason": "热贡艺术博物馆是黄南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangnan_s4",
+    "category": "sight",
+    "name": "郭麻日古堡",
+    "cityId": "huangnan",
+    "area": "scenic",
+    "address": "黄南州·郭麻日古堡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "郭麻日古堡"
+    ],
+    "reason": "郭麻日古堡是黄南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangnan_f3",
+    "category": "food",
+    "name": "黄南酸奶",
+    "cityId": "huangnan",
+    "area": "center",
+    "address": "黄南州·黄南酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黄南酸奶"
+    ],
+    "reason": "黄南酸奶体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangnan_f4",
+    "category": "food",
+    "name": "同仁蕨麻米饭",
+    "cityId": "huangnan",
+    "area": "center",
+    "address": "黄南州·同仁蕨麻米饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "同仁蕨麻米饭"
+    ],
+    "reason": "同仁蕨麻米饭体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangnan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黄南州门店）",
+    "cityId": "huangnan",
+    "area": "center",
+    "address": "黄南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hainanzhou_s3",
+    "category": "sight",
+    "name": "贵德黄河清国家湿地公园",
+    "cityId": "hainanzhou",
+    "area": "scenic",
+    "address": "海南州·贵德黄河清国家湿地公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贵德黄河清国家湿地公园"
+    ],
+    "reason": "贵德黄河清国家湿地公园是海南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hainanzhou_s4",
+    "category": "sight",
+    "name": "日月山",
+    "cityId": "hainanzhou",
+    "area": "scenic",
+    "address": "海南州·日月山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "日月山"
+    ],
+    "reason": "日月山是海南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hainanzhou_f3",
+    "category": "food",
+    "name": "贵德软儿梨",
+    "cityId": "hainanzhou",
+    "area": "center",
+    "address": "海南州·贵德软儿梨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贵德软儿梨"
+    ],
+    "reason": "贵德软儿梨体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hainanzhou_f4",
+    "category": "food",
+    "name": "共和牦牛酸奶",
+    "cityId": "hainanzhou",
+    "area": "center",
+    "address": "海南州·共和牦牛酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "共和牦牛酸奶"
+    ],
+    "reason": "共和牦牛酸奶体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hainanzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（海南州门店）",
+    "cityId": "hainanzhou",
+    "area": "center",
+    "address": "海南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guoluo_s2",
+    "category": "sight",
+    "name": "班玛红军沟",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·班玛红军沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "班玛红军沟"
+    ],
+    "reason": "班玛红军沟是果洛州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_s3",
+    "category": "sight",
+    "name": "玛多黄河源",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·玛多黄河源",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玛多黄河源"
+    ],
+    "reason": "玛多黄河源是果洛州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_s4",
+    "category": "sight",
+    "name": "拉加寺",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·拉加寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "拉加寺"
+    ],
+    "reason": "拉加寺是果洛州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_f2",
+    "category": "food",
+    "name": "果洛藏包",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·果洛藏包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "果洛藏包"
+    ],
+    "reason": "果洛藏包体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_f3",
+    "category": "food",
+    "name": "果洛蕨麻米饭",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·果洛蕨麻米饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "果洛蕨麻米饭"
+    ],
+    "reason": "果洛蕨麻米饭体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_f4",
+    "category": "food",
+    "name": "果洛牦牛酸奶",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州·果洛牦牛酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "果洛牦牛酸奶"
+    ],
+    "reason": "果洛牦牛酸奶体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guoluo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（果洛州门店）",
+    "cityId": "guoluo",
+    "area": "center",
+    "address": "果洛州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yushu_s2",
+    "category": "sight",
+    "name": "文成公主庙",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·文成公主庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "文成公主庙"
+    ],
+    "reason": "文成公主庙是玉树州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_s3",
+    "category": "sight",
+    "name": "结古寺",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·结古寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "结古寺"
+    ],
+    "reason": "结古寺是玉树州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_s4",
+    "category": "sight",
+    "name": "三江源纪念碑",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·三江源纪念碑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "三江源纪念碑"
+    ],
+    "reason": "三江源纪念碑是玉树州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_f2",
+    "category": "food",
+    "name": "玉树藏包",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·玉树藏包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "玉树藏包"
+    ],
+    "reason": "玉树藏包体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_f3",
+    "category": "food",
+    "name": "玉树糌粑",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·玉树糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "玉树糌粑"
+    ],
+    "reason": "玉树糌粑体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_f4",
+    "category": "food",
+    "name": "玉树牦牛酸奶",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州·玉树牦牛酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "玉树牦牛酸奶"
+    ],
+    "reason": "玉树牦牛酸奶体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yushu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（玉树州门店）",
+    "cityId": "yushu",
+    "area": "center",
+    "address": "玉树州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "haixi_s3",
+    "category": "sight",
+    "name": "乌素特水上雅丹",
+    "cityId": "haixi",
+    "area": "scenic",
+    "address": "海西州·乌素特水上雅丹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乌素特水上雅丹"
+    ],
+    "reason": "乌素特水上雅丹是海西州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haixi_s4",
+    "category": "sight",
+    "name": "大柴旦翡翠湖",
+    "cityId": "haixi",
+    "area": "scenic",
+    "address": "海西州·大柴旦翡翠湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大柴旦翡翠湖"
+    ],
+    "reason": "大柴旦翡翠湖是海西州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haixi_f3",
+    "category": "food",
+    "name": "海西炕锅羊肉",
+    "cityId": "haixi",
+    "area": "center",
+    "address": "海西州·海西炕锅羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海西炕锅羊肉"
+    ],
+    "reason": "海西炕锅羊肉体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haixi_f4",
+    "category": "food",
+    "name": "德令哈糌粑",
+    "cityId": "haixi",
+    "area": "center",
+    "address": "海西州·德令哈糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "德令哈糌粑"
+    ],
+    "reason": "德令哈糌粑体现青海地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haixi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（海西州门店）",
+    "cityId": "haixi",
+    "area": "center",
+    "address": "海西州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "urumqi_s3",
+    "category": "sight",
+    "name": "红山公园",
+    "cityId": "urumqi",
+    "area": "center",
+    "address": "乌鲁木齐·红山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "红山公园"
+    ],
+    "reason": "红山公园是乌鲁木齐具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "urumqi_s4",
+    "category": "sight",
+    "name": "水磨沟风景区",
+    "cityId": "urumqi",
+    "area": "center",
+    "address": "乌鲁木齐·水磨沟风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "水磨沟风景区"
+    ],
+    "reason": "水磨沟风景区是乌鲁木齐具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "urumqi_f3",
+    "category": "food",
+    "name": "新疆抓饭",
+    "cityId": "urumqi",
+    "area": "center",
+    "address": "乌鲁木齐·新疆抓饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新疆抓饭"
+    ],
+    "reason": "新疆抓饭体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "urumqi_f4",
+    "category": "food",
+    "name": "米肠子面肺子",
+    "cityId": "urumqi",
+    "area": "center",
+    "address": "乌鲁木齐·米肠子面肺子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "米肠子面肺子"
+    ],
+    "reason": "米肠子面肺子体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "urumqi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（乌鲁木齐门店）",
+    "cityId": "urumqi",
+    "area": "center",
+    "address": "乌鲁木齐实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "kelamayi_s3",
+    "category": "sight",
+    "name": "独山子大峡谷",
+    "cityId": "kelamayi",
+    "area": "scenic",
+    "address": "克拉玛依·独山子大峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "独山子大峡谷"
+    ],
+    "reason": "独山子大峡谷是克拉玛依具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kelamayi_s4",
+    "category": "sight",
+    "name": "克拉玛依河景区",
+    "cityId": "kelamayi",
+    "area": "scenic",
+    "address": "克拉玛依·克拉玛依河景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "克拉玛依河景区"
+    ],
+    "reason": "克拉玛依河景区是克拉玛依具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kelamayi_f3",
+    "category": "food",
+    "name": "克拉玛依凉皮",
+    "cityId": "kelamayi",
+    "area": "center",
+    "address": "克拉玛依·克拉玛依凉皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "克拉玛依凉皮"
+    ],
+    "reason": "克拉玛依凉皮体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kelamayi_f4",
+    "category": "food",
+    "name": "乌尔禾抓饭",
+    "cityId": "kelamayi",
+    "area": "center",
+    "address": "克拉玛依·乌尔禾抓饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乌尔禾抓饭"
+    ],
+    "reason": "乌尔禾抓饭体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kelamayi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（克拉玛依门店）",
+    "cityId": "kelamayi",
+    "area": "center",
+    "address": "克拉玛依实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tulufan_s3",
+    "category": "sight",
+    "name": "坎儿井民俗园",
+    "cityId": "tulufan",
+    "area": "scenic",
+    "address": "吐鲁番·坎儿井民俗园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "坎儿井民俗园"
+    ],
+    "reason": "坎儿井民俗园是吐鲁番具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tulufan_s4",
+    "category": "sight",
+    "name": "火焰山",
+    "cityId": "tulufan",
+    "area": "scenic",
+    "address": "吐鲁番·火焰山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "火焰山"
+    ],
+    "reason": "火焰山是吐鲁番具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tulufan_f3",
+    "category": "food",
+    "name": "吐鲁番葡萄干",
+    "cityId": "tulufan",
+    "area": "center",
+    "address": "吐鲁番·吐鲁番葡萄干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "吐鲁番葡萄干"
+    ],
+    "reason": "吐鲁番葡萄干体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tulufan_f4",
+    "category": "food",
+    "name": "托克逊黑羊肉",
+    "cityId": "tulufan",
+    "area": "center",
+    "address": "吐鲁番·托克逊黑羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "托克逊黑羊肉"
+    ],
+    "reason": "托克逊黑羊肉体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tulufan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（吐鲁番门店）",
+    "cityId": "tulufan",
+    "area": "center",
+    "address": "吐鲁番实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hami_s3",
+    "category": "sight",
+    "name": "巴里坤古城",
+    "cityId": "hami",
+    "area": "scenic",
+    "address": "哈密·巴里坤古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴里坤古城"
+    ],
+    "reason": "巴里坤古城是哈密具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hami_s4",
+    "category": "sight",
+    "name": "东天山景区",
+    "cityId": "hami",
+    "area": "scenic",
+    "address": "哈密·东天山景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东天山景区"
+    ],
+    "reason": "东天山景区是哈密具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hami_f3",
+    "category": "food",
+    "name": "巴里坤油酥馍",
+    "cityId": "hami",
+    "area": "center",
+    "address": "哈密·巴里坤油酥馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "巴里坤油酥馍"
+    ],
+    "reason": "巴里坤油酥馍体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hami_f4",
+    "category": "food",
+    "name": "哈密大枣",
+    "cityId": "hami",
+    "area": "center",
+    "address": "哈密·哈密大枣",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "哈密大枣"
+    ],
+    "reason": "哈密大枣体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hami_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（哈密门店）",
+    "cityId": "hami",
+    "area": "center",
+    "address": "哈密实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "akesu_s3",
+    "category": "sight",
+    "name": "温宿大峡谷",
+    "cityId": "akesu",
+    "area": "scenic",
+    "address": "阿克苏地区·温宿大峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "温宿大峡谷"
+    ],
+    "reason": "温宿大峡谷是阿克苏地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "akesu_s4",
+    "category": "sight",
+    "name": "刀郎部落",
+    "cityId": "akesu",
+    "area": "scenic",
+    "address": "阿克苏地区·刀郎部落",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "刀郎部落"
+    ],
+    "reason": "刀郎部落是阿克苏地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "akesu_f3",
+    "category": "food",
+    "name": "新和卤鸽",
+    "cityId": "akesu",
+    "area": "center",
+    "address": "阿克苏地区·新和卤鸽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新和卤鸽"
+    ],
+    "reason": "新和卤鸽体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "akesu_f4",
+    "category": "food",
+    "name": "拜城油鸡",
+    "cityId": "akesu",
+    "area": "center",
+    "address": "阿克苏地区·拜城油鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "拜城油鸡"
+    ],
+    "reason": "拜城油鸡体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "akesu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阿克苏地区门店）",
+    "cityId": "akesu",
+    "area": "center",
+    "address": "阿克苏地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "kashi_s3",
+    "category": "sight",
+    "name": "香妃园",
+    "cityId": "kashi",
+    "area": "oldtown",
+    "address": "喀什地区·香妃园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "香妃园"
+    ],
+    "reason": "香妃园是喀什地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kashi_s4",
+    "category": "sight",
+    "name": "帕米尔高原旅游区",
+    "cityId": "kashi",
+    "area": "oldtown",
+    "address": "喀什地区·帕米尔高原旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "帕米尔高原旅游区"
+    ],
+    "reason": "帕米尔高原旅游区是喀什地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kashi_f3",
+    "category": "food",
+    "name": "喀什鸽子汤",
+    "cityId": "kashi",
+    "area": "center",
+    "address": "喀什地区·喀什鸽子汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "喀什鸽子汤"
+    ],
+    "reason": "喀什鸽子汤体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kashi_f4",
+    "category": "food",
+    "name": "莎车烤鸽子",
+    "cityId": "kashi",
+    "area": "center",
+    "address": "喀什地区·莎车烤鸽子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "莎车烤鸽子"
+    ],
+    "reason": "莎车烤鸽子体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kashi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（喀什地区门店）",
+    "cityId": "kashi",
+    "area": "center",
+    "address": "喀什地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hetian_s2",
+    "category": "sight",
+    "name": "和田团城",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·和田团城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "和田团城"
+    ],
+    "reason": "和田团城是和田地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_s3",
+    "category": "sight",
+    "name": "和田博物馆",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·和田博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "和田博物馆"
+    ],
+    "reason": "和田博物馆是和田地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_s4",
+    "category": "sight",
+    "name": "千里葡萄长廊",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·千里葡萄长廊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千里葡萄长廊"
+    ],
+    "reason": "千里葡萄长廊是和田地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_f2",
+    "category": "food",
+    "name": "和田大枣",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·和田大枣",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "和田大枣"
+    ],
+    "reason": "和田大枣体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_f3",
+    "category": "food",
+    "name": "和田玫瑰花酱",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·和田玫瑰花酱",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "和田玫瑰花酱"
+    ],
+    "reason": "和田玫瑰花酱体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_f4",
+    "category": "food",
+    "name": "和田库麦其",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区·和田库麦其",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "和田库麦其"
+    ],
+    "reason": "和田库麦其体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hetian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（和田地区门店）",
+    "cityId": "hetian",
+    "area": "center",
+    "address": "和田地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tacheng_s3",
+    "category": "sight",
+    "name": "巴尔鲁克山",
+    "cityId": "tacheng",
+    "area": "scenic",
+    "address": "塔城地区·巴尔鲁克山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴尔鲁克山"
+    ],
+    "reason": "巴尔鲁克山是塔城地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tacheng_s4",
+    "category": "sight",
+    "name": "小白杨哨所",
+    "cityId": "tacheng",
+    "area": "scenic",
+    "address": "塔城地区·小白杨哨所",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "小白杨哨所"
+    ],
+    "reason": "小白杨哨所是塔城地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tacheng_f3",
+    "category": "food",
+    "name": "塔城包尔萨克",
+    "cityId": "tacheng",
+    "area": "center",
+    "address": "塔城地区·塔城包尔萨克",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "塔城包尔萨克"
+    ],
+    "reason": "塔城包尔萨克体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tacheng_f4",
+    "category": "food",
+    "name": "乌苏酸菜鸡",
+    "cityId": "tacheng",
+    "area": "center",
+    "address": "塔城地区·乌苏酸菜鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乌苏酸菜鸡"
+    ],
+    "reason": "乌苏酸菜鸡体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tacheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（塔城地区门店）",
+    "cityId": "tacheng",
+    "area": "center",
+    "address": "塔城地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "aletai_s3",
+    "category": "sight",
+    "name": "禾木村",
+    "cityId": "aletai",
+    "area": "scenic",
+    "address": "阿勒泰地区·禾木村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "禾木村"
+    ],
+    "reason": "禾木村是阿勒泰地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aletai_s4",
+    "category": "sight",
+    "name": "白哈巴村",
+    "cityId": "aletai",
+    "area": "scenic",
+    "address": "阿勒泰地区·白哈巴村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白哈巴村"
+    ],
+    "reason": "白哈巴村是阿勒泰地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aletai_f3",
+    "category": "food",
+    "name": "阿勒泰奶疙瘩",
+    "cityId": "aletai",
+    "area": "center",
+    "address": "阿勒泰地区·阿勒泰奶疙瘩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿勒泰奶疙瘩"
+    ],
+    "reason": "阿勒泰奶疙瘩体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aletai_f4",
+    "category": "food",
+    "name": "富蕴黑加仑",
+    "cityId": "aletai",
+    "area": "center",
+    "address": "阿勒泰地区·富蕴黑加仑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "富蕴黑加仑"
+    ],
+    "reason": "富蕴黑加仑体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aletai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阿勒泰地区门店）",
+    "cityId": "aletai",
+    "area": "center",
+    "address": "阿勒泰地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changji_s3",
+    "category": "sight",
+    "name": "江布拉克",
+    "cityId": "changji",
+    "area": "scenic",
+    "address": "昌吉州·江布拉克",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "江布拉克"
+    ],
+    "reason": "江布拉克是昌吉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changji_s4",
+    "category": "sight",
+    "name": "木垒胡杨林",
+    "cityId": "changji",
+    "area": "scenic",
+    "address": "昌吉州·木垒胡杨林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "木垒胡杨林"
+    ],
+    "reason": "木垒胡杨林是昌吉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changji_f3",
+    "category": "food",
+    "name": "奇台拌面",
+    "cityId": "changji",
+    "area": "center",
+    "address": "昌吉州·奇台拌面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "奇台拌面"
+    ],
+    "reason": "奇台拌面体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changji_f4",
+    "category": "food",
+    "name": "呼图壁奶皮子",
+    "cityId": "changji",
+    "area": "center",
+    "address": "昌吉州·呼图壁奶皮子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "呼图壁奶皮子"
+    ],
+    "reason": "呼图壁奶皮子体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changji_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（昌吉州门店）",
+    "cityId": "changji",
+    "area": "center",
+    "address": "昌吉州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "boertala_s3",
+    "category": "sight",
+    "name": "阿拉山口国门",
+    "cityId": "boertala",
+    "area": "scenic",
+    "address": "博尔塔拉州·阿拉山口国门",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阿拉山口国门"
+    ],
+    "reason": "阿拉山口国门是博尔塔拉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "boertala_s4",
+    "category": "sight",
+    "name": "温泉县圣泉景区",
+    "cityId": "boertala",
+    "area": "scenic",
+    "address": "博尔塔拉州·温泉县圣泉景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "温泉县圣泉景区"
+    ],
+    "reason": "温泉县圣泉景区是博尔塔拉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "boertala_f3",
+    "category": "food",
+    "name": "精河枸杞",
+    "cityId": "boertala",
+    "area": "center",
+    "address": "博尔塔拉州·精河枸杞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "精河枸杞"
+    ],
+    "reason": "精河枸杞体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "boertala_f4",
+    "category": "food",
+    "name": "博乐馕坑肉",
+    "cityId": "boertala",
+    "area": "center",
+    "address": "博尔塔拉州·博乐馕坑肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "博乐馕坑肉"
+    ],
+    "reason": "博乐馕坑肉体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "boertala_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（博尔塔拉州门店）",
+    "cityId": "boertala",
+    "area": "center",
+    "address": "博尔塔拉州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bayinguoleng_s3",
+    "category": "sight",
+    "name": "罗布人村寨",
+    "cityId": "bayinguoleng",
+    "area": "scenic",
+    "address": "巴音郭楞州·罗布人村寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "罗布人村寨"
+    ],
+    "reason": "罗布人村寨是巴音郭楞州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayinguoleng_s4",
+    "category": "sight",
+    "name": "轮台塔里木胡杨林",
+    "cityId": "bayinguoleng",
+    "area": "scenic",
+    "address": "巴音郭楞州·轮台塔里木胡杨林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "轮台塔里木胡杨林"
+    ],
+    "reason": "轮台塔里木胡杨林是巴音郭楞州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayinguoleng_f3",
+    "category": "food",
+    "name": "尉犁烤全羊",
+    "cityId": "bayinguoleng",
+    "area": "center",
+    "address": "巴音郭楞州·尉犁烤全羊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "尉犁烤全羊"
+    ],
+    "reason": "尉犁烤全羊体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayinguoleng_f4",
+    "category": "food",
+    "name": "焉耆辣皮子拌面",
+    "cityId": "bayinguoleng",
+    "area": "center",
+    "address": "巴音郭楞州·焉耆辣皮子拌面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "焉耆辣皮子拌面"
+    ],
+    "reason": "焉耆辣皮子拌面体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bayinguoleng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（巴音郭楞州门店）",
+    "cityId": "bayinguoleng",
+    "area": "center",
+    "address": "巴音郭楞州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "kezilesu_s2",
+    "category": "sight",
+    "name": "阿图什天门",
+    "cityId": "kezilesu",
+    "area": "scenic",
+    "address": "克孜勒苏州·阿图什天门",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阿图什天门"
+    ],
+    "reason": "阿图什天门是克孜勒苏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_s3",
+    "category": "sight",
+    "name": "奥依塔克冰川公园",
+    "cityId": "kezilesu",
+    "area": "scenic",
+    "address": "克孜勒苏州·奥依塔克冰川公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "奥依塔克冰川公园"
+    ],
+    "reason": "奥依塔克冰川公园是克孜勒苏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_s4",
+    "category": "sight",
+    "name": "布伦口白沙湖",
+    "cityId": "kezilesu",
+    "area": "scenic",
+    "address": "克孜勒苏州·布伦口白沙湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "布伦口白沙湖"
+    ],
+    "reason": "布伦口白沙湖是克孜勒苏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_f2",
+    "category": "food",
+    "name": "阿图什无花果",
+    "cityId": "kezilesu",
+    "area": "center",
+    "address": "克孜勒苏州·阿图什无花果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿图什无花果"
+    ],
+    "reason": "阿图什无花果体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_f3",
+    "category": "food",
+    "name": "柯尔克孜馕",
+    "cityId": "kezilesu",
+    "area": "center",
+    "address": "克孜勒苏州·柯尔克孜馕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "柯尔克孜馕"
+    ],
+    "reason": "柯尔克孜馕体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_f4",
+    "category": "food",
+    "name": "克州牦牛酸奶",
+    "cityId": "kezilesu",
+    "area": "center",
+    "address": "克孜勒苏州·克州牦牛酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "克州牦牛酸奶"
+    ],
+    "reason": "克州牦牛酸奶体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kezilesu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（克孜勒苏州门店）",
+    "cityId": "kezilesu",
+    "area": "center",
+    "address": "克孜勒苏州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yili_s3",
+    "category": "sight",
+    "name": "霍城薰衣草庄园",
+    "cityId": "yili",
+    "area": "scenic",
+    "address": "伊犁州·霍城薰衣草庄园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "霍城薰衣草庄园"
+    ],
+    "reason": "霍城薰衣草庄园是伊犁州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yili_s4",
+    "category": "sight",
+    "name": "果子沟大桥",
+    "cityId": "yili",
+    "area": "scenic",
+    "address": "伊犁州·果子沟大桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "果子沟大桥"
+    ],
+    "reason": "果子沟大桥是伊犁州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yili_f3",
+    "category": "food",
+    "name": "伊犁纳仁",
+    "cityId": "yili",
+    "area": "center",
+    "address": "伊犁州·伊犁纳仁",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "伊犁纳仁"
+    ],
+    "reason": "伊犁纳仁体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yili_f4",
+    "category": "food",
+    "name": "锡伯族大饼",
+    "cityId": "yili",
+    "area": "center",
+    "address": "伊犁州·锡伯族大饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "锡伯族大饼"
+    ],
+    "reason": "锡伯族大饼体现新疆地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yili_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（伊犁州门店）",
+    "cityId": "yili",
+    "area": "center",
+    "address": "伊犁州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shenyang_s3",
+    "category": "sight",
+    "name": "张氏帅府",
+    "cityId": "shenyang",
+    "area": "center",
+    "address": "沈阳·张氏帅府",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张氏帅府"
+    ],
+    "reason": "张氏帅府是沈阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenyang_s4",
+    "category": "sight",
+    "name": "九一八历史博物馆",
+    "cityId": "shenyang",
+    "area": "center",
+    "address": "沈阳·九一八历史博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "九一八历史博物馆"
+    ],
+    "reason": "九一八历史博物馆是沈阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenyang_f3",
+    "category": "food",
+    "name": "沈阳鸡架",
+    "cityId": "shenyang",
+    "area": "center",
+    "address": "沈阳·沈阳鸡架",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沈阳鸡架"
+    ],
+    "reason": "沈阳鸡架体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenyang_f4",
+    "category": "food",
+    "name": "西塔大冷面",
+    "cityId": "shenyang",
+    "area": "center",
+    "address": "沈阳·西塔大冷面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "西塔大冷面"
+    ],
+    "reason": "西塔大冷面体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（沈阳门店）",
+    "cityId": "shenyang",
+    "area": "center",
+    "address": "沈阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dalian_s3",
+    "category": "sight",
+    "name": "星海广场",
+    "cityId": "dalian",
+    "area": "scenic",
+    "address": "大连·星海广场",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "星海广场"
+    ],
+    "reason": "星海广场是大连具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dalian_s4",
+    "category": "sight",
+    "name": "棒棰岛",
+    "cityId": "dalian",
+    "area": "scenic",
+    "address": "大连·棒棰岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "棒棰岛"
+    ],
+    "reason": "棒棰岛是大连具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dalian_f3",
+    "category": "food",
+    "name": "大连焖子",
+    "cityId": "dalian",
+    "area": "center",
+    "address": "大连·大连焖子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大连焖子"
+    ],
+    "reason": "大连焖子体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dalian_f4",
+    "category": "food",
+    "name": "海菜包子",
+    "cityId": "dalian",
+    "area": "center",
+    "address": "大连·海菜包子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海菜包子"
+    ],
+    "reason": "海菜包子体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dalian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（大连门店）",
+    "cityId": "dalian",
+    "area": "center",
+    "address": "大连实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "anshan_s3",
+    "category": "sight",
+    "name": "鞍钢博物馆",
+    "cityId": "anshan",
+    "area": "scenic",
+    "address": "鞍山·鞍钢博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鞍钢博物馆"
+    ],
+    "reason": "鞍钢博物馆是鞍山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshan_s4",
+    "category": "sight",
+    "name": "二一九公园",
+    "cityId": "anshan",
+    "area": "scenic",
+    "address": "鞍山·二一九公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "二一九公园"
+    ],
+    "reason": "二一九公园是鞍山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshan_f3",
+    "category": "food",
+    "name": "岫岩羊汤",
+    "cityId": "anshan",
+    "area": "center",
+    "address": "鞍山·岫岩羊汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "岫岩羊汤"
+    ],
+    "reason": "岫岩羊汤体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshan_f4",
+    "category": "food",
+    "name": "台安炖大鹅",
+    "cityId": "anshan",
+    "area": "center",
+    "address": "鞍山·台安炖大鹅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "台安炖大鹅"
+    ],
+    "reason": "台安炖大鹅体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鞍山门店）",
+    "cityId": "anshan",
+    "area": "center",
+    "address": "鞍山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fushun_s3",
+    "category": "sight",
+    "name": "萨尔浒风景区",
+    "cityId": "fushun",
+    "area": "scenic",
+    "address": "抚顺·萨尔浒风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "萨尔浒风景区"
+    ],
+    "reason": "萨尔浒风景区是抚顺具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fushun_s4",
+    "category": "sight",
+    "name": "抚顺战犯管理所旧址",
+    "cityId": "fushun",
+    "area": "scenic",
+    "address": "抚顺·抚顺战犯管理所旧址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "抚顺战犯管理所旧址"
+    ],
+    "reason": "抚顺战犯管理所旧址是抚顺具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fushun_f3",
+    "category": "food",
+    "name": "清原乱炒",
+    "cityId": "fushun",
+    "area": "center",
+    "address": "抚顺·清原乱炒",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "清原乱炒"
+    ],
+    "reason": "清原乱炒体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fushun_f4",
+    "category": "food",
+    "name": "抚顺小香肠",
+    "cityId": "fushun",
+    "area": "center",
+    "address": "抚顺·抚顺小香肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "抚顺小香肠"
+    ],
+    "reason": "抚顺小香肠体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fushun_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（抚顺门店）",
+    "cityId": "fushun",
+    "area": "center",
+    "address": "抚顺实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "benxi_s3",
+    "category": "sight",
+    "name": "五女山",
+    "cityId": "benxi",
+    "area": "scenic",
+    "address": "本溪·五女山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "五女山"
+    ],
+    "reason": "五女山是本溪具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "benxi_s4",
+    "category": "sight",
+    "name": "铁刹山",
+    "cityId": "benxi",
+    "area": "scenic",
+    "address": "本溪·铁刹山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "铁刹山"
+    ],
+    "reason": "铁刹山是本溪具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "benxi_f3",
+    "category": "food",
+    "name": "本溪烤豆腐皮",
+    "cityId": "benxi",
+    "area": "center",
+    "address": "本溪·本溪烤豆腐皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "本溪烤豆腐皮"
+    ],
+    "reason": "本溪烤豆腐皮体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "benxi_f4",
+    "category": "food",
+    "name": "桓仁大榛子",
+    "cityId": "benxi",
+    "area": "center",
+    "address": "本溪·桓仁大榛子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "桓仁大榛子"
+    ],
+    "reason": "桓仁大榛子体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "benxi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（本溪门店）",
+    "cityId": "benxi",
+    "area": "center",
+    "address": "本溪实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dandong_s3",
+    "category": "sight",
+    "name": "凤凰山",
+    "cityId": "dandong",
+    "area": "scenic",
+    "address": "丹东·凤凰山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "凤凰山"
+    ],
+    "reason": "凤凰山是丹东具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dandong_s4",
+    "category": "sight",
+    "name": "抗美援朝纪念馆",
+    "cityId": "dandong",
+    "area": "scenic",
+    "address": "丹东·抗美援朝纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "抗美援朝纪念馆"
+    ],
+    "reason": "抗美援朝纪念馆是丹东具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dandong_f3",
+    "category": "food",
+    "name": "丹东草莓",
+    "cityId": "dandong",
+    "area": "center",
+    "address": "丹东·丹东草莓",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丹东草莓"
+    ],
+    "reason": "丹东草莓体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dandong_f4",
+    "category": "food",
+    "name": "东港梭子蟹",
+    "cityId": "dandong",
+    "area": "center",
+    "address": "丹东·东港梭子蟹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东港梭子蟹"
+    ],
+    "reason": "东港梭子蟹体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dandong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（丹东门店）",
+    "cityId": "dandong",
+    "area": "center",
+    "address": "丹东实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jinzhou_s3",
+    "category": "sight",
+    "name": "北普陀山",
+    "cityId": "jinzhou",
+    "area": "scenic",
+    "address": "锦州·北普陀山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北普陀山"
+    ],
+    "reason": "北普陀山是锦州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhou_s4",
+    "category": "sight",
+    "name": "奉国寺",
+    "cityId": "jinzhou",
+    "area": "scenic",
+    "address": "锦州·奉国寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "奉国寺"
+    ],
+    "reason": "奉国寺是锦州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhou_f3",
+    "category": "food",
+    "name": "锦州烀饼",
+    "cityId": "jinzhou",
+    "area": "center",
+    "address": "锦州·锦州烀饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "锦州烀饼"
+    ],
+    "reason": "锦州烀饼体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhou_f4",
+    "category": "food",
+    "name": "凌海豆腐",
+    "cityId": "jinzhou",
+    "area": "center",
+    "address": "锦州·凌海豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "凌海豆腐"
+    ],
+    "reason": "凌海豆腐体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（锦州门店）",
+    "cityId": "jinzhou",
+    "area": "center",
+    "address": "锦州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yingkou_s3",
+    "category": "sight",
+    "name": "山海广场",
+    "cityId": "yingkou",
+    "area": "scenic",
+    "address": "营口·山海广场",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "山海广场"
+    ],
+    "reason": "山海广场是营口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingkou_s4",
+    "category": "sight",
+    "name": "仙人岛",
+    "cityId": "yingkou",
+    "area": "scenic",
+    "address": "营口·仙人岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "仙人岛"
+    ],
+    "reason": "仙人岛是营口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingkou_f3",
+    "category": "food",
+    "name": "盖州小串",
+    "cityId": "yingkou",
+    "area": "oldtown",
+    "address": "营口·盖州小串",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盖州小串"
+    ],
+    "reason": "盖州小串体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingkou_f4",
+    "category": "food",
+    "name": "大石桥汤池羊汤",
+    "cityId": "yingkou",
+    "area": "oldtown",
+    "address": "营口·大石桥汤池羊汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大石桥汤池羊汤"
+    ],
+    "reason": "大石桥汤池羊汤体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingkou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（营口门店）",
+    "cityId": "yingkou",
+    "area": "oldtown",
+    "address": "营口实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fuxin_s3",
+    "category": "sight",
+    "name": "查海遗址",
+    "cityId": "fuxin",
+    "area": "scenic",
+    "address": "阜新·查海遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "查海遗址"
+    ],
+    "reason": "查海遗址是阜新具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuxin_s4",
+    "category": "sight",
+    "name": "海州露天矿国家矿山公园",
+    "cityId": "fuxin",
+    "area": "scenic",
+    "address": "阜新·海州露天矿国家矿山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "海州露天矿国家矿山公园"
+    ],
+    "reason": "海州露天矿国家矿山公园是阜新具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuxin_f3",
+    "category": "food",
+    "name": "彰武手把肉",
+    "cityId": "fuxin",
+    "area": "center",
+    "address": "阜新·彰武手把肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "彰武手把肉"
+    ],
+    "reason": "彰武手把肉体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuxin_f4",
+    "category": "food",
+    "name": "阜新喇嘛糕",
+    "cityId": "fuxin",
+    "area": "center",
+    "address": "阜新·阜新喇嘛糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阜新喇嘛糕"
+    ],
+    "reason": "阜新喇嘛糕体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuxin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阜新门店）",
+    "cityId": "fuxin",
+    "area": "center",
+    "address": "阜新实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liaoyang_s3",
+    "category": "sight",
+    "name": "东京城遗址",
+    "cityId": "liaoyang",
+    "area": "scenic",
+    "address": "辽阳·东京城遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东京城遗址"
+    ],
+    "reason": "东京城遗址是辽阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyang_s4",
+    "category": "sight",
+    "name": "辽阳博物馆",
+    "cityId": "liaoyang",
+    "area": "scenic",
+    "address": "辽阳·辽阳博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "辽阳博物馆"
+    ],
+    "reason": "辽阳博物馆是辽阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyang_f3",
+    "category": "food",
+    "name": "辽阳塔糖",
+    "cityId": "liaoyang",
+    "area": "oldtown",
+    "address": "辽阳·辽阳塔糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "辽阳塔糖"
+    ],
+    "reason": "辽阳塔糖体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyang_f4",
+    "category": "food",
+    "name": "弓长岭羊汤",
+    "cityId": "liaoyang",
+    "area": "oldtown",
+    "address": "辽阳·弓长岭羊汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "弓长岭羊汤"
+    ],
+    "reason": "弓长岭羊汤体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（辽阳门店）",
+    "cityId": "liaoyang",
+    "area": "oldtown",
+    "address": "辽阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "panjin_s3",
+    "category": "sight",
+    "name": "辽河碑林",
+    "cityId": "panjin",
+    "area": "scenic",
+    "address": "盘锦·辽河碑林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "辽河碑林"
+    ],
+    "reason": "辽河碑林是盘锦具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panjin_s4",
+    "category": "sight",
+    "name": "广厦艺术街",
+    "cityId": "panjin",
+    "area": "scenic",
+    "address": "盘锦·广厦艺术街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "广厦艺术街"
+    ],
+    "reason": "广厦艺术街是盘锦具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panjin_f3",
+    "category": "food",
+    "name": "盘锦碱地柿子",
+    "cityId": "panjin",
+    "area": "center",
+    "address": "盘锦·盘锦碱地柿子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盘锦碱地柿子"
+    ],
+    "reason": "盘锦碱地柿子体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panjin_f4",
+    "category": "food",
+    "name": "盘锦蒲笋炒肉",
+    "cityId": "panjin",
+    "area": "center",
+    "address": "盘锦·盘锦蒲笋炒肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盘锦蒲笋炒肉"
+    ],
+    "reason": "盘锦蒲笋炒肉体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panjin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（盘锦门店）",
+    "cityId": "panjin",
+    "area": "center",
+    "address": "盘锦实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tieling_s3",
+    "category": "sight",
+    "name": "龙首山",
+    "cityId": "tieling",
+    "area": "scenic",
+    "address": "铁岭·龙首山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙首山"
+    ],
+    "reason": "龙首山是铁岭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tieling_s4",
+    "category": "sight",
+    "name": "莲花湿地",
+    "cityId": "tieling",
+    "area": "scenic",
+    "address": "铁岭·莲花湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "莲花湿地"
+    ],
+    "reason": "莲花湿地是铁岭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tieling_f3",
+    "category": "food",
+    "name": "开原榛子",
+    "cityId": "tieling",
+    "area": "center",
+    "address": "铁岭·开原榛子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "开原榛子"
+    ],
+    "reason": "开原榛子体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tieling_f4",
+    "category": "food",
+    "name": "昌图亮中桥干豆腐",
+    "cityId": "tieling",
+    "area": "center",
+    "address": "铁岭·昌图亮中桥干豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "昌图亮中桥干豆腐"
+    ],
+    "reason": "昌图亮中桥干豆腐体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tieling_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（铁岭门店）",
+    "cityId": "tieling",
+    "area": "center",
+    "address": "铁岭实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chaoyang_s3",
+    "category": "sight",
+    "name": "朝阳鸟化石国家地质公园",
+    "cityId": "chaoyang",
+    "area": "scenic",
+    "address": "朝阳·朝阳鸟化石国家地质公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "朝阳鸟化石国家地质公园"
+    ],
+    "reason": "朝阳鸟化石国家地质公园是朝阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaoyang_s4",
+    "category": "sight",
+    "name": "朝阳凤凰山",
+    "cityId": "chaoyang",
+    "area": "scenic",
+    "address": "朝阳·朝阳凤凰山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "朝阳凤凰山"
+    ],
+    "reason": "朝阳凤凰山是朝阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaoyang_f3",
+    "category": "food",
+    "name": "凌源烧鸡",
+    "cityId": "chaoyang",
+    "area": "center",
+    "address": "朝阳·凌源烧鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "凌源烧鸡"
+    ],
+    "reason": "凌源烧鸡体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaoyang_f4",
+    "category": "food",
+    "name": "建平芝麻香瓜",
+    "cityId": "chaoyang",
+    "area": "center",
+    "address": "朝阳·建平芝麻香瓜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "建平芝麻香瓜"
+    ],
+    "reason": "建平芝麻香瓜体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaoyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（朝阳门店）",
+    "cityId": "chaoyang",
+    "area": "center",
+    "address": "朝阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huludao_s3",
+    "category": "sight",
+    "name": "九门口长城",
+    "cityId": "huludao",
+    "area": "scenic",
+    "address": "葫芦岛·九门口长城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "九门口长城"
+    ],
+    "reason": "九门口长城是葫芦岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huludao_s4",
+    "category": "sight",
+    "name": "觉华岛",
+    "cityId": "huludao",
+    "area": "scenic",
+    "address": "葫芦岛·觉华岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "觉华岛"
+    ],
+    "reason": "觉华岛是葫芦岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huludao_f3",
+    "category": "food",
+    "name": "绥中白梨",
+    "cityId": "huludao",
+    "area": "oldtown",
+    "address": "葫芦岛·绥中白梨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "绥中白梨"
+    ],
+    "reason": "绥中白梨体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huludao_f4",
+    "category": "food",
+    "name": "虹螺岘干豆腐",
+    "cityId": "huludao",
+    "area": "oldtown",
+    "address": "葫芦岛·虹螺岘干豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "虹螺岘干豆腐"
+    ],
+    "reason": "虹螺岘干豆腐体现辽宁地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huludao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（葫芦岛门店）",
+    "cityId": "huludao",
+    "area": "oldtown",
+    "address": "葫芦岛实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changchun_s3",
+    "category": "sight",
+    "name": "长影旧址博物馆",
+    "cityId": "changchun",
+    "area": "scenic",
+    "address": "长春·长影旧址博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "长影旧址博物馆"
+    ],
+    "reason": "长影旧址博物馆是长春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changchun_s4",
+    "category": "sight",
+    "name": "这有山",
+    "cityId": "changchun",
+    "area": "scenic",
+    "address": "长春·这有山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "这有山"
+    ],
+    "reason": "这有山是长春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changchun_f3",
+    "category": "food",
+    "name": "长春炒粉",
+    "cityId": "changchun",
+    "area": "center",
+    "address": "长春·长春炒粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "长春炒粉"
+    ],
+    "reason": "长春炒粉体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changchun_f4",
+    "category": "food",
+    "name": "真不同酱菜",
+    "cityId": "changchun",
+    "area": "center",
+    "address": "长春·真不同酱菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "真不同酱菜"
+    ],
+    "reason": "真不同酱菜体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changchun_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（长春门店）",
+    "cityId": "changchun",
+    "area": "center",
+    "address": "长春实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jilin_s3",
+    "category": "sight",
+    "name": "北山公园",
+    "cityId": "jilin",
+    "area": "scenic",
+    "address": "吉林·北山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北山公园"
+    ],
+    "reason": "北山公园是吉林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jilin_s4",
+    "category": "sight",
+    "name": "吉林市博物馆",
+    "cityId": "jilin",
+    "area": "scenic",
+    "address": "吉林·吉林市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "吉林市博物馆"
+    ],
+    "reason": "吉林市博物馆是吉林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jilin_f3",
+    "category": "food",
+    "name": "吉林白肉血肠",
+    "cityId": "jilin",
+    "area": "center",
+    "address": "吉林·吉林白肉血肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "吉林白肉血肠"
+    ],
+    "reason": "吉林白肉血肠体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jilin_f4",
+    "category": "food",
+    "name": "松花湖鱼宴",
+    "cityId": "jilin",
+    "area": "center",
+    "address": "吉林·松花湖鱼宴",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "松花湖鱼宴"
+    ],
+    "reason": "松花湖鱼宴体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jilin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（吉林门店）",
+    "cityId": "jilin",
+    "area": "center",
+    "address": "吉林实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "siping_s3",
+    "category": "sight",
+    "name": "伊通满族博物馆",
+    "cityId": "siping",
+    "area": "scenic",
+    "address": "四平·伊通满族博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "伊通满族博物馆"
+    ],
+    "reason": "伊通满族博物馆是四平具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "siping_s4",
+    "category": "sight",
+    "name": "山门风景区",
+    "cityId": "siping",
+    "area": "scenic",
+    "address": "四平·山门风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "山门风景区"
+    ],
+    "reason": "山门风景区是四平具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "siping_f3",
+    "category": "food",
+    "name": "伊通烧鸽子",
+    "cityId": "siping",
+    "area": "center",
+    "address": "四平·伊通烧鸽子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "伊通烧鸽子"
+    ],
+    "reason": "伊通烧鸽子体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "siping_f4",
+    "category": "food",
+    "name": "双辽花生",
+    "cityId": "siping",
+    "area": "center",
+    "address": "四平·双辽花生",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "双辽花生"
+    ],
+    "reason": "双辽花生体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "siping_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（四平门店）",
+    "cityId": "siping",
+    "area": "center",
+    "address": "四平实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liaoyuan_s3",
+    "category": "sight",
+    "name": "辽源矿工墓陈列馆",
+    "cityId": "liaoyuan",
+    "area": "scenic",
+    "address": "辽源·辽源矿工墓陈列馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "辽源矿工墓陈列馆"
+    ],
+    "reason": "辽源矿工墓陈列馆是辽源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyuan_s4",
+    "category": "sight",
+    "name": "侵华日军辽源高级战俘营旧址",
+    "cityId": "liaoyuan",
+    "area": "scenic",
+    "address": "辽源·侵华日军辽源高级战俘营旧址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "侵华日军辽源高级战俘营旧址"
+    ],
+    "reason": "侵华日军辽源高级战俘营旧址是辽源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyuan_f3",
+    "category": "food",
+    "name": "辽源麻辣面",
+    "cityId": "liaoyuan",
+    "area": "center",
+    "address": "辽源·辽源麻辣面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "辽源麻辣面"
+    ],
+    "reason": "辽源麻辣面体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyuan_f4",
+    "category": "food",
+    "name": "东辽黑猪",
+    "cityId": "liaoyuan",
+    "area": "center",
+    "address": "辽源·东辽黑猪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东辽黑猪"
+    ],
+    "reason": "东辽黑猪体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaoyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（辽源门店）",
+    "cityId": "liaoyuan",
+    "area": "center",
+    "address": "辽源实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tonghua_s3",
+    "category": "sight",
+    "name": "靖宇陵园",
+    "cityId": "tonghua",
+    "area": "scenic",
+    "address": "通化·靖宇陵园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "靖宇陵园"
+    ],
+    "reason": "靖宇陵园是通化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tonghua_s4",
+    "category": "sight",
+    "name": "鸭绿江国境铁路大桥",
+    "cityId": "tonghua",
+    "area": "scenic",
+    "address": "通化·鸭绿江国境铁路大桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鸭绿江国境铁路大桥"
+    ],
+    "reason": "鸭绿江国境铁路大桥是通化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tonghua_f3",
+    "category": "food",
+    "name": "集安鸭绿江鲤鱼",
+    "cityId": "tonghua",
+    "area": "center",
+    "address": "通化·集安鸭绿江鲤鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "集安鸭绿江鲤鱼"
+    ],
+    "reason": "集安鸭绿江鲤鱼体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tonghua_f4",
+    "category": "food",
+    "name": "柳河大米",
+    "cityId": "tonghua",
+    "area": "center",
+    "address": "通化·柳河大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "柳河大米"
+    ],
+    "reason": "柳河大米体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tonghua_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（通化门店）",
+    "cityId": "tonghua",
+    "area": "center",
+    "address": "通化实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baishan_s3",
+    "category": "sight",
+    "name": "讷殷古城",
+    "cityId": "baishan",
+    "area": "scenic",
+    "address": "白山·讷殷古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "讷殷古城"
+    ],
+    "reason": "讷殷古城是白山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baishan_s4",
+    "category": "sight",
+    "name": "露水河国家森林公园",
+    "cityId": "baishan",
+    "area": "scenic",
+    "address": "白山·露水河国家森林公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "露水河国家森林公园"
+    ],
+    "reason": "露水河国家森林公园是白山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baishan_f3",
+    "category": "food",
+    "name": "抚松人参鸡汤",
+    "cityId": "baishan",
+    "area": "center",
+    "address": "白山·抚松人参鸡汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "抚松人参鸡汤"
+    ],
+    "reason": "抚松人参鸡汤体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baishan_f4",
+    "category": "food",
+    "name": "临江江鱼",
+    "cityId": "baishan",
+    "area": "center",
+    "address": "白山·临江江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临江江鱼"
+    ],
+    "reason": "临江江鱼体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baishan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（白山门店）",
+    "cityId": "baishan",
+    "area": "center",
+    "address": "白山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "songyuan_s3",
+    "category": "sight",
+    "name": "龙华寺",
+    "cityId": "songyuan",
+    "area": "scenic",
+    "address": "松原·龙华寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙华寺"
+    ],
+    "reason": "龙华寺是松原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "songyuan_s4",
+    "category": "sight",
+    "name": "哈达山",
+    "cityId": "songyuan",
+    "area": "scenic",
+    "address": "松原·哈达山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "哈达山"
+    ],
+    "reason": "哈达山是松原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "songyuan_f3",
+    "category": "food",
+    "name": "前郭尔罗斯馅饼",
+    "cityId": "songyuan",
+    "area": "center",
+    "address": "松原·前郭尔罗斯馅饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "前郭尔罗斯馅饼"
+    ],
+    "reason": "前郭尔罗斯馅饼体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "songyuan_f4",
+    "category": "food",
+    "name": "乾安黄小米",
+    "cityId": "songyuan",
+    "area": "center",
+    "address": "松原·乾安黄小米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乾安黄小米"
+    ],
+    "reason": "乾安黄小米体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "songyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（松原门店）",
+    "cityId": "songyuan",
+    "area": "center",
+    "address": "松原实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baicheng_s3",
+    "category": "sight",
+    "name": "白城市博物馆",
+    "cityId": "baicheng",
+    "area": "scenic",
+    "address": "白城·白城市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白城市博物馆"
+    ],
+    "reason": "白城市博物馆是白城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baicheng_s4",
+    "category": "sight",
+    "name": "嫩江湾国家湿地公园",
+    "cityId": "baicheng",
+    "area": "scenic",
+    "address": "白城·嫩江湾国家湿地公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "嫩江湾国家湿地公园"
+    ],
+    "reason": "嫩江湾国家湿地公园是白城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baicheng_f3",
+    "category": "food",
+    "name": "镇赉嫩江鱼",
+    "cityId": "baicheng",
+    "area": "center",
+    "address": "白城·镇赉嫩江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇赉嫩江鱼"
+    ],
+    "reason": "镇赉嫩江鱼体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baicheng_f4",
+    "category": "food",
+    "name": "洮南香瓜",
+    "cityId": "baicheng",
+    "area": "center",
+    "address": "白城·洮南香瓜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洮南香瓜"
+    ],
+    "reason": "洮南香瓜体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baicheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（白城门店）",
+    "cityId": "baicheng",
+    "area": "center",
+    "address": "白城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yanbian_s3",
+    "category": "sight",
+    "name": "防川风景区",
+    "cityId": "yanbian",
+    "area": "scenic",
+    "address": "延边州·防川风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "防川风景区"
+    ],
+    "reason": "防川风景区是延边州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanbian_s4",
+    "category": "sight",
+    "name": "六鼎山文化旅游区",
+    "cityId": "yanbian",
+    "area": "scenic",
+    "address": "延边州·六鼎山文化旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "六鼎山文化旅游区"
+    ],
+    "reason": "六鼎山文化旅游区是延边州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanbian_f3",
+    "category": "food",
+    "name": "延吉米肠",
+    "cityId": "yanbian",
+    "area": "center",
+    "address": "延边州·延吉米肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "延吉米肠"
+    ],
+    "reason": "延吉米肠体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanbian_f4",
+    "category": "food",
+    "name": "龙井辣白菜",
+    "cityId": "yanbian",
+    "area": "center",
+    "address": "延边州·龙井辣白菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙井辣白菜"
+    ],
+    "reason": "龙井辣白菜体现吉林地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanbian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（延边州门店）",
+    "cityId": "yanbian",
+    "area": "center",
+    "address": "延边州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "harbin_s3",
+    "category": "sight",
+    "name": "中央大街",
+    "cityId": "harbin",
+    "area": "scenic",
+    "address": "哈尔滨·中央大街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中央大街"
+    ],
+    "reason": "中央大街是哈尔滨具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "harbin_s4",
+    "category": "sight",
+    "name": "东北虎林园",
+    "cityId": "harbin",
+    "area": "scenic",
+    "address": "哈尔滨·东北虎林园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东北虎林园"
+    ],
+    "reason": "东北虎林园是哈尔滨具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "harbin_f3",
+    "category": "food",
+    "name": "哈尔滨锅包肉",
+    "cityId": "harbin",
+    "area": "center",
+    "address": "哈尔滨·哈尔滨锅包肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "哈尔滨锅包肉"
+    ],
+    "reason": "哈尔滨锅包肉体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "harbin_f4",
+    "category": "food",
+    "name": "得莫利炖鱼",
+    "cityId": "harbin",
+    "area": "center",
+    "address": "哈尔滨·得莫利炖鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "得莫利炖鱼"
+    ],
+    "reason": "得莫利炖鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "harbin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（哈尔滨门店）",
+    "cityId": "harbin",
+    "area": "center",
+    "address": "哈尔滨实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qiqihar_s3",
+    "category": "sight",
+    "name": "明月岛",
+    "cityId": "qiqihar",
+    "area": "scenic",
+    "address": "齐齐哈尔·明月岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "明月岛"
+    ],
+    "reason": "明月岛是齐齐哈尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiqihar_s4",
+    "category": "sight",
+    "name": "黑龙江督军署",
+    "cityId": "qiqihar",
+    "area": "scenic",
+    "address": "齐齐哈尔·黑龙江督军署",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黑龙江督军署"
+    ],
+    "reason": "黑龙江督军署是齐齐哈尔具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiqihar_f3",
+    "category": "food",
+    "name": "泰来大米",
+    "cityId": "qiqihar",
+    "area": "center",
+    "address": "齐齐哈尔·泰来大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泰来大米"
+    ],
+    "reason": "泰来大米体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiqihar_f4",
+    "category": "food",
+    "name": "讷河马铃薯",
+    "cityId": "qiqihar",
+    "area": "center",
+    "address": "齐齐哈尔·讷河马铃薯",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "讷河马铃薯"
+    ],
+    "reason": "讷河马铃薯体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiqihar_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（齐齐哈尔门店）",
+    "cityId": "qiqihar",
+    "area": "center",
+    "address": "齐齐哈尔实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jixi_s3",
+    "category": "sight",
+    "name": "珍宝岛",
+    "cityId": "jixi",
+    "area": "scenic",
+    "address": "鸡西·珍宝岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "珍宝岛"
+    ],
+    "reason": "珍宝岛是鸡西具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jixi_s4",
+    "category": "sight",
+    "name": "乌苏里江虎头段",
+    "cityId": "jixi",
+    "area": "scenic",
+    "address": "鸡西·乌苏里江虎头段",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乌苏里江虎头段"
+    ],
+    "reason": "乌苏里江虎头段是鸡西具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jixi_f3",
+    "category": "food",
+    "name": "鸡西刀削面",
+    "cityId": "jixi",
+    "area": "center",
+    "address": "鸡西·鸡西刀削面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鸡西刀削面"
+    ],
+    "reason": "鸡西刀削面体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jixi_f4",
+    "category": "food",
+    "name": "密山烤冷面",
+    "cityId": "jixi",
+    "area": "center",
+    "address": "鸡西·密山烤冷面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "密山烤冷面"
+    ],
+    "reason": "密山烤冷面体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jixi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鸡西门店）",
+    "cityId": "jixi",
+    "area": "center",
+    "address": "鸡西实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hegang_s2",
+    "category": "sight",
+    "name": "龙江三峡",
+    "cityId": "hegang",
+    "area": "scenic",
+    "address": "鹤岗·龙江三峡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙江三峡"
+    ],
+    "reason": "龙江三峡是鹤岗具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_s3",
+    "category": "sight",
+    "name": "太平沟古镇",
+    "cityId": "hegang",
+    "area": "scenic",
+    "address": "鹤岗·太平沟古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "太平沟古镇"
+    ],
+    "reason": "太平沟古镇是鹤岗具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_s4",
+    "category": "sight",
+    "name": "鹤岗市博物馆",
+    "cityId": "hegang",
+    "area": "scenic",
+    "address": "鹤岗·鹤岗市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鹤岗市博物馆"
+    ],
+    "reason": "鹤岗市博物馆是鹤岗具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_f2",
+    "category": "food",
+    "name": "鹤岗小串",
+    "cityId": "hegang",
+    "area": "center",
+    "address": "鹤岗·鹤岗小串",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鹤岗小串"
+    ],
+    "reason": "鹤岗小串体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_f3",
+    "category": "food",
+    "name": "萝北江鱼",
+    "cityId": "hegang",
+    "area": "center",
+    "address": "鹤岗·萝北江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "萝北江鱼"
+    ],
+    "reason": "萝北江鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_f4",
+    "category": "food",
+    "name": "绥滨大米",
+    "cityId": "hegang",
+    "area": "center",
+    "address": "鹤岗·绥滨大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "绥滨大米"
+    ],
+    "reason": "绥滨大米体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hegang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鹤岗门店）",
+    "cityId": "hegang",
+    "area": "center",
+    "address": "鹤岗实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shuangyashan_s2",
+    "category": "sight",
+    "name": "七星山国家森林公园",
+    "cityId": "shuangyashan",
+    "area": "scenic",
+    "address": "双鸭山·七星山国家森林公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "七星山国家森林公园"
+    ],
+    "reason": "七星山国家森林公园是双鸭山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_s3",
+    "category": "sight",
+    "name": "挹娄文化风情园",
+    "cityId": "shuangyashan",
+    "area": "scenic",
+    "address": "双鸭山·挹娄文化风情园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "挹娄文化风情园"
+    ],
+    "reason": "挹娄文化风情园是双鸭山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_s4",
+    "category": "sight",
+    "name": "千鸟湖旅游度假区",
+    "cityId": "shuangyashan",
+    "area": "scenic",
+    "address": "双鸭山·千鸟湖旅游度假区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千鸟湖旅游度假区"
+    ],
+    "reason": "千鸟湖旅游度假区是双鸭山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_f2",
+    "category": "food",
+    "name": "宝清红小豆",
+    "cityId": "shuangyashan",
+    "area": "center",
+    "address": "双鸭山·宝清红小豆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宝清红小豆"
+    ],
+    "reason": "宝清红小豆体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_f3",
+    "category": "food",
+    "name": "饶河塔拉哈",
+    "cityId": "shuangyashan",
+    "area": "center",
+    "address": "双鸭山·饶河塔拉哈",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "饶河塔拉哈"
+    ],
+    "reason": "饶河塔拉哈体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_f4",
+    "category": "food",
+    "name": "双鸭山杀猪菜",
+    "cityId": "shuangyashan",
+    "area": "center",
+    "address": "双鸭山·双鸭山杀猪菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "双鸭山杀猪菜"
+    ],
+    "reason": "双鸭山杀猪菜体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shuangyashan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（双鸭山门店）",
+    "cityId": "shuangyashan",
+    "area": "center",
+    "address": "双鸭山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "daqing_s3",
+    "category": "sight",
+    "name": "龙凤湿地",
+    "cityId": "daqing",
+    "area": "scenic",
+    "address": "大庆·龙凤湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙凤湿地"
+    ],
+    "reason": "龙凤湿地是大庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daqing_s4",
+    "category": "sight",
+    "name": "大庆博物馆",
+    "cityId": "daqing",
+    "area": "scenic",
+    "address": "大庆·大庆博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大庆博物馆"
+    ],
+    "reason": "大庆博物馆是大庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daqing_f3",
+    "category": "food",
+    "name": "杜尔伯特手把肉",
+    "cityId": "daqing",
+    "area": "center",
+    "address": "大庆·杜尔伯特手把肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "杜尔伯特手把肉"
+    ],
+    "reason": "杜尔伯特手把肉体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daqing_f4",
+    "category": "food",
+    "name": "肇源江鱼",
+    "cityId": "daqing",
+    "area": "center",
+    "address": "大庆·肇源江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "肇源江鱼"
+    ],
+    "reason": "肇源江鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daqing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（大庆门店）",
+    "cityId": "daqing",
+    "area": "center",
+    "address": "大庆实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yichun_hlj_s3",
+    "category": "sight",
+    "name": "金山鹿苑",
+    "cityId": "yichun_hlj",
+    "area": "scenic",
+    "address": "伊春·金山鹿苑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金山鹿苑"
+    ],
+    "reason": "金山鹿苑是伊春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_hlj_s4",
+    "category": "sight",
+    "name": "嘉荫恐龙国家地质公园",
+    "cityId": "yichun_hlj",
+    "area": "scenic",
+    "address": "伊春·嘉荫恐龙国家地质公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "嘉荫恐龙国家地质公园"
+    ],
+    "reason": "嘉荫恐龙国家地质公园是伊春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_hlj_f3",
+    "category": "food",
+    "name": "铁力炖林蛙",
+    "cityId": "yichun_hlj",
+    "area": "center",
+    "address": "伊春·铁力炖林蛙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "铁力炖林蛙"
+    ],
+    "reason": "铁力炖林蛙体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_hlj_f4",
+    "category": "food",
+    "name": "嘉荫江鱼",
+    "cityId": "yichun_hlj",
+    "area": "center",
+    "address": "伊春·嘉荫江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嘉荫江鱼"
+    ],
+    "reason": "嘉荫江鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_hlj_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（伊春门店）",
+    "cityId": "yichun_hlj",
+    "area": "center",
+    "address": "伊春实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiamusi_s3",
+    "category": "sight",
+    "name": "佳木斯沿江公园",
+    "cityId": "jiamusi",
+    "area": "scenic",
+    "address": "佳木斯·佳木斯沿江公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "佳木斯沿江公园"
+    ],
+    "reason": "佳木斯沿江公园是佳木斯具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiamusi_s4",
+    "category": "sight",
+    "name": "赫哲族民俗村",
+    "cityId": "jiamusi",
+    "area": "scenic",
+    "address": "佳木斯·赫哲族民俗村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "赫哲族民俗村"
+    ],
+    "reason": "赫哲族民俗村是佳木斯具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiamusi_f3",
+    "category": "food",
+    "name": "佳木斯拌面",
+    "cityId": "jiamusi",
+    "area": "center",
+    "address": "佳木斯·佳木斯拌面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "佳木斯拌面"
+    ],
+    "reason": "佳木斯拌面体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiamusi_f4",
+    "category": "food",
+    "name": "同江赫哲族鱼宴",
+    "cityId": "jiamusi",
+    "area": "center",
+    "address": "佳木斯·同江赫哲族鱼宴",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "同江赫哲族鱼宴"
+    ],
+    "reason": "同江赫哲族鱼宴体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiamusi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（佳木斯门店）",
+    "cityId": "jiamusi",
+    "area": "center",
+    "address": "佳木斯实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qitaihe_s2",
+    "category": "sight",
+    "name": "西大圈国家森林公园",
+    "cityId": "qitaihe",
+    "area": "scenic",
+    "address": "七台河·西大圈国家森林公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西大圈国家森林公园"
+    ],
+    "reason": "西大圈国家森林公园是七台河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_s3",
+    "category": "sight",
+    "name": "勃利密塞",
+    "cityId": "qitaihe",
+    "area": "scenic",
+    "address": "七台河·勃利密塞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "勃利密塞"
+    ],
+    "reason": "勃利密塞是七台河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_s4",
+    "category": "sight",
+    "name": "七台河市博物馆",
+    "cityId": "qitaihe",
+    "area": "scenic",
+    "address": "七台河·七台河市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "七台河市博物馆"
+    ],
+    "reason": "七台河市博物馆是七台河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_f2",
+    "category": "food",
+    "name": "勃利热面",
+    "cityId": "qitaihe",
+    "area": "center",
+    "address": "七台河·勃利热面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "勃利热面"
+    ],
+    "reason": "勃利热面体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_f3",
+    "category": "food",
+    "name": "勃利蓝靛果",
+    "cityId": "qitaihe",
+    "area": "center",
+    "address": "七台河·勃利蓝靛果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "勃利蓝靛果"
+    ],
+    "reason": "勃利蓝靛果体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_f4",
+    "category": "food",
+    "name": "茄子河炖笨鸡",
+    "cityId": "qitaihe",
+    "area": "center",
+    "address": "七台河·茄子河炖笨鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "茄子河炖笨鸡"
+    ],
+    "reason": "茄子河炖笨鸡体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qitaihe_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（七台河门店）",
+    "cityId": "qitaihe",
+    "area": "center",
+    "address": "七台河实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "mudanjiang_s3",
+    "category": "sight",
+    "name": "横道河子俄罗斯风情小镇",
+    "cityId": "mudanjiang",
+    "area": "scenic",
+    "address": "牡丹江·横道河子俄罗斯风情小镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "横道河子俄罗斯风情小镇"
+    ],
+    "reason": "横道河子俄罗斯风情小镇是牡丹江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mudanjiang_s4",
+    "category": "sight",
+    "name": "威虎山影视城",
+    "cityId": "mudanjiang",
+    "area": "scenic",
+    "address": "牡丹江·威虎山影视城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "威虎山影视城"
+    ],
+    "reason": "威虎山影视城是牡丹江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mudanjiang_f3",
+    "category": "food",
+    "name": "林口大鹅",
+    "cityId": "mudanjiang",
+    "area": "center",
+    "address": "牡丹江·林口大鹅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "林口大鹅"
+    ],
+    "reason": "林口大鹅体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mudanjiang_f4",
+    "category": "food",
+    "name": "宁安响水大米",
+    "cityId": "mudanjiang",
+    "area": "center",
+    "address": "牡丹江·宁安响水大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁安响水大米"
+    ],
+    "reason": "宁安响水大米体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mudanjiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（牡丹江门店）",
+    "cityId": "mudanjiang",
+    "area": "center",
+    "address": "牡丹江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "heihe_s3",
+    "category": "sight",
+    "name": "黑龙江大桥观光区",
+    "cityId": "heihe",
+    "area": "scenic",
+    "address": "黑河·黑龙江大桥观光区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黑龙江大桥观光区"
+    ],
+    "reason": "黑龙江大桥观光区是黑河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heihe_s4",
+    "category": "sight",
+    "name": "黑河知青博物馆",
+    "cityId": "heihe",
+    "area": "scenic",
+    "address": "黑河·黑河知青博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黑河知青博物馆"
+    ],
+    "reason": "黑河知青博物馆是黑河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heihe_f3",
+    "category": "food",
+    "name": "五大连池矿泉鱼",
+    "cityId": "heihe",
+    "area": "center",
+    "address": "黑河·五大连池矿泉鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "五大连池矿泉鱼"
+    ],
+    "reason": "五大连池矿泉鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heihe_f4",
+    "category": "food",
+    "name": "嫩江马肉干",
+    "cityId": "heihe",
+    "area": "center",
+    "address": "黑河·嫩江马肉干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嫩江马肉干"
+    ],
+    "reason": "嫩江马肉干体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heihe_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黑河门店）",
+    "cityId": "heihe",
+    "area": "center",
+    "address": "黑河实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "suihua_s3",
+    "category": "sight",
+    "name": "金龟山庄",
+    "cityId": "suihua",
+    "area": "scenic",
+    "address": "绥化·金龟山庄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金龟山庄"
+    ],
+    "reason": "金龟山庄是绥化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suihua_s4",
+    "category": "sight",
+    "name": "兰西黄崖子关东民俗村",
+    "cityId": "suihua",
+    "area": "scenic",
+    "address": "绥化·兰西黄崖子关东民俗村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "兰西黄崖子关东民俗村"
+    ],
+    "reason": "兰西黄崖子关东民俗村是绥化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suihua_f3",
+    "category": "food",
+    "name": "肇东小饼",
+    "cityId": "suihua",
+    "area": "center",
+    "address": "绥化·肇东小饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "肇东小饼"
+    ],
+    "reason": "肇东小饼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suihua_f4",
+    "category": "food",
+    "name": "海伦富硒大米",
+    "cityId": "suihua",
+    "area": "center",
+    "address": "绥化·海伦富硒大米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海伦富硒大米"
+    ],
+    "reason": "海伦富硒大米体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suihua_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（绥化门店）",
+    "cityId": "suihua",
+    "area": "center",
+    "address": "绥化实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "daxinganling_s2",
+    "category": "sight",
+    "name": "北红村",
+    "cityId": "daxinganling",
+    "area": "scenic",
+    "address": "大兴安岭地区·北红村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北红村"
+    ],
+    "reason": "北红村是大兴安岭地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_s3",
+    "category": "sight",
+    "name": "九曲十八弯",
+    "cityId": "daxinganling",
+    "area": "scenic",
+    "address": "大兴安岭地区·九曲十八弯",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "九曲十八弯"
+    ],
+    "reason": "九曲十八弯是大兴安岭地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_s4",
+    "category": "sight",
+    "name": "呼玛鹿鼎山",
+    "cityId": "daxinganling",
+    "area": "scenic",
+    "address": "大兴安岭地区·呼玛鹿鼎山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "呼玛鹿鼎山"
+    ],
+    "reason": "呼玛鹿鼎山是大兴安岭地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_f2",
+    "category": "food",
+    "name": "大兴安岭蓝莓",
+    "cityId": "daxinganling",
+    "area": "center",
+    "address": "大兴安岭地区·大兴安岭蓝莓",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大兴安岭蓝莓"
+    ],
+    "reason": "大兴安岭蓝莓体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_f3",
+    "category": "food",
+    "name": "漠河炖江鱼",
+    "cityId": "daxinganling",
+    "area": "center",
+    "address": "大兴安岭地区·漠河炖江鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "漠河炖江鱼"
+    ],
+    "reason": "漠河炖江鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_f4",
+    "category": "food",
+    "name": "呼玛河鱼",
+    "cityId": "daxinganling",
+    "area": "center",
+    "address": "大兴安岭地区·呼玛河鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "呼玛河鱼"
+    ],
+    "reason": "呼玛河鱼体现黑龙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "daxinganling_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（大兴安岭地区门店）",
+    "cityId": "daxinganling",
+    "area": "center",
+    "address": "大兴安岭地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuxi_s3",
+    "category": "sight",
+    "name": "惠山古镇",
+    "cityId": "wuxi",
+    "area": "scenic",
+    "address": "无锡·惠山古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "惠山古镇"
+    ],
+    "reason": "惠山古镇是无锡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuxi_s4",
+    "category": "sight",
+    "name": "东林书院",
+    "cityId": "wuxi",
+    "area": "scenic",
+    "address": "无锡·东林书院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东林书院"
+    ],
+    "reason": "东林书院是无锡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuxi_f3",
+    "category": "food",
+    "name": "无锡酱排骨",
+    "cityId": "wuxi",
+    "area": "center",
+    "address": "无锡·无锡酱排骨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "无锡酱排骨"
+    ],
+    "reason": "无锡酱排骨体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuxi_f4",
+    "category": "food",
+    "name": "无锡玉兰饼",
+    "cityId": "wuxi",
+    "area": "center",
+    "address": "无锡·无锡玉兰饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "无锡玉兰饼"
+    ],
+    "reason": "无锡玉兰饼体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuxi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（无锡门店）",
+    "cityId": "wuxi",
+    "area": "center",
+    "address": "无锡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xuzhou_s3",
+    "category": "sight",
+    "name": "龟山汉墓",
+    "cityId": "xuzhou",
+    "area": "scenic",
+    "address": "徐州·龟山汉墓",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龟山汉墓"
+    ],
+    "reason": "龟山汉墓是徐州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuzhou_s4",
+    "category": "sight",
+    "name": "窑湾古镇",
+    "cityId": "xuzhou",
+    "area": "scenic",
+    "address": "徐州·窑湾古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "窑湾古镇"
+    ],
+    "reason": "窑湾古镇是徐州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuzhou_f3",
+    "category": "food",
+    "name": "徐州地锅鸡",
+    "cityId": "xuzhou",
+    "area": "center",
+    "address": "徐州·徐州地锅鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "徐州地锅鸡"
+    ],
+    "reason": "徐州地锅鸡体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuzhou_f4",
+    "category": "food",
+    "name": "徐州烙馍",
+    "cityId": "xuzhou",
+    "area": "center",
+    "address": "徐州·徐州烙馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "徐州烙馍"
+    ],
+    "reason": "徐州烙馍体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（徐州门店）",
+    "cityId": "xuzhou",
+    "area": "center",
+    "address": "徐州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changzhou_s3",
+    "category": "sight",
+    "name": "青果巷",
+    "cityId": "changzhou",
+    "area": "scenic",
+    "address": "常州·青果巷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "青果巷"
+    ],
+    "reason": "青果巷是常州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhou_s4",
+    "category": "sight",
+    "name": "淹城春秋乐园",
+    "cityId": "changzhou",
+    "area": "scenic",
+    "address": "常州·淹城春秋乐园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "淹城春秋乐园"
+    ],
+    "reason": "淹城春秋乐园是常州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhou_f3",
+    "category": "food",
+    "name": "常州大麻糕",
+    "cityId": "changzhou",
+    "area": "center",
+    "address": "常州·常州大麻糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "常州大麻糕"
+    ],
+    "reason": "常州大麻糕体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhou_f4",
+    "category": "food",
+    "name": "溧阳扎肝",
+    "cityId": "changzhou",
+    "area": "center",
+    "address": "常州·溧阳扎肝",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "溧阳扎肝"
+    ],
+    "reason": "溧阳扎肝体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（常州门店）",
+    "cityId": "changzhou",
+    "area": "center",
+    "address": "常州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nantong_s3",
+    "category": "sight",
+    "name": "南通博物苑",
+    "cityId": "nantong",
+    "area": "scenic",
+    "address": "南通·南通博物苑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南通博物苑"
+    ],
+    "reason": "南通博物苑是南通具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nantong_s4",
+    "category": "sight",
+    "name": "水绘园",
+    "cityId": "nantong",
+    "area": "scenic",
+    "address": "南通·水绘园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "水绘园"
+    ],
+    "reason": "水绘园是南通具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nantong_f3",
+    "category": "food",
+    "name": "如皋董糖",
+    "cityId": "nantong",
+    "area": "center",
+    "address": "南通·如皋董糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "如皋董糖"
+    ],
+    "reason": "如皋董糖体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nantong_f4",
+    "category": "food",
+    "name": "海门羊肉",
+    "cityId": "nantong",
+    "area": "center",
+    "address": "南通·海门羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海门羊肉"
+    ],
+    "reason": "海门羊肉体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nantong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南通门店）",
+    "cityId": "nantong",
+    "area": "center",
+    "address": "南通实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lianyungang_s3",
+    "category": "sight",
+    "name": "海上云台山",
+    "cityId": "lianyungang",
+    "area": "scenic",
+    "address": "连云港·海上云台山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "海上云台山"
+    ],
+    "reason": "海上云台山是连云港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lianyungang_s4",
+    "category": "sight",
+    "name": "孔望山",
+    "cityId": "lianyungang",
+    "area": "scenic",
+    "address": "连云港·孔望山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孔望山"
+    ],
+    "reason": "孔望山是连云港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lianyungang_f3",
+    "category": "food",
+    "name": "灌云豆丹",
+    "cityId": "lianyungang",
+    "area": "center",
+    "address": "连云港·灌云豆丹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "灌云豆丹"
+    ],
+    "reason": "灌云豆丹体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lianyungang_f4",
+    "category": "food",
+    "name": "板浦凉粉",
+    "cityId": "lianyungang",
+    "area": "center",
+    "address": "连云港·板浦凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "板浦凉粉"
+    ],
+    "reason": "板浦凉粉体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lianyungang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（连云港门店）",
+    "cityId": "lianyungang",
+    "area": "center",
+    "address": "连云港实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huaian_s3",
+    "category": "sight",
+    "name": "淮安府署",
+    "cityId": "huaian",
+    "area": "center",
+    "address": "淮安·淮安府署",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "淮安府署"
+    ],
+    "reason": "淮安府署是淮安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaian_s4",
+    "category": "sight",
+    "name": "里运河文化长廊",
+    "cityId": "huaian",
+    "area": "center",
+    "address": "淮安·里运河文化长廊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "里运河文化长廊"
+    ],
+    "reason": "里运河文化长廊是淮安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaian_f3",
+    "category": "food",
+    "name": "淮扬狮子头",
+    "cityId": "huaian",
+    "area": "center",
+    "address": "淮安·淮扬狮子头",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "淮扬狮子头"
+    ],
+    "reason": "淮扬狮子头体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaian_f4",
+    "category": "food",
+    "name": "盱眙龙虾",
+    "cityId": "huaian",
+    "area": "center",
+    "address": "淮安·盱眙龙虾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盱眙龙虾"
+    ],
+    "reason": "盱眙龙虾体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（淮安门店）",
+    "cityId": "huaian",
+    "area": "center",
+    "address": "淮安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yancheng_s3",
+    "category": "sight",
+    "name": "大纵湖",
+    "cityId": "yancheng",
+    "area": "scenic",
+    "address": "盐城·大纵湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大纵湖"
+    ],
+    "reason": "大纵湖是盐城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yancheng_s4",
+    "category": "sight",
+    "name": "条子泥",
+    "cityId": "yancheng",
+    "area": "scenic",
+    "address": "盐城·条子泥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "条子泥"
+    ],
+    "reason": "条子泥是盐城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yancheng_f3",
+    "category": "food",
+    "name": "盐城八大碗",
+    "cityId": "yancheng",
+    "area": "center",
+    "address": "盐城·盐城八大碗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盐城八大碗"
+    ],
+    "reason": "盐城八大碗体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yancheng_f4",
+    "category": "food",
+    "name": "东台鱼汤面",
+    "cityId": "yancheng",
+    "area": "center",
+    "address": "盐城·东台鱼汤面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东台鱼汤面"
+    ],
+    "reason": "东台鱼汤面体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yancheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（盐城门店）",
+    "cityId": "yancheng",
+    "area": "center",
+    "address": "盐城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yangzhou_s3",
+    "category": "sight",
+    "name": "大明寺",
+    "cityId": "yangzhou",
+    "area": "scenic",
+    "address": "扬州·大明寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大明寺"
+    ],
+    "reason": "大明寺是扬州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangzhou_s4",
+    "category": "sight",
+    "name": "中国大运河博物馆",
+    "cityId": "yangzhou",
+    "area": "scenic",
+    "address": "扬州·中国大运河博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中国大运河博物馆"
+    ],
+    "reason": "中国大运河博物馆是扬州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangzhou_f3",
+    "category": "food",
+    "name": "扬州炒饭",
+    "cityId": "yangzhou",
+    "area": "center",
+    "address": "扬州·扬州炒饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "扬州炒饭"
+    ],
+    "reason": "扬州炒饭体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangzhou_f4",
+    "category": "food",
+    "name": "大煮干丝",
+    "cityId": "yangzhou",
+    "area": "center",
+    "address": "扬州·大煮干丝",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大煮干丝"
+    ],
+    "reason": "大煮干丝体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（扬州门店）",
+    "cityId": "yangzhou",
+    "area": "center",
+    "address": "扬州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhenjiang_s3",
+    "category": "sight",
+    "name": "北固山",
+    "cityId": "zhenjiang",
+    "area": "scenic",
+    "address": "镇江·北固山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北固山"
+    ],
+    "reason": "北固山是镇江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhenjiang_s4",
+    "category": "sight",
+    "name": "茅山",
+    "cityId": "zhenjiang",
+    "area": "scenic",
+    "address": "镇江·茅山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "茅山"
+    ],
+    "reason": "茅山是镇江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhenjiang_f3",
+    "category": "food",
+    "name": "镇江肴肉",
+    "cityId": "zhenjiang",
+    "area": "center",
+    "address": "镇江·镇江肴肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇江肴肉"
+    ],
+    "reason": "镇江肴肉体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhenjiang_f4",
+    "category": "food",
+    "name": "东乡羊肉",
+    "cityId": "zhenjiang",
+    "area": "center",
+    "address": "镇江·东乡羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东乡羊肉"
+    ],
+    "reason": "东乡羊肉体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhenjiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（镇江门店）",
+    "cityId": "zhenjiang",
+    "area": "center",
+    "address": "镇江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "taizhou_js_s3",
+    "category": "sight",
+    "name": "梅兰芳纪念馆",
+    "cityId": "taizhou_js",
+    "area": "scenic",
+    "address": "泰州·梅兰芳纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "梅兰芳纪念馆"
+    ],
+    "reason": "梅兰芳纪念馆是泰州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_js_s4",
+    "category": "sight",
+    "name": "口岸雕花楼",
+    "cityId": "taizhou_js",
+    "area": "scenic",
+    "address": "泰州·口岸雕花楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "口岸雕花楼"
+    ],
+    "reason": "口岸雕花楼是泰州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_js_f3",
+    "category": "food",
+    "name": "泰州干丝",
+    "cityId": "taizhou_js",
+    "area": "center",
+    "address": "泰州·泰州干丝",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泰州干丝"
+    ],
+    "reason": "泰州干丝体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_js_f4",
+    "category": "food",
+    "name": "黄桥烧饼",
+    "cityId": "taizhou_js",
+    "area": "center",
+    "address": "泰州·黄桥烧饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黄桥烧饼"
+    ],
+    "reason": "黄桥烧饼体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_js_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（泰州门店）",
+    "cityId": "taizhou_js",
+    "area": "center",
+    "address": "泰州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "suqian_s3",
+    "category": "sight",
+    "name": "骆马湖",
+    "cityId": "suqian",
+    "area": "scenic",
+    "address": "宿迁·骆马湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "骆马湖"
+    ],
+    "reason": "骆马湖是宿迁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suqian_s4",
+    "category": "sight",
+    "name": "皂河龙运城",
+    "cityId": "suqian",
+    "area": "scenic",
+    "address": "宿迁·皂河龙运城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "皂河龙运城"
+    ],
+    "reason": "皂河龙运城是宿迁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suqian_f3",
+    "category": "food",
+    "name": "泗洪大闸蟹",
+    "cityId": "suqian",
+    "area": "center",
+    "address": "宿迁·泗洪大闸蟹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泗洪大闸蟹"
+    ],
+    "reason": "泗洪大闸蟹体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suqian_f4",
+    "category": "food",
+    "name": "宿迁乾隆贡酥",
+    "cityId": "suqian",
+    "area": "center",
+    "address": "宿迁·宿迁乾隆贡酥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宿迁乾隆贡酥"
+    ],
+    "reason": "宿迁乾隆贡酥体现江苏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suqian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宿迁门店）",
+    "cityId": "suqian",
+    "area": "center",
+    "address": "宿迁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ningbo_s3",
+    "category": "sight",
+    "name": "宁波博物院",
+    "cityId": "ningbo",
+    "area": "scenic",
+    "address": "宁波·宁波博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宁波博物院"
+    ],
+    "reason": "宁波博物院是宁波具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningbo_s4",
+    "category": "sight",
+    "name": "东钱湖",
+    "cityId": "ningbo",
+    "area": "scenic",
+    "address": "宁波·东钱湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东钱湖"
+    ],
+    "reason": "东钱湖是宁波具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningbo_f3",
+    "category": "food",
+    "name": "宁波汤圆",
+    "cityId": "ningbo",
+    "area": "center",
+    "address": "宁波·宁波汤圆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁波汤圆"
+    ],
+    "reason": "宁波汤圆体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningbo_f4",
+    "category": "food",
+    "name": "红膏炝蟹",
+    "cityId": "ningbo",
+    "area": "center",
+    "address": "宁波·红膏炝蟹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "红膏炝蟹"
+    ],
+    "reason": "红膏炝蟹体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningbo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宁波门店）",
+    "cityId": "ningbo",
+    "area": "center",
+    "address": "宁波实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wenzhou_s3",
+    "category": "sight",
+    "name": "南麂列岛",
+    "cityId": "wenzhou",
+    "area": "scenic",
+    "address": "温州·南麂列岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南麂列岛"
+    ],
+    "reason": "南麂列岛是温州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenzhou_s4",
+    "category": "sight",
+    "name": "刘伯温故里",
+    "cityId": "wenzhou",
+    "area": "scenic",
+    "address": "温州·刘伯温故里",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "刘伯温故里"
+    ],
+    "reason": "刘伯温故里是温州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenzhou_f3",
+    "category": "food",
+    "name": "温州鱼丸",
+    "cityId": "wenzhou",
+    "area": "center",
+    "address": "温州·温州鱼丸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "温州鱼丸"
+    ],
+    "reason": "温州鱼丸体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenzhou_f4",
+    "category": "food",
+    "name": "温州糯米饭",
+    "cityId": "wenzhou",
+    "area": "center",
+    "address": "温州·温州糯米饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "温州糯米饭"
+    ],
+    "reason": "温州糯米饭体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（温州门店）",
+    "cityId": "wenzhou",
+    "area": "center",
+    "address": "温州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiaxing_s3",
+    "category": "sight",
+    "name": "西塘古镇",
+    "cityId": "jiaxing",
+    "area": "scenic",
+    "address": "嘉兴·西塘古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西塘古镇"
+    ],
+    "reason": "西塘古镇是嘉兴具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaxing_s4",
+    "category": "sight",
+    "name": "月河历史街区",
+    "cityId": "jiaxing",
+    "area": "scenic",
+    "address": "嘉兴·月河历史街区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "月河历史街区"
+    ],
+    "reason": "月河历史街区是嘉兴具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaxing_f3",
+    "category": "food",
+    "name": "嘉兴粽子",
+    "cityId": "jiaxing",
+    "area": "center",
+    "address": "嘉兴·嘉兴粽子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嘉兴粽子"
+    ],
+    "reason": "嘉兴粽子体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaxing_f4",
+    "category": "food",
+    "name": "平湖糟蛋",
+    "cityId": "jiaxing",
+    "area": "center",
+    "address": "嘉兴·平湖糟蛋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "平湖糟蛋"
+    ],
+    "reason": "平湖糟蛋体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaxing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（嘉兴门店）",
+    "cityId": "jiaxing",
+    "area": "center",
+    "address": "嘉兴实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huzhou_s3",
+    "category": "sight",
+    "name": "太湖龙之梦乐园",
+    "cityId": "huzhou",
+    "area": "scenic",
+    "address": "湖州·太湖龙之梦乐园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "太湖龙之梦乐园"
+    ],
+    "reason": "太湖龙之梦乐园是湖州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huzhou_s4",
+    "category": "sight",
+    "name": "下渚湖湿地",
+    "cityId": "huzhou",
+    "area": "scenic",
+    "address": "湖州·下渚湖湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "下渚湖湿地"
+    ],
+    "reason": "下渚湖湿地是湖州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huzhou_f3",
+    "category": "food",
+    "name": "安吉百笋宴",
+    "cityId": "huzhou",
+    "area": "center",
+    "address": "湖州·安吉百笋宴",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安吉百笋宴"
+    ],
+    "reason": "安吉百笋宴体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huzhou_f4",
+    "category": "food",
+    "name": "长兴干挑面",
+    "cityId": "huzhou",
+    "area": "center",
+    "address": "湖州·长兴干挑面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "长兴干挑面"
+    ],
+    "reason": "长兴干挑面体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（湖州门店）",
+    "cityId": "huzhou",
+    "area": "center",
+    "address": "湖州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shaoxing_s3",
+    "category": "sight",
+    "name": "沈园",
+    "cityId": "shaoxing",
+    "area": "scenic",
+    "address": "绍兴·沈园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "沈园"
+    ],
+    "reason": "沈园是绍兴具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoxing_s4",
+    "category": "sight",
+    "name": "柯岩风景区",
+    "cityId": "shaoxing",
+    "area": "scenic",
+    "address": "绍兴·柯岩风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "柯岩风景区"
+    ],
+    "reason": "柯岩风景区是绍兴具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoxing_f3",
+    "category": "food",
+    "name": "绍兴臭豆腐",
+    "cityId": "shaoxing",
+    "area": "center",
+    "address": "绍兴·绍兴臭豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "绍兴臭豆腐"
+    ],
+    "reason": "绍兴臭豆腐体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoxing_f4",
+    "category": "food",
+    "name": "梅干菜扣肉",
+    "cityId": "shaoxing",
+    "area": "center",
+    "address": "绍兴·梅干菜扣肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "梅干菜扣肉"
+    ],
+    "reason": "梅干菜扣肉体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoxing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（绍兴门店）",
+    "cityId": "shaoxing",
+    "area": "center",
+    "address": "绍兴实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jinhua_s3",
+    "category": "sight",
+    "name": "诸葛八卦村",
+    "cityId": "jinhua",
+    "area": "scenic",
+    "address": "金华·诸葛八卦村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "诸葛八卦村"
+    ],
+    "reason": "诸葛八卦村是金华具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinhua_s4",
+    "category": "sight",
+    "name": "武义牛头山",
+    "cityId": "jinhua",
+    "area": "scenic",
+    "address": "金华·武义牛头山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "武义牛头山"
+    ],
+    "reason": "武义牛头山是金华具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinhua_f3",
+    "category": "food",
+    "name": "东阳沃面",
+    "cityId": "jinhua",
+    "area": "center",
+    "address": "金华·东阳沃面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东阳沃面"
+    ],
+    "reason": "东阳沃面体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinhua_f4",
+    "category": "food",
+    "name": "义乌东河肉饼",
+    "cityId": "jinhua",
+    "area": "center",
+    "address": "金华·义乌东河肉饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "义乌东河肉饼"
+    ],
+    "reason": "义乌东河肉饼体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinhua_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（金华门店）",
+    "cityId": "jinhua",
+    "area": "center",
+    "address": "金华实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "quzhou_s3",
+    "category": "sight",
+    "name": "孔氏南宗家庙",
+    "cityId": "quzhou",
+    "area": "scenic",
+    "address": "衢州·孔氏南宗家庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孔氏南宗家庙"
+    ],
+    "reason": "孔氏南宗家庙是衢州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quzhou_s4",
+    "category": "sight",
+    "name": "龙游石窟",
+    "cityId": "quzhou",
+    "area": "scenic",
+    "address": "衢州·龙游石窟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙游石窟"
+    ],
+    "reason": "龙游石窟是衢州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quzhou_f3",
+    "category": "food",
+    "name": "衢州三头一掌",
+    "cityId": "quzhou",
+    "area": "center",
+    "address": "衢州·衢州三头一掌",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "衢州三头一掌"
+    ],
+    "reason": "衢州三头一掌体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quzhou_f4",
+    "category": "food",
+    "name": "开化气糕",
+    "cityId": "quzhou",
+    "area": "center",
+    "address": "衢州·开化气糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "开化气糕"
+    ],
+    "reason": "开化气糕体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（衢州门店）",
+    "cityId": "quzhou",
+    "area": "center",
+    "address": "衢州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhoushan_s3",
+    "category": "sight",
+    "name": "东极岛",
+    "cityId": "zhoushan",
+    "area": "scenic",
+    "address": "舟山·东极岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东极岛"
+    ],
+    "reason": "东极岛是舟山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoushan_s4",
+    "category": "sight",
+    "name": "嵊泗列岛",
+    "cityId": "zhoushan",
+    "area": "scenic",
+    "address": "舟山·嵊泗列岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "嵊泗列岛"
+    ],
+    "reason": "嵊泗列岛是舟山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoushan_f3",
+    "category": "food",
+    "name": "舟山带鱼",
+    "cityId": "zhoushan",
+    "area": "center",
+    "address": "舟山·舟山带鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "舟山带鱼"
+    ],
+    "reason": "舟山带鱼体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoushan_f4",
+    "category": "food",
+    "name": "舟山黄鱼鲞",
+    "cityId": "zhoushan",
+    "area": "center",
+    "address": "舟山·舟山黄鱼鲞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "舟山黄鱼鲞"
+    ],
+    "reason": "舟山黄鱼鲞体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoushan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（舟山门店）",
+    "cityId": "zhoushan",
+    "area": "center",
+    "address": "舟山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "taizhou_zj_s3",
+    "category": "sight",
+    "name": "国清寺",
+    "cityId": "taizhou_zj",
+    "area": "scenic",
+    "address": "台州·国清寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "国清寺"
+    ],
+    "reason": "国清寺是台州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_zj_s4",
+    "category": "sight",
+    "name": "紫阳古街",
+    "cityId": "taizhou_zj",
+    "area": "scenic",
+    "address": "台州·紫阳古街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "紫阳古街"
+    ],
+    "reason": "紫阳古街是台州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_zj_f3",
+    "category": "food",
+    "name": "临海麦虾",
+    "cityId": "taizhou_zj",
+    "area": "center",
+    "address": "台州·临海麦虾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临海麦虾"
+    ],
+    "reason": "临海麦虾体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_zj_f4",
+    "category": "food",
+    "name": "温岭嵌糕",
+    "cityId": "taizhou_zj",
+    "area": "center",
+    "address": "台州·温岭嵌糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "温岭嵌糕"
+    ],
+    "reason": "温岭嵌糕体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taizhou_zj_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（台州门店）",
+    "cityId": "taizhou_zj",
+    "area": "center",
+    "address": "台州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lishui_s3",
+    "category": "sight",
+    "name": "云和梯田",
+    "cityId": "lishui",
+    "area": "scenic",
+    "address": "丽水·云和梯田",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云和梯田"
+    ],
+    "reason": "云和梯田是丽水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lishui_s4",
+    "category": "sight",
+    "name": "遂昌金矿国家矿山公园",
+    "cityId": "lishui",
+    "area": "scenic",
+    "address": "丽水·遂昌金矿国家矿山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "遂昌金矿国家矿山公园"
+    ],
+    "reason": "遂昌金矿国家矿山公园是丽水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lishui_f3",
+    "category": "food",
+    "name": "丽水泡精肉",
+    "cityId": "lishui",
+    "area": "center",
+    "address": "丽水·丽水泡精肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丽水泡精肉"
+    ],
+    "reason": "丽水泡精肉体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lishui_f4",
+    "category": "food",
+    "name": "龙泉香菇",
+    "cityId": "lishui",
+    "area": "center",
+    "address": "丽水·龙泉香菇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙泉香菇"
+    ],
+    "reason": "龙泉香菇体现浙江地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lishui_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（丽水门店）",
+    "cityId": "lishui",
+    "area": "center",
+    "address": "丽水实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hefei_s3",
+    "category": "sight",
+    "name": "包公园",
+    "cityId": "hefei",
+    "area": "scenic",
+    "address": "合肥·包公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "包公园"
+    ],
+    "reason": "包公园是合肥具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hefei_s4",
+    "category": "sight",
+    "name": "渡江战役纪念馆",
+    "cityId": "hefei",
+    "area": "scenic",
+    "address": "合肥·渡江战役纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "渡江战役纪念馆"
+    ],
+    "reason": "渡江战役纪念馆是合肥具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hefei_f3",
+    "category": "food",
+    "name": "李鸿章大杂烩",
+    "cityId": "hefei",
+    "area": "center",
+    "address": "合肥·李鸿章大杂烩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "李鸿章大杂烩"
+    ],
+    "reason": "李鸿章大杂烩体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hefei_f4",
+    "category": "food",
+    "name": "肥西老母鸡汤",
+    "cityId": "hefei",
+    "area": "center",
+    "address": "合肥·肥西老母鸡汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "肥西老母鸡汤"
+    ],
+    "reason": "肥西老母鸡汤体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hefei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（合肥门店）",
+    "cityId": "hefei",
+    "area": "center",
+    "address": "合肥实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuhu_s3",
+    "category": "sight",
+    "name": "赭山公园",
+    "cityId": "wuhu",
+    "area": "scenic",
+    "address": "芜湖·赭山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "赭山公园"
+    ],
+    "reason": "赭山公园是芜湖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhu_s4",
+    "category": "sight",
+    "name": "芜湖市博物馆",
+    "cityId": "wuhu",
+    "area": "scenic",
+    "address": "芜湖·芜湖市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "芜湖市博物馆"
+    ],
+    "reason": "芜湖市博物馆是芜湖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhu_f3",
+    "category": "food",
+    "name": "芜湖虾籽面",
+    "cityId": "wuhu",
+    "area": "center",
+    "address": "芜湖·芜湖虾籽面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "芜湖虾籽面"
+    ],
+    "reason": "芜湖虾籽面体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhu_f4",
+    "category": "food",
+    "name": "芜湖红皮鸭子",
+    "cityId": "wuhu",
+    "area": "center",
+    "address": "芜湖·芜湖红皮鸭子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "芜湖红皮鸭子"
+    ],
+    "reason": "芜湖红皮鸭子体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（芜湖门店）",
+    "cityId": "wuhu",
+    "area": "center",
+    "address": "芜湖实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bengbu_s3",
+    "category": "sight",
+    "name": "蚌埠市博物馆",
+    "cityId": "bengbu",
+    "area": "scenic",
+    "address": "蚌埠·蚌埠市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "蚌埠市博物馆"
+    ],
+    "reason": "蚌埠市博物馆是蚌埠具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bengbu_s4",
+    "category": "sight",
+    "name": "张公山公园",
+    "cityId": "bengbu",
+    "area": "scenic",
+    "address": "蚌埠·张公山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张公山公园"
+    ],
+    "reason": "张公山公园是蚌埠具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bengbu_f3",
+    "category": "food",
+    "name": "蚌埠烧饼夹里脊",
+    "cityId": "bengbu",
+    "area": "center",
+    "address": "蚌埠·蚌埠烧饼夹里脊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "蚌埠烧饼夹里脊"
+    ],
+    "reason": "蚌埠烧饼夹里脊体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bengbu_f4",
+    "category": "food",
+    "name": "沱湖螃蟹",
+    "cityId": "bengbu",
+    "area": "center",
+    "address": "蚌埠·沱湖螃蟹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沱湖螃蟹"
+    ],
+    "reason": "沱湖螃蟹体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bengbu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（蚌埠门店）",
+    "cityId": "bengbu",
+    "area": "center",
+    "address": "蚌埠实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huainan_s3",
+    "category": "sight",
+    "name": "茅仙洞",
+    "cityId": "huainan",
+    "area": "scenic",
+    "address": "淮南·茅仙洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "茅仙洞"
+    ],
+    "reason": "茅仙洞是淮南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huainan_s4",
+    "category": "sight",
+    "name": "安徽楚文化博物馆",
+    "cityId": "huainan",
+    "area": "scenic",
+    "address": "淮南·安徽楚文化博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "安徽楚文化博物馆"
+    ],
+    "reason": "安徽楚文化博物馆是淮南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huainan_f3",
+    "category": "food",
+    "name": "寿县大救驾",
+    "cityId": "huainan",
+    "area": "center",
+    "address": "淮南·寿县大救驾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "寿县大救驾"
+    ],
+    "reason": "寿县大救驾体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huainan_f4",
+    "category": "food",
+    "name": "凤台羊肉汤",
+    "cityId": "huainan",
+    "area": "center",
+    "address": "淮南·凤台羊肉汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "凤台羊肉汤"
+    ],
+    "reason": "凤台羊肉汤体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huainan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（淮南门店）",
+    "cityId": "huainan",
+    "area": "center",
+    "address": "淮南实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "maanshan_s3",
+    "category": "sight",
+    "name": "李白文化园",
+    "cityId": "maanshan",
+    "area": "scenic",
+    "address": "马鞍山·李白文化园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "李白文化园"
+    ],
+    "reason": "李白文化园是马鞍山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maanshan_s4",
+    "category": "sight",
+    "name": "濮塘风景区",
+    "cityId": "maanshan",
+    "area": "scenic",
+    "address": "马鞍山·濮塘风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "濮塘风景区"
+    ],
+    "reason": "濮塘风景区是马鞍山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maanshan_f3",
+    "category": "food",
+    "name": "采石矶茶干",
+    "cityId": "maanshan",
+    "area": "center",
+    "address": "马鞍山·采石矶茶干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "采石矶茶干"
+    ],
+    "reason": "采石矶茶干体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maanshan_f4",
+    "category": "food",
+    "name": "含山老鹅汤",
+    "cityId": "maanshan",
+    "area": "center",
+    "address": "马鞍山·含山老鹅汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "含山老鹅汤"
+    ],
+    "reason": "含山老鹅汤体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maanshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（马鞍山门店）",
+    "cityId": "maanshan",
+    "area": "center",
+    "address": "马鞍山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huaibei_s3",
+    "category": "sight",
+    "name": "淮北市博物馆",
+    "cityId": "huaibei",
+    "area": "scenic",
+    "address": "淮北·淮北市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "淮北市博物馆"
+    ],
+    "reason": "淮北市博物馆是淮北具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaibei_s4",
+    "category": "sight",
+    "name": "临涣古镇",
+    "cityId": "huaibei",
+    "area": "scenic",
+    "address": "淮北·临涣古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "临涣古镇"
+    ],
+    "reason": "临涣古镇是淮北具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaibei_f3",
+    "category": "food",
+    "name": "淮北烫面",
+    "cityId": "huaibei",
+    "area": "center",
+    "address": "淮北·淮北烫面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "淮北烫面"
+    ],
+    "reason": "淮北烫面体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaibei_f4",
+    "category": "food",
+    "name": "濉溪酱包瓜",
+    "cityId": "huaibei",
+    "area": "center",
+    "address": "淮北·濉溪酱包瓜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "濉溪酱包瓜"
+    ],
+    "reason": "濉溪酱包瓜体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaibei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（淮北门店）",
+    "cityId": "huaibei",
+    "area": "center",
+    "address": "淮北实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tongling_s3",
+    "category": "sight",
+    "name": "浮山",
+    "cityId": "tongling",
+    "area": "scenic",
+    "address": "铜陵·浮山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "浮山"
+    ],
+    "reason": "浮山是铜陵具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongling_s4",
+    "category": "sight",
+    "name": "铜陵市博物馆",
+    "cityId": "tongling",
+    "area": "scenic",
+    "address": "铜陵·铜陵市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "铜陵市博物馆"
+    ],
+    "reason": "铜陵市博物馆是铜陵具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongling_f3",
+    "category": "food",
+    "name": "铜陵白姜",
+    "cityId": "tongling",
+    "area": "center",
+    "address": "铜陵·铜陵白姜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "铜陵白姜"
+    ],
+    "reason": "铜陵白姜体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongling_f4",
+    "category": "food",
+    "name": "大通茶干",
+    "cityId": "tongling",
+    "area": "center",
+    "address": "铜陵·大通茶干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大通茶干"
+    ],
+    "reason": "大通茶干体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongling_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（铜陵门店）",
+    "cityId": "tongling",
+    "area": "center",
+    "address": "铜陵实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "anqing_s3",
+    "category": "sight",
+    "name": "振风塔",
+    "cityId": "anqing",
+    "area": "scenic",
+    "address": "安庆·振风塔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "振风塔"
+    ],
+    "reason": "振风塔是安庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anqing_s4",
+    "category": "sight",
+    "name": "桐城六尺巷",
+    "cityId": "anqing",
+    "area": "scenic",
+    "address": "安庆·桐城六尺巷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "桐城六尺巷"
+    ],
+    "reason": "桐城六尺巷是安庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anqing_f3",
+    "category": "food",
+    "name": "安庆鸡汤泡炒米",
+    "cityId": "anqing",
+    "area": "center",
+    "address": "安庆·安庆鸡汤泡炒米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安庆鸡汤泡炒米"
+    ],
+    "reason": "安庆鸡汤泡炒米体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anqing_f4",
+    "category": "food",
+    "name": "山粉圆子烧肉",
+    "cityId": "anqing",
+    "area": "center",
+    "address": "安庆·山粉圆子烧肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "山粉圆子烧肉"
+    ],
+    "reason": "山粉圆子烧肉体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anqing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（安庆门店）",
+    "cityId": "anqing",
+    "area": "center",
+    "address": "安庆实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huangshan_s3",
+    "category": "sight",
+    "name": "徽州古城",
+    "cityId": "huangshan",
+    "area": "scenic",
+    "address": "黄山·徽州古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "徽州古城"
+    ],
+    "reason": "徽州古城是黄山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshan_s4",
+    "category": "sight",
+    "name": "呈坎",
+    "cityId": "huangshan",
+    "area": "scenic",
+    "address": "黄山·呈坎",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "呈坎"
+    ],
+    "reason": "呈坎是黄山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshan_f3",
+    "category": "food",
+    "name": "黄山臭鳜鱼",
+    "cityId": "huangshan",
+    "area": "center",
+    "address": "黄山·黄山臭鳜鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黄山臭鳜鱼"
+    ],
+    "reason": "黄山臭鳜鱼体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshan_f4",
+    "category": "food",
+    "name": "黄山毛豆腐",
+    "cityId": "huangshan",
+    "area": "center",
+    "address": "黄山·黄山毛豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黄山毛豆腐"
+    ],
+    "reason": "黄山毛豆腐体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黄山门店）",
+    "cityId": "huangshan",
+    "area": "center",
+    "address": "黄山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chuzhou_s3",
+    "category": "sight",
+    "name": "明皇陵",
+    "cityId": "chuzhou",
+    "area": "scenic",
+    "address": "滁州·明皇陵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "明皇陵"
+    ],
+    "reason": "明皇陵是滁州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuzhou_s4",
+    "category": "sight",
+    "name": "吴敬梓纪念馆",
+    "cityId": "chuzhou",
+    "area": "scenic",
+    "address": "滁州·吴敬梓纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "吴敬梓纪念馆"
+    ],
+    "reason": "吴敬梓纪念馆是滁州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuzhou_f3",
+    "category": "food",
+    "name": "琅琊酥糖",
+    "cityId": "chuzhou",
+    "area": "center",
+    "address": "滁州·琅琊酥糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "琅琊酥糖"
+    ],
+    "reason": "琅琊酥糖体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuzhou_f4",
+    "category": "food",
+    "name": "全椒马厂酥笏牌",
+    "cityId": "chuzhou",
+    "area": "center",
+    "address": "滁州·全椒马厂酥笏牌",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "全椒马厂酥笏牌"
+    ],
+    "reason": "全椒马厂酥笏牌体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（滁州门店）",
+    "cityId": "chuzhou",
+    "area": "center",
+    "address": "滁州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fuyang_s3",
+    "category": "sight",
+    "name": "阜阳生态乐园",
+    "cityId": "fuyang",
+    "area": "scenic",
+    "address": "阜阳·阜阳生态乐园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阜阳生态乐园"
+    ],
+    "reason": "阜阳生态乐园是阜阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuyang_s4",
+    "category": "sight",
+    "name": "管仲老街",
+    "cityId": "fuyang",
+    "area": "scenic",
+    "address": "阜阳·管仲老街",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "管仲老街"
+    ],
+    "reason": "管仲老街是阜阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuyang_f3",
+    "category": "food",
+    "name": "阜南卤鲫鱼",
+    "cityId": "fuyang",
+    "area": "center",
+    "address": "阜阳·阜南卤鲫鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阜南卤鲫鱼"
+    ],
+    "reason": "阜南卤鲫鱼体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuyang_f4",
+    "category": "food",
+    "name": "临泉芥菜",
+    "cityId": "fuyang",
+    "area": "center",
+    "address": "阜阳·临泉芥菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临泉芥菜"
+    ],
+    "reason": "临泉芥菜体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阜阳门店）",
+    "cityId": "fuyang",
+    "area": "center",
+    "address": "阜阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "suzhou_ah_s3",
+    "category": "sight",
+    "name": "宿州博物馆",
+    "cityId": "suzhou_ah",
+    "area": "scenic",
+    "address": "宿州·宿州博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宿州博物馆"
+    ],
+    "reason": "宿州博物馆是宿州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suzhou_ah_s4",
+    "category": "sight",
+    "name": "砀山梨树王风景区",
+    "cityId": "suzhou_ah",
+    "area": "scenic",
+    "address": "宿州·砀山梨树王风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "砀山梨树王风景区"
+    ],
+    "reason": "砀山梨树王风景区是宿州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suzhou_ah_f3",
+    "category": "food",
+    "name": "萧县羊肉汤",
+    "cityId": "suzhou_ah",
+    "area": "center",
+    "address": "宿州·萧县羊肉汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "萧县羊肉汤"
+    ],
+    "reason": "萧县羊肉汤体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suzhou_ah_f4",
+    "category": "food",
+    "name": "灵璧霸王别姬",
+    "cityId": "suzhou_ah",
+    "area": "center",
+    "address": "宿州·灵璧霸王别姬",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "灵璧霸王别姬"
+    ],
+    "reason": "灵璧霸王别姬体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suzhou_ah_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宿州门店）",
+    "cityId": "suzhou_ah",
+    "area": "center",
+    "address": "宿州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "luan_s3",
+    "category": "sight",
+    "name": "皖西博物馆",
+    "cityId": "luan",
+    "area": "scenic",
+    "address": "六安·皖西博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "皖西博物馆"
+    ],
+    "reason": "皖西博物馆是六安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luan_s4",
+    "category": "sight",
+    "name": "独山革命旧址群",
+    "cityId": "luan",
+    "area": "scenic",
+    "address": "六安·独山革命旧址群",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "独山革命旧址群"
+    ],
+    "reason": "独山革命旧址群是六安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luan_f3",
+    "category": "food",
+    "name": "霍山石斛炖鸡",
+    "cityId": "luan",
+    "area": "center",
+    "address": "六安·霍山石斛炖鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "霍山石斛炖鸡"
+    ],
+    "reason": "霍山石斛炖鸡体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luan_f4",
+    "category": "food",
+    "name": "金寨红豆腐",
+    "cityId": "luan",
+    "area": "center",
+    "address": "六安·金寨红豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "金寨红豆腐"
+    ],
+    "reason": "金寨红豆腐体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（六安门店）",
+    "cityId": "luan",
+    "area": "center",
+    "address": "六安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bozhou_s3",
+    "category": "sight",
+    "name": "南京巷钱庄",
+    "cityId": "bozhou",
+    "area": "scenic",
+    "address": "亳州·南京巷钱庄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南京巷钱庄"
+    ],
+    "reason": "南京巷钱庄是亳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bozhou_s4",
+    "category": "sight",
+    "name": "华祖庵",
+    "cityId": "bozhou",
+    "area": "scenic",
+    "address": "亳州·华祖庵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "华祖庵"
+    ],
+    "reason": "华祖庵是亳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bozhou_f3",
+    "category": "food",
+    "name": "涡阳干扣面",
+    "cityId": "bozhou",
+    "area": "center",
+    "address": "亳州·涡阳干扣面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "涡阳干扣面"
+    ],
+    "reason": "涡阳干扣面体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bozhou_f4",
+    "category": "food",
+    "name": "蒙城油酥烧饼",
+    "cityId": "bozhou",
+    "area": "center",
+    "address": "亳州·蒙城油酥烧饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "蒙城油酥烧饼"
+    ],
+    "reason": "蒙城油酥烧饼体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bozhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（亳州门店）",
+    "cityId": "bozhou",
+    "area": "center",
+    "address": "亳州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chizhou_s3",
+    "category": "sight",
+    "name": "牯牛降",
+    "cityId": "chizhou",
+    "area": "scenic",
+    "address": "池州·牯牛降",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "牯牛降"
+    ],
+    "reason": "牯牛降是池州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chizhou_s4",
+    "category": "sight",
+    "name": "平天湖",
+    "cityId": "chizhou",
+    "area": "scenic",
+    "address": "池州·平天湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "平天湖"
+    ],
+    "reason": "平天湖是池州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chizhou_f3",
+    "category": "food",
+    "name": "东至米饺",
+    "cityId": "chizhou",
+    "area": "center",
+    "address": "池州·东至米饺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "东至米饺"
+    ],
+    "reason": "东至米饺体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chizhou_f4",
+    "category": "food",
+    "name": "石台一品锅",
+    "cityId": "chizhou",
+    "area": "center",
+    "address": "池州·石台一品锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石台一品锅"
+    ],
+    "reason": "石台一品锅体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chizhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（池州门店）",
+    "cityId": "chizhou",
+    "area": "center",
+    "address": "池州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xuancheng_s3",
+    "category": "sight",
+    "name": "查济古村",
+    "cityId": "xuancheng",
+    "area": "scenic",
+    "address": "宣城·查济古村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "查济古村"
+    ],
+    "reason": "查济古村是宣城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuancheng_s4",
+    "category": "sight",
+    "name": "桃花潭",
+    "cityId": "xuancheng",
+    "area": "scenic",
+    "address": "宣城·桃花潭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "桃花潭"
+    ],
+    "reason": "桃花潭是宣城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuancheng_f3",
+    "category": "food",
+    "name": "水阳三宝",
+    "cityId": "xuancheng",
+    "area": "center",
+    "address": "宣城·水阳三宝",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "水阳三宝"
+    ],
+    "reason": "水阳三宝体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuancheng_f4",
+    "category": "food",
+    "name": "宁国山核桃",
+    "cityId": "xuancheng",
+    "area": "center",
+    "address": "宣城·宁国山核桃",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁国山核桃"
+    ],
+    "reason": "宁国山核桃体现安徽地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuancheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宣城门店）",
+    "cityId": "xuancheng",
+    "area": "center",
+    "address": "宣城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fuzhou_s3",
+    "category": "sight",
+    "name": "福建博物院",
+    "cityId": "fuzhou",
+    "area": "scenic",
+    "address": "福州·福建博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "福建博物院"
+    ],
+    "reason": "福建博物院是福州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_s4",
+    "category": "sight",
+    "name": "烟台山历史风貌区",
+    "cityId": "fuzhou",
+    "area": "scenic",
+    "address": "福州·烟台山历史风貌区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "烟台山历史风貌区"
+    ],
+    "reason": "烟台山历史风貌区是福州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_f3",
+    "category": "food",
+    "name": "佛跳墙",
+    "cityId": "fuzhou",
+    "area": "center",
+    "address": "福州·佛跳墙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "佛跳墙"
+    ],
+    "reason": "佛跳墙体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_f4",
+    "category": "food",
+    "name": "福州肉燕",
+    "cityId": "fuzhou",
+    "area": "center",
+    "address": "福州·福州肉燕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "福州肉燕"
+    ],
+    "reason": "福州肉燕体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（福州门店）",
+    "cityId": "fuzhou",
+    "area": "center",
+    "address": "福州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xiamen_s3",
+    "category": "sight",
+    "name": "集美学村",
+    "cityId": "xiamen",
+    "area": "scenic",
+    "address": "厦门·集美学村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "集美学村"
+    ],
+    "reason": "集美学村是厦门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiamen_s4",
+    "category": "sight",
+    "name": "厦门园林植物园",
+    "cityId": "xiamen",
+    "area": "scenic",
+    "address": "厦门·厦门园林植物园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "厦门园林植物园"
+    ],
+    "reason": "厦门园林植物园是厦门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiamen_f3",
+    "category": "food",
+    "name": "厦门海蛎煎",
+    "cityId": "xiamen",
+    "area": "oldtown",
+    "address": "厦门·厦门海蛎煎",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "厦门海蛎煎"
+    ],
+    "reason": "厦门海蛎煎体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiamen_f4",
+    "category": "food",
+    "name": "厦门姜母鸭",
+    "cityId": "xiamen",
+    "area": "oldtown",
+    "address": "厦门·厦门姜母鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "厦门姜母鸭"
+    ],
+    "reason": "厦门姜母鸭体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiamen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（厦门门店）",
+    "cityId": "xiamen",
+    "area": "oldtown",
+    "address": "厦门实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "putian_s3",
+    "category": "sight",
+    "name": "莆田南少林寺",
+    "cityId": "putian",
+    "area": "scenic",
+    "address": "莆田·莆田南少林寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "莆田南少林寺"
+    ],
+    "reason": "莆田南少林寺是莆田具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "putian_s4",
+    "category": "sight",
+    "name": "九鲤湖",
+    "cityId": "putian",
+    "area": "scenic",
+    "address": "莆田·九鲤湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "九鲤湖"
+    ],
+    "reason": "九鲤湖是莆田具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "putian_f3",
+    "category": "food",
+    "name": "兴化米粉",
+    "cityId": "putian",
+    "area": "center",
+    "address": "莆田·兴化米粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "兴化米粉"
+    ],
+    "reason": "兴化米粉体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "putian_f4",
+    "category": "food",
+    "name": "莆田温汤羊肉",
+    "cityId": "putian",
+    "area": "center",
+    "address": "莆田·莆田温汤羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "莆田温汤羊肉"
+    ],
+    "reason": "莆田温汤羊肉体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "putian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（莆田门店）",
+    "cityId": "putian",
+    "area": "center",
+    "address": "莆田实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "sanming_s3",
+    "category": "sight",
+    "name": "永安桃源洞",
+    "cityId": "sanming",
+    "area": "scenic",
+    "address": "三明·永安桃源洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "永安桃源洞"
+    ],
+    "reason": "永安桃源洞是三明具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanming_s4",
+    "category": "sight",
+    "name": "宁化客家祖地",
+    "cityId": "sanming",
+    "area": "scenic",
+    "address": "三明·宁化客家祖地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宁化客家祖地"
+    ],
+    "reason": "宁化客家祖地是三明具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanming_f3",
+    "category": "food",
+    "name": "沙县扁肉",
+    "cityId": "sanming",
+    "area": "center",
+    "address": "三明·沙县扁肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沙县扁肉"
+    ],
+    "reason": "沙县扁肉体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanming_f4",
+    "category": "food",
+    "name": "沙县拌面",
+    "cityId": "sanming",
+    "area": "center",
+    "address": "三明·沙县拌面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沙县拌面"
+    ],
+    "reason": "沙县拌面体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanming_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（三明门店）",
+    "cityId": "sanming",
+    "area": "center",
+    "address": "三明实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "quanzhou_s3",
+    "category": "sight",
+    "name": "洛阳桥",
+    "cityId": "quanzhou",
+    "area": "scenic",
+    "address": "泉州·洛阳桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "洛阳桥"
+    ],
+    "reason": "洛阳桥是泉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quanzhou_s4",
+    "category": "sight",
+    "name": "泉州海外交通史博物馆",
+    "cityId": "quanzhou",
+    "area": "scenic",
+    "address": "泉州·泉州海外交通史博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "泉州海外交通史博物馆"
+    ],
+    "reason": "泉州海外交通史博物馆是泉州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quanzhou_f3",
+    "category": "food",
+    "name": "泉州姜母鸭",
+    "cityId": "quanzhou",
+    "area": "oldtown",
+    "address": "泉州·泉州姜母鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泉州姜母鸭"
+    ],
+    "reason": "泉州姜母鸭体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quanzhou_f4",
+    "category": "food",
+    "name": "泉州土笋冻",
+    "cityId": "quanzhou",
+    "area": "oldtown",
+    "address": "泉州·泉州土笋冻",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泉州土笋冻"
+    ],
+    "reason": "泉州土笋冻体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "quanzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（泉州门店）",
+    "cityId": "quanzhou",
+    "area": "oldtown",
+    "address": "泉州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhangzhou_s3",
+    "category": "sight",
+    "name": "东山岛",
+    "cityId": "zhangzhou",
+    "area": "scenic",
+    "address": "漳州·东山岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东山岛"
+    ],
+    "reason": "东山岛是漳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangzhou_s4",
+    "category": "sight",
+    "name": "埭美古村",
+    "cityId": "zhangzhou",
+    "area": "scenic",
+    "address": "漳州·埭美古村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "埭美古村"
+    ],
+    "reason": "埭美古村是漳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangzhou_f3",
+    "category": "food",
+    "name": "漳州四果汤",
+    "cityId": "zhangzhou",
+    "area": "oldtown",
+    "address": "漳州·漳州四果汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "漳州四果汤"
+    ],
+    "reason": "漳州四果汤体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangzhou_f4",
+    "category": "food",
+    "name": "漳州猫仔粥",
+    "cityId": "zhangzhou",
+    "area": "oldtown",
+    "address": "漳州·漳州猫仔粥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "漳州猫仔粥"
+    ],
+    "reason": "漳州猫仔粥体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（漳州门店）",
+    "cityId": "zhangzhou",
+    "area": "oldtown",
+    "address": "漳州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nanping_s3",
+    "category": "sight",
+    "name": "和平古镇",
+    "cityId": "nanping",
+    "area": "scenic",
+    "address": "南平·和平古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "和平古镇"
+    ],
+    "reason": "和平古镇是南平具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanping_s4",
+    "category": "sight",
+    "name": "考亭书院",
+    "cityId": "nanping",
+    "area": "scenic",
+    "address": "南平·考亭书院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "考亭书院"
+    ],
+    "reason": "考亭书院是南平具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanping_f3",
+    "category": "food",
+    "name": "建瓯光饼",
+    "cityId": "nanping",
+    "area": "center",
+    "address": "南平·建瓯光饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "建瓯光饼"
+    ],
+    "reason": "建瓯光饼体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanping_f4",
+    "category": "food",
+    "name": "顺昌灌蛋",
+    "cityId": "nanping",
+    "area": "center",
+    "address": "南平·顺昌灌蛋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "顺昌灌蛋"
+    ],
+    "reason": "顺昌灌蛋体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanping_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南平门店）",
+    "cityId": "nanping",
+    "area": "center",
+    "address": "南平实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "longyan_s3",
+    "category": "sight",
+    "name": "长汀古城",
+    "cityId": "longyan",
+    "area": "scenic",
+    "address": "龙岩·长汀古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "长汀古城"
+    ],
+    "reason": "长汀古城是龙岩具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longyan_s4",
+    "category": "sight",
+    "name": "冠豸山",
+    "cityId": "longyan",
+    "area": "scenic",
+    "address": "龙岩·冠豸山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "冠豸山"
+    ],
+    "reason": "冠豸山是龙岩具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longyan_f3",
+    "category": "food",
+    "name": "连城白鸭",
+    "cityId": "longyan",
+    "area": "center",
+    "address": "龙岩·连城白鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "连城白鸭"
+    ],
+    "reason": "连城白鸭体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longyan_f4",
+    "category": "food",
+    "name": "龙岩清汤粉",
+    "cityId": "longyan",
+    "area": "center",
+    "address": "龙岩·龙岩清汤粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙岩清汤粉"
+    ],
+    "reason": "龙岩清汤粉体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "longyan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（龙岩门店）",
+    "cityId": "longyan",
+    "area": "center",
+    "address": "龙岩实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ningde_s3",
+    "category": "sight",
+    "name": "三都澳",
+    "cityId": "ningde",
+    "area": "scenic",
+    "address": "宁德·三都澳",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "三都澳"
+    ],
+    "reason": "三都澳是宁德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningde_s4",
+    "category": "sight",
+    "name": "杨家溪",
+    "cityId": "ningde",
+    "area": "scenic",
+    "address": "宁德·杨家溪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "杨家溪"
+    ],
+    "reason": "杨家溪是宁德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningde_f3",
+    "category": "food",
+    "name": "宁德大黄鱼",
+    "cityId": "ningde",
+    "area": "center",
+    "address": "宁德·宁德大黄鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁德大黄鱼"
+    ],
+    "reason": "宁德大黄鱼体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningde_f4",
+    "category": "food",
+    "name": "穆阳线面",
+    "cityId": "ningde",
+    "area": "center",
+    "address": "宁德·穆阳线面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "穆阳线面"
+    ],
+    "reason": "穆阳线面体现福建地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ningde_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宁德门店）",
+    "cityId": "ningde",
+    "area": "center",
+    "address": "宁德实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nanchang_s3",
+    "category": "sight",
+    "name": "海昏侯国遗址博物馆",
+    "cityId": "nanchang",
+    "area": "center",
+    "address": "南昌·海昏侯国遗址博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "海昏侯国遗址博物馆"
+    ],
+    "reason": "海昏侯国遗址博物馆是南昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchang_s4",
+    "category": "sight",
+    "name": "梅岭",
+    "cityId": "nanchang",
+    "area": "center",
+    "address": "南昌·梅岭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "梅岭"
+    ],
+    "reason": "梅岭是南昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchang_f3",
+    "category": "food",
+    "name": "藜蒿炒腊肉",
+    "cityId": "nanchang",
+    "area": "center",
+    "address": "南昌·藜蒿炒腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "藜蒿炒腊肉"
+    ],
+    "reason": "藜蒿炒腊肉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchang_f4",
+    "category": "food",
+    "name": "南昌米粉肉",
+    "cityId": "nanchang",
+    "area": "center",
+    "address": "南昌·南昌米粉肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南昌米粉肉"
+    ],
+    "reason": "南昌米粉肉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南昌门店）",
+    "cityId": "nanchang",
+    "area": "center",
+    "address": "南昌实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jingdezhen_s3",
+    "category": "sight",
+    "name": "景德镇中国陶瓷博物馆",
+    "cityId": "jingdezhen",
+    "area": "center",
+    "address": "景德镇·景德镇中国陶瓷博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "景德镇中国陶瓷博物馆"
+    ],
+    "reason": "景德镇中国陶瓷博物馆是景德镇具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingdezhen_s4",
+    "category": "sight",
+    "name": "瑶里古镇",
+    "cityId": "jingdezhen",
+    "area": "center",
+    "address": "景德镇·瑶里古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "瑶里古镇"
+    ],
+    "reason": "瑶里古镇是景德镇具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingdezhen_f3",
+    "category": "food",
+    "name": "景德镇碱水粑",
+    "cityId": "jingdezhen",
+    "area": "center",
+    "address": "景德镇·景德镇碱水粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "景德镇碱水粑"
+    ],
+    "reason": "景德镇碱水粑体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingdezhen_f4",
+    "category": "food",
+    "name": "瓷泥煨鸡",
+    "cityId": "jingdezhen",
+    "area": "center",
+    "address": "景德镇·瓷泥煨鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "瓷泥煨鸡"
+    ],
+    "reason": "瓷泥煨鸡体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingdezhen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（景德镇门店）",
+    "cityId": "jingdezhen",
+    "area": "center",
+    "address": "景德镇实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "pingxiang_s3",
+    "category": "sight",
+    "name": "杨岐山孽龙洞",
+    "cityId": "pingxiang",
+    "area": "scenic",
+    "address": "萍乡·杨岐山孽龙洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "杨岐山孽龙洞"
+    ],
+    "reason": "杨岐山孽龙洞是萍乡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingxiang_s4",
+    "category": "sight",
+    "name": "秋收起义广场",
+    "cityId": "pingxiang",
+    "area": "scenic",
+    "address": "萍乡·秋收起义广场",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "秋收起义广场"
+    ],
+    "reason": "秋收起义广场是萍乡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingxiang_f3",
+    "category": "food",
+    "name": "萍乡小炒肉",
+    "cityId": "pingxiang",
+    "area": "center",
+    "address": "萍乡·萍乡小炒肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "萍乡小炒肉"
+    ],
+    "reason": "萍乡小炒肉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingxiang_f4",
+    "category": "food",
+    "name": "芦溪搓菜",
+    "cityId": "pingxiang",
+    "area": "center",
+    "address": "萍乡·芦溪搓菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "芦溪搓菜"
+    ],
+    "reason": "芦溪搓菜体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingxiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（萍乡门店）",
+    "cityId": "pingxiang",
+    "area": "center",
+    "address": "萍乡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiujiang_s3",
+    "category": "sight",
+    "name": "浔阳楼",
+    "cityId": "jiujiang",
+    "area": "scenic",
+    "address": "九江·浔阳楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "浔阳楼"
+    ],
+    "reason": "浔阳楼是九江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiujiang_s4",
+    "category": "sight",
+    "name": "庐山西海",
+    "cityId": "jiujiang",
+    "area": "scenic",
+    "address": "九江·庐山西海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "庐山西海"
+    ],
+    "reason": "庐山西海是九江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiujiang_f3",
+    "category": "food",
+    "name": "修水哨子",
+    "cityId": "jiujiang",
+    "area": "center",
+    "address": "九江·修水哨子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "修水哨子"
+    ],
+    "reason": "修水哨子体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiujiang_f4",
+    "category": "food",
+    "name": "都昌豆参",
+    "cityId": "jiujiang",
+    "area": "center",
+    "address": "九江·都昌豆参",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "都昌豆参"
+    ],
+    "reason": "都昌豆参体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiujiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（九江门店）",
+    "cityId": "jiujiang",
+    "area": "center",
+    "address": "九江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xinyu_s3",
+    "category": "sight",
+    "name": "抱石公园",
+    "cityId": "xinyu",
+    "area": "scenic",
+    "address": "新余·抱石公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "抱石公园"
+    ],
+    "reason": "抱石公园是新余具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyu_s4",
+    "category": "sight",
+    "name": "罗坊会议纪念馆",
+    "cityId": "xinyu",
+    "area": "scenic",
+    "address": "新余·罗坊会议纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "罗坊会议纪念馆"
+    ],
+    "reason": "罗坊会议纪念馆是新余具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyu_f3",
+    "category": "food",
+    "name": "新余炒粉",
+    "cityId": "xinyu",
+    "area": "center",
+    "address": "新余·新余炒粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新余炒粉"
+    ],
+    "reason": "新余炒粉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyu_f4",
+    "category": "food",
+    "name": "新余蜜桔",
+    "cityId": "xinyu",
+    "area": "center",
+    "address": "新余·新余蜜桔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新余蜜桔"
+    ],
+    "reason": "新余蜜桔体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（新余门店）",
+    "cityId": "xinyu",
+    "area": "center",
+    "address": "新余实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yingtan_s3",
+    "category": "sight",
+    "name": "贵溪象山书院",
+    "cityId": "yingtan",
+    "area": "scenic",
+    "address": "鹰潭·贵溪象山书院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贵溪象山书院"
+    ],
+    "reason": "贵溪象山书院是鹰潭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingtan_s4",
+    "category": "sight",
+    "name": "鹰潭公园",
+    "cityId": "yingtan",
+    "area": "scenic",
+    "address": "鹰潭·鹰潭公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鹰潭公园"
+    ],
+    "reason": "鹰潭公园是鹰潭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingtan_f3",
+    "category": "food",
+    "name": "天师板栗",
+    "cityId": "yingtan",
+    "area": "center",
+    "address": "鹰潭·天师板栗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "天师板栗"
+    ],
+    "reason": "天师板栗体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingtan_f4",
+    "category": "food",
+    "name": "贵溪捺菜",
+    "cityId": "yingtan",
+    "area": "center",
+    "address": "鹰潭·贵溪捺菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贵溪捺菜"
+    ],
+    "reason": "贵溪捺菜体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yingtan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鹰潭门店）",
+    "cityId": "yingtan",
+    "area": "center",
+    "address": "鹰潭实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ganzhou_s3",
+    "category": "sight",
+    "name": "郁孤台",
+    "cityId": "ganzhou",
+    "area": "oldtown",
+    "address": "赣州·郁孤台",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "郁孤台"
+    ],
+    "reason": "郁孤台是赣州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzhou_s4",
+    "category": "sight",
+    "name": "八境台",
+    "cityId": "ganzhou",
+    "area": "oldtown",
+    "address": "赣州·八境台",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "八境台"
+    ],
+    "reason": "八境台是赣州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzhou_f3",
+    "category": "food",
+    "name": "赣南小炒鱼",
+    "cityId": "ganzhou",
+    "area": "center",
+    "address": "赣州·赣南小炒鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "赣南小炒鱼"
+    ],
+    "reason": "赣南小炒鱼体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzhou_f4",
+    "category": "food",
+    "name": "宁都三杯鸡",
+    "cityId": "ganzhou",
+    "area": "center",
+    "address": "赣州·宁都三杯鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁都三杯鸡"
+    ],
+    "reason": "宁都三杯鸡体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（赣州门店）",
+    "cityId": "ganzhou",
+    "area": "center",
+    "address": "赣州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jian_s3",
+    "category": "sight",
+    "name": "渼陂古村",
+    "cityId": "jian",
+    "area": "scenic",
+    "address": "吉安·渼陂古村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "渼陂古村"
+    ],
+    "reason": "渼陂古村是吉安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jian_s4",
+    "category": "sight",
+    "name": "钓源古村",
+    "cityId": "jian",
+    "area": "scenic",
+    "address": "吉安·钓源古村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "钓源古村"
+    ],
+    "reason": "钓源古村是吉安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jian_f3",
+    "category": "food",
+    "name": "吉安炒粉",
+    "cityId": "jian",
+    "area": "center",
+    "address": "吉安·吉安炒粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "吉安炒粉"
+    ],
+    "reason": "吉安炒粉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jian_f4",
+    "category": "food",
+    "name": "永新血鸭",
+    "cityId": "jian",
+    "area": "center",
+    "address": "吉安·永新血鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "永新血鸭"
+    ],
+    "reason": "永新血鸭体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（吉安门店）",
+    "cityId": "jian",
+    "area": "center",
+    "address": "吉安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yichun_jx_s3",
+    "category": "sight",
+    "name": "阁皂山",
+    "cityId": "yichun_jx",
+    "area": "scenic",
+    "address": "宜春·阁皂山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "阁皂山"
+    ],
+    "reason": "阁皂山是宜春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_jx_s4",
+    "category": "sight",
+    "name": "三爪仑",
+    "cityId": "yichun_jx",
+    "area": "scenic",
+    "address": "宜春·三爪仑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "三爪仑"
+    ],
+    "reason": "三爪仑是宜春具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_jx_f3",
+    "category": "food",
+    "name": "万载剁肉",
+    "cityId": "yichun_jx",
+    "area": "center",
+    "address": "宜春·万载剁肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "万载剁肉"
+    ],
+    "reason": "万载剁肉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_jx_f4",
+    "category": "food",
+    "name": "丰城冻米糖",
+    "cityId": "yichun_jx",
+    "area": "center",
+    "address": "宜春·丰城冻米糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丰城冻米糖"
+    ],
+    "reason": "丰城冻米糖体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichun_jx_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宜春门店）",
+    "cityId": "yichun_jx",
+    "area": "center",
+    "address": "宜春实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fuzhou_jx_s3",
+    "category": "sight",
+    "name": "文昌里",
+    "cityId": "fuzhou_jx",
+    "area": "scenic",
+    "address": "抚州·文昌里",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "文昌里"
+    ],
+    "reason": "文昌里是抚州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_jx_s4",
+    "category": "sight",
+    "name": "王安石纪念馆",
+    "cityId": "fuzhou_jx",
+    "area": "scenic",
+    "address": "抚州·王安石纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "王安石纪念馆"
+    ],
+    "reason": "王安石纪念馆是抚州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_jx_f3",
+    "category": "food",
+    "name": "临川菜梗",
+    "cityId": "fuzhou_jx",
+    "area": "center",
+    "address": "抚州·临川菜梗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临川菜梗"
+    ],
+    "reason": "临川菜梗体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_jx_f4",
+    "category": "food",
+    "name": "南丰水粉",
+    "cityId": "fuzhou_jx",
+    "area": "center",
+    "address": "抚州·南丰水粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南丰水粉"
+    ],
+    "reason": "南丰水粉体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fuzhou_jx_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（抚州门店）",
+    "cityId": "fuzhou_jx",
+    "area": "center",
+    "address": "抚州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shangrao_s3",
+    "category": "sight",
+    "name": "龟峰",
+    "cityId": "shangrao",
+    "area": "scenic",
+    "address": "上饶·龟峰",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龟峰"
+    ],
+    "reason": "龟峰是上饶具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangrao_s4",
+    "category": "sight",
+    "name": "鄱阳湖国家湿地公园",
+    "cityId": "shangrao",
+    "area": "scenic",
+    "address": "上饶·鄱阳湖国家湿地公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鄱阳湖国家湿地公园"
+    ],
+    "reason": "鄱阳湖国家湿地公园是上饶具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangrao_f3",
+    "category": "food",
+    "name": "上饶鸡腿",
+    "cityId": "shangrao",
+    "area": "center",
+    "address": "上饶·上饶鸡腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "上饶鸡腿"
+    ],
+    "reason": "上饶鸡腿体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangrao_f4",
+    "category": "food",
+    "name": "婺源糊豆腐",
+    "cityId": "shangrao",
+    "area": "center",
+    "address": "上饶·婺源糊豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "婺源糊豆腐"
+    ],
+    "reason": "婺源糊豆腐体现江西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangrao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（上饶门店）",
+    "cityId": "shangrao",
+    "area": "center",
+    "address": "上饶实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jinan_s3",
+    "category": "sight",
+    "name": "大明湖",
+    "cityId": "jinan",
+    "area": "center",
+    "address": "济南·大明湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大明湖"
+    ],
+    "reason": "大明湖是济南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinan_s4",
+    "category": "sight",
+    "name": "千佛山",
+    "cityId": "jinan",
+    "area": "center",
+    "address": "济南·千佛山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千佛山"
+    ],
+    "reason": "千佛山是济南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinan_f3",
+    "category": "food",
+    "name": "济南油旋",
+    "cityId": "jinan",
+    "area": "center",
+    "address": "济南·济南油旋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "济南油旋"
+    ],
+    "reason": "济南油旋体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinan_f4",
+    "category": "food",
+    "name": "奶汤蒲菜",
+    "cityId": "jinan",
+    "area": "center",
+    "address": "济南·奶汤蒲菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "奶汤蒲菜"
+    ],
+    "reason": "奶汤蒲菜体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jinan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（济南门店）",
+    "cityId": "jinan",
+    "area": "center",
+    "address": "济南实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qingdao_s3",
+    "category": "sight",
+    "name": "栈桥",
+    "cityId": "qingdao",
+    "area": "oldtown",
+    "address": "青岛·栈桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "栈桥"
+    ],
+    "reason": "栈桥是青岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingdao_s4",
+    "category": "sight",
+    "name": "八大关",
+    "cityId": "qingdao",
+    "area": "oldtown",
+    "address": "青岛·八大关",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "八大关"
+    ],
+    "reason": "八大关是青岛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingdao_f3",
+    "category": "food",
+    "name": "流亭猪蹄",
+    "cityId": "qingdao",
+    "area": "center",
+    "address": "青岛·流亭猪蹄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "流亭猪蹄"
+    ],
+    "reason": "流亭猪蹄体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingdao_f4",
+    "category": "food",
+    "name": "青岛锅贴",
+    "cityId": "qingdao",
+    "area": "center",
+    "address": "青岛·青岛锅贴",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "青岛锅贴"
+    ],
+    "reason": "青岛锅贴体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingdao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（青岛门店）",
+    "cityId": "qingdao",
+    "area": "center",
+    "address": "青岛实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zibo_s3",
+    "category": "sight",
+    "name": "中国陶瓷琉璃馆",
+    "cityId": "zibo",
+    "area": "center",
+    "address": "淄博·中国陶瓷琉璃馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中国陶瓷琉璃馆"
+    ],
+    "reason": "中国陶瓷琉璃馆是淄博具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zibo_s4",
+    "category": "sight",
+    "name": "潭溪山",
+    "cityId": "zibo",
+    "area": "center",
+    "address": "淄博·潭溪山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "潭溪山"
+    ],
+    "reason": "潭溪山是淄博具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zibo_f3",
+    "category": "food",
+    "name": "博山菜",
+    "cityId": "zibo",
+    "area": "center",
+    "address": "淄博·博山菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "博山菜"
+    ],
+    "reason": "博山菜体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zibo_f4",
+    "category": "food",
+    "name": "博山豆腐箱",
+    "cityId": "zibo",
+    "area": "center",
+    "address": "淄博·博山豆腐箱",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "博山豆腐箱"
+    ],
+    "reason": "博山豆腐箱体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zibo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（淄博门店）",
+    "cityId": "zibo",
+    "area": "center",
+    "address": "淄博实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zaozhuang_s3",
+    "category": "sight",
+    "name": "铁道游击队纪念园",
+    "cityId": "zaozhuang",
+    "area": "scenic",
+    "address": "枣庄·铁道游击队纪念园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "铁道游击队纪念园"
+    ],
+    "reason": "铁道游击队纪念园是枣庄具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zaozhuang_s4",
+    "category": "sight",
+    "name": "冠世榴园",
+    "cityId": "zaozhuang",
+    "area": "scenic",
+    "address": "枣庄·冠世榴园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "冠世榴园"
+    ],
+    "reason": "冠世榴园是枣庄具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zaozhuang_f3",
+    "category": "food",
+    "name": "滕州大肉手擀面",
+    "cityId": "zaozhuang",
+    "area": "center",
+    "address": "枣庄·滕州大肉手擀面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "滕州大肉手擀面"
+    ],
+    "reason": "滕州大肉手擀面体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zaozhuang_f4",
+    "category": "food",
+    "name": "山亭火樱桃",
+    "cityId": "zaozhuang",
+    "area": "center",
+    "address": "枣庄·山亭火樱桃",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "山亭火樱桃"
+    ],
+    "reason": "山亭火樱桃体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zaozhuang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（枣庄门店）",
+    "cityId": "zaozhuang",
+    "area": "center",
+    "address": "枣庄实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dongying_s3",
+    "category": "sight",
+    "name": "孙子文化园",
+    "cityId": "dongying",
+    "area": "scenic",
+    "address": "东营·孙子文化园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孙子文化园"
+    ],
+    "reason": "孙子文化园是东营具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongying_s4",
+    "category": "sight",
+    "name": "东营市历史博物馆",
+    "cityId": "dongying",
+    "area": "scenic",
+    "address": "东营·东营市历史博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东营市历史博物馆"
+    ],
+    "reason": "东营市历史博物馆是东营具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongying_f3",
+    "category": "food",
+    "name": "利津水煎包",
+    "cityId": "dongying",
+    "area": "center",
+    "address": "东营·利津水煎包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "利津水煎包"
+    ],
+    "reason": "利津水煎包体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongying_f4",
+    "category": "food",
+    "name": "孤岛鲜鱼汤",
+    "cityId": "dongying",
+    "area": "center",
+    "address": "东营·孤岛鲜鱼汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "孤岛鲜鱼汤"
+    ],
+    "reason": "孤岛鲜鱼汤体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongying_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（东营门店）",
+    "cityId": "dongying",
+    "area": "center",
+    "address": "东营实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yantai_s3",
+    "category": "sight",
+    "name": "长岛",
+    "cityId": "yantai",
+    "area": "scenic",
+    "address": "烟台·长岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "长岛"
+    ],
+    "reason": "长岛是烟台具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yantai_s4",
+    "category": "sight",
+    "name": "养马岛",
+    "cityId": "yantai",
+    "area": "scenic",
+    "address": "烟台·养马岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "养马岛"
+    ],
+    "reason": "养马岛是烟台具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yantai_f3",
+    "category": "food",
+    "name": "福山大面",
+    "cityId": "yantai",
+    "area": "center",
+    "address": "烟台·福山大面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "福山大面"
+    ],
+    "reason": "福山大面体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yantai_f4",
+    "category": "food",
+    "name": "烟台苹果",
+    "cityId": "yantai",
+    "area": "center",
+    "address": "烟台·烟台苹果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "烟台苹果"
+    ],
+    "reason": "烟台苹果体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yantai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（烟台门店）",
+    "cityId": "yantai",
+    "area": "center",
+    "address": "烟台实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "weifang_s3",
+    "category": "sight",
+    "name": "青州古城",
+    "cityId": "weifang",
+    "area": "center",
+    "address": "潍坊·青州古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "青州古城"
+    ],
+    "reason": "青州古城是潍坊具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weifang_s4",
+    "category": "sight",
+    "name": "杨家埠民间艺术大观园",
+    "cityId": "weifang",
+    "area": "center",
+    "address": "潍坊·杨家埠民间艺术大观园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "杨家埠民间艺术大观园"
+    ],
+    "reason": "杨家埠民间艺术大观园是潍坊具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weifang_f3",
+    "category": "food",
+    "name": "高密炉包",
+    "cityId": "weifang",
+    "area": "center",
+    "address": "潍坊·高密炉包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "高密炉包"
+    ],
+    "reason": "高密炉包体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weifang_f4",
+    "category": "food",
+    "name": "诸城辣丝子",
+    "cityId": "weifang",
+    "area": "center",
+    "address": "潍坊·诸城辣丝子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "诸城辣丝子"
+    ],
+    "reason": "诸城辣丝子体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weifang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（潍坊门店）",
+    "cityId": "weifang",
+    "area": "center",
+    "address": "潍坊实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jining_s3",
+    "category": "sight",
+    "name": "微山湖旅游区",
+    "cityId": "jining",
+    "area": "scenic",
+    "address": "济宁·微山湖旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "微山湖旅游区"
+    ],
+    "reason": "微山湖旅游区是济宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jining_s4",
+    "category": "sight",
+    "name": "水泊梁山",
+    "cityId": "jining",
+    "area": "scenic",
+    "address": "济宁·水泊梁山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "水泊梁山"
+    ],
+    "reason": "水泊梁山是济宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jining_f3",
+    "category": "food",
+    "name": "曲阜熏豆腐",
+    "cityId": "jining",
+    "area": "center",
+    "address": "济宁·曲阜熏豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "曲阜熏豆腐"
+    ],
+    "reason": "曲阜熏豆腐体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jining_f4",
+    "category": "food",
+    "name": "微山湖漂汤鱼丸",
+    "cityId": "jining",
+    "area": "center",
+    "address": "济宁·微山湖漂汤鱼丸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "微山湖漂汤鱼丸"
+    ],
+    "reason": "微山湖漂汤鱼丸体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jining_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（济宁门店）",
+    "cityId": "jining",
+    "area": "center",
+    "address": "济宁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "taian_s3",
+    "category": "sight",
+    "name": "新甫山",
+    "cityId": "taian",
+    "area": "scenic",
+    "address": "泰安·新甫山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "新甫山"
+    ],
+    "reason": "新甫山是泰安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taian_s4",
+    "category": "sight",
+    "name": "东平湖",
+    "cityId": "taian",
+    "area": "scenic",
+    "address": "泰安·东平湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东平湖"
+    ],
+    "reason": "东平湖是泰安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taian_f3",
+    "category": "food",
+    "name": "泰山三美",
+    "cityId": "taian",
+    "area": "center",
+    "address": "泰安·泰山三美",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泰山三美"
+    ],
+    "reason": "泰山三美体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taian_f4",
+    "category": "food",
+    "name": "范镇火烧",
+    "cityId": "taian",
+    "area": "center",
+    "address": "泰安·范镇火烧",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "范镇火烧"
+    ],
+    "reason": "范镇火烧体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "taian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（泰安门店）",
+    "cityId": "taian",
+    "area": "center",
+    "address": "泰安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "weihai_s3",
+    "category": "sight",
+    "name": "华夏城",
+    "cityId": "weihai",
+    "area": "scenic",
+    "address": "威海·华夏城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "华夏城"
+    ],
+    "reason": "华夏城是威海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weihai_s4",
+    "category": "sight",
+    "name": "那香海",
+    "cityId": "weihai",
+    "area": "scenic",
+    "address": "威海·那香海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "那香海"
+    ],
+    "reason": "那香海是威海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weihai_f3",
+    "category": "food",
+    "name": "乳山牡蛎",
+    "cityId": "weihai",
+    "area": "center",
+    "address": "威海·乳山牡蛎",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乳山牡蛎"
+    ],
+    "reason": "乳山牡蛎体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weihai_f4",
+    "category": "food",
+    "name": "文登花饽饽",
+    "cityId": "weihai",
+    "area": "center",
+    "address": "威海·文登花饽饽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "文登花饽饽"
+    ],
+    "reason": "文登花饽饽体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weihai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（威海门店）",
+    "cityId": "weihai",
+    "area": "center",
+    "address": "威海实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "rizhao_s3",
+    "category": "sight",
+    "name": "五莲山",
+    "cityId": "rizhao",
+    "area": "scenic",
+    "address": "日照·五莲山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "五莲山"
+    ],
+    "reason": "五莲山是日照具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rizhao_s4",
+    "category": "sight",
+    "name": "浮来山",
+    "cityId": "rizhao",
+    "area": "scenic",
+    "address": "日照·浮来山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "浮来山"
+    ],
+    "reason": "浮来山是日照具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rizhao_f3",
+    "category": "food",
+    "name": "莒县全羊汤",
+    "cityId": "rizhao",
+    "area": "center",
+    "address": "日照·莒县全羊汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "莒县全羊汤"
+    ],
+    "reason": "莒县全羊汤体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rizhao_f4",
+    "category": "food",
+    "name": "涛雒羊肉面条",
+    "cityId": "rizhao",
+    "area": "center",
+    "address": "日照·涛雒羊肉面条",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "涛雒羊肉面条"
+    ],
+    "reason": "涛雒羊肉面条体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rizhao_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（日照门店）",
+    "cityId": "rizhao",
+    "area": "center",
+    "address": "日照实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "linyi_s3",
+    "category": "sight",
+    "name": "竹泉村",
+    "cityId": "linyi",
+    "area": "scenic",
+    "address": "临沂·竹泉村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "竹泉村"
+    ],
+    "reason": "竹泉村是临沂具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linyi_s4",
+    "category": "sight",
+    "name": "孟良崮旅游区",
+    "cityId": "linyi",
+    "area": "scenic",
+    "address": "临沂·孟良崮旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孟良崮旅游区"
+    ],
+    "reason": "孟良崮旅游区是临沂具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linyi_f3",
+    "category": "food",
+    "name": "临沂炒鸡",
+    "cityId": "linyi",
+    "area": "center",
+    "address": "临沂·临沂炒鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临沂炒鸡"
+    ],
+    "reason": "临沂炒鸡体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linyi_f4",
+    "category": "food",
+    "name": "八宝豆豉",
+    "cityId": "linyi",
+    "area": "center",
+    "address": "临沂·八宝豆豉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "八宝豆豉"
+    ],
+    "reason": "八宝豆豉体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linyi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（临沂门店）",
+    "cityId": "linyi",
+    "area": "center",
+    "address": "临沂实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dezhou_s3",
+    "category": "sight",
+    "name": "中国太阳谷",
+    "cityId": "dezhou",
+    "area": "scenic",
+    "address": "德州·中国太阳谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中国太阳谷"
+    ],
+    "reason": "中国太阳谷是德州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dezhou_s4",
+    "category": "sight",
+    "name": "乐陵千年枣林",
+    "cityId": "dezhou",
+    "area": "scenic",
+    "address": "德州·乐陵千年枣林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乐陵千年枣林"
+    ],
+    "reason": "乐陵千年枣林是德州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dezhou_f3",
+    "category": "food",
+    "name": "长官包子",
+    "cityId": "dezhou",
+    "area": "center",
+    "address": "德州·长官包子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "长官包子"
+    ],
+    "reason": "长官包子体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dezhou_f4",
+    "category": "food",
+    "name": "保店驴肉",
+    "cityId": "dezhou",
+    "area": "center",
+    "address": "德州·保店驴肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "保店驴肉"
+    ],
+    "reason": "保店驴肉体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dezhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（德州门店）",
+    "cityId": "dezhou",
+    "area": "center",
+    "address": "德州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liaocheng_s3",
+    "category": "sight",
+    "name": "光岳楼",
+    "cityId": "liaocheng",
+    "area": "center",
+    "address": "聊城·光岳楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "光岳楼"
+    ],
+    "reason": "光岳楼是聊城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaocheng_s4",
+    "category": "sight",
+    "name": "临清宛园",
+    "cityId": "liaocheng",
+    "area": "center",
+    "address": "聊城·临清宛园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "临清宛园"
+    ],
+    "reason": "临清宛园是聊城具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaocheng_f3",
+    "category": "food",
+    "name": "高唐老豆腐",
+    "cityId": "liaocheng",
+    "area": "center",
+    "address": "聊城·高唐老豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "高唐老豆腐"
+    ],
+    "reason": "高唐老豆腐体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaocheng_f4",
+    "category": "food",
+    "name": "临清托板豆腐",
+    "cityId": "liaocheng",
+    "area": "center",
+    "address": "聊城·临清托板豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临清托板豆腐"
+    ],
+    "reason": "临清托板豆腐体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liaocheng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（聊城门店）",
+    "cityId": "liaocheng",
+    "area": "center",
+    "address": "聊城实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "binzhou_s3",
+    "category": "sight",
+    "name": "鹤伴山",
+    "cityId": "binzhou",
+    "area": "scenic",
+    "address": "滨州·鹤伴山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鹤伴山"
+    ],
+    "reason": "鹤伴山是滨州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "binzhou_s4",
+    "category": "sight",
+    "name": "贝壳堤岛",
+    "cityId": "binzhou",
+    "area": "scenic",
+    "address": "滨州·贝壳堤岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贝壳堤岛"
+    ],
+    "reason": "贝壳堤岛是滨州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "binzhou_f3",
+    "category": "food",
+    "name": "沾化冬枣",
+    "cityId": "binzhou",
+    "area": "center",
+    "address": "滨州·沾化冬枣",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沾化冬枣"
+    ],
+    "reason": "沾化冬枣体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "binzhou_f4",
+    "category": "food",
+    "name": "无棣大山烧鸡",
+    "cityId": "binzhou",
+    "area": "center",
+    "address": "滨州·无棣大山烧鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "无棣大山烧鸡"
+    ],
+    "reason": "无棣大山烧鸡体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "binzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（滨州门店）",
+    "cityId": "binzhou",
+    "area": "center",
+    "address": "滨州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "heze_s3",
+    "category": "sight",
+    "name": "孙膑旅游城",
+    "cityId": "heze",
+    "area": "scenic",
+    "address": "菏泽·孙膑旅游城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孙膑旅游城"
+    ],
+    "reason": "孙膑旅游城是菏泽具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heze_s4",
+    "category": "sight",
+    "name": "单县浮龙湖",
+    "cityId": "heze",
+    "area": "scenic",
+    "address": "菏泽·单县浮龙湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "单县浮龙湖"
+    ],
+    "reason": "单县浮龙湖是菏泽具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heze_f3",
+    "category": "food",
+    "name": "曹县烧牛肉",
+    "cityId": "heze",
+    "area": "center",
+    "address": "菏泽·曹县烧牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "曹县烧牛肉"
+    ],
+    "reason": "曹县烧牛肉体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heze_f4",
+    "category": "food",
+    "name": "成武酱大头",
+    "cityId": "heze",
+    "area": "center",
+    "address": "菏泽·成武酱大头",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "成武酱大头"
+    ],
+    "reason": "成武酱大头体现山东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heze_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（菏泽门店）",
+    "cityId": "heze",
+    "area": "center",
+    "address": "菏泽实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhengzhou_s3",
+    "category": "sight",
+    "name": "二七纪念塔",
+    "cityId": "zhengzhou",
+    "area": "center",
+    "address": "郑州·二七纪念塔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "二七纪念塔"
+    ],
+    "reason": "二七纪念塔是郑州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhengzhou_s4",
+    "category": "sight",
+    "name": "黄河文化公园",
+    "cityId": "zhengzhou",
+    "area": "center",
+    "address": "郑州·黄河文化公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黄河文化公园"
+    ],
+    "reason": "黄河文化公园是郑州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhengzhou_f3",
+    "category": "food",
+    "name": "蔡记蒸饺",
+    "cityId": "zhengzhou",
+    "area": "center",
+    "address": "郑州·蔡记蒸饺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "蔡记蒸饺"
+    ],
+    "reason": "蔡记蒸饺体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhengzhou_f4",
+    "category": "food",
+    "name": "葛记焖饼",
+    "cityId": "zhengzhou",
+    "area": "center",
+    "address": "郑州·葛记焖饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "葛记焖饼"
+    ],
+    "reason": "葛记焖饼体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhengzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（郑州门店）",
+    "cityId": "zhengzhou",
+    "area": "center",
+    "address": "郑州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "kaifeng_s3",
+    "category": "sight",
+    "name": "开封府",
+    "cityId": "kaifeng",
+    "area": "center",
+    "address": "开封·开封府",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "开封府"
+    ],
+    "reason": "开封府是开封具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaifeng_s4",
+    "category": "sight",
+    "name": "大相国寺",
+    "cityId": "kaifeng",
+    "area": "center",
+    "address": "开封·大相国寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大相国寺"
+    ],
+    "reason": "大相国寺是开封具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaifeng_f3",
+    "category": "food",
+    "name": "鲤鱼焙面",
+    "cityId": "kaifeng",
+    "area": "center",
+    "address": "开封·鲤鱼焙面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鲤鱼焙面"
+    ],
+    "reason": "鲤鱼焙面体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaifeng_f4",
+    "category": "food",
+    "name": "开封桶子鸡",
+    "cityId": "kaifeng",
+    "area": "center",
+    "address": "开封·开封桶子鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "开封桶子鸡"
+    ],
+    "reason": "开封桶子鸡体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kaifeng_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（开封门店）",
+    "cityId": "kaifeng",
+    "area": "center",
+    "address": "开封实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "luoyang_s3",
+    "category": "sight",
+    "name": "洛阳博物馆",
+    "cityId": "luoyang",
+    "area": "scenic",
+    "address": "洛阳·洛阳博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "洛阳博物馆"
+    ],
+    "reason": "洛阳博物馆是洛阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luoyang_s4",
+    "category": "sight",
+    "name": "隋唐洛阳城国家遗址公园",
+    "cityId": "luoyang",
+    "area": "scenic",
+    "address": "洛阳·隋唐洛阳城国家遗址公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "隋唐洛阳城国家遗址公园"
+    ],
+    "reason": "隋唐洛阳城国家遗址公园是洛阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luoyang_f3",
+    "category": "food",
+    "name": "洛阳不翻汤",
+    "cityId": "luoyang",
+    "area": "center",
+    "address": "洛阳·洛阳不翻汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洛阳不翻汤"
+    ],
+    "reason": "洛阳不翻汤体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luoyang_f4",
+    "category": "food",
+    "name": "洛阳浆面条",
+    "cityId": "luoyang",
+    "area": "center",
+    "address": "洛阳·洛阳浆面条",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洛阳浆面条"
+    ],
+    "reason": "洛阳浆面条体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luoyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（洛阳门店）",
+    "cityId": "luoyang",
+    "area": "center",
+    "address": "洛阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "pingdingshan_s3",
+    "category": "sight",
+    "name": "平顶山博物馆",
+    "cityId": "pingdingshan",
+    "area": "scenic",
+    "address": "平顶山·平顶山博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "平顶山博物馆"
+    ],
+    "reason": "平顶山博物馆是平顶山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingdingshan_s4",
+    "category": "sight",
+    "name": "风穴寺",
+    "cityId": "pingdingshan",
+    "area": "scenic",
+    "address": "平顶山·风穴寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "风穴寺"
+    ],
+    "reason": "风穴寺是平顶山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingdingshan_f3",
+    "category": "food",
+    "name": "宝丰羊肉冲汤",
+    "cityId": "pingdingshan",
+    "area": "center",
+    "address": "平顶山·宝丰羊肉冲汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宝丰羊肉冲汤"
+    ],
+    "reason": "宝丰羊肉冲汤体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingdingshan_f4",
+    "category": "food",
+    "name": "舞钢热豆腐",
+    "cityId": "pingdingshan",
+    "area": "center",
+    "address": "平顶山·舞钢热豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "舞钢热豆腐"
+    ],
+    "reason": "舞钢热豆腐体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "pingdingshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（平顶山门店）",
+    "cityId": "pingdingshan",
+    "area": "center",
+    "address": "平顶山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "anyang_s3",
+    "category": "sight",
+    "name": "羑里城",
+    "cityId": "anyang",
+    "area": "center",
+    "address": "安阳·羑里城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "羑里城"
+    ],
+    "reason": "羑里城是安阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anyang_s4",
+    "category": "sight",
+    "name": "岳飞庙",
+    "cityId": "anyang",
+    "area": "center",
+    "address": "安阳·岳飞庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "岳飞庙"
+    ],
+    "reason": "岳飞庙是安阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anyang_f3",
+    "category": "food",
+    "name": "安阳皮渣",
+    "cityId": "anyang",
+    "area": "center",
+    "address": "安阳·安阳皮渣",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安阳皮渣"
+    ],
+    "reason": "安阳皮渣体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anyang_f4",
+    "category": "food",
+    "name": "内黄灌肠",
+    "cityId": "anyang",
+    "area": "center",
+    "address": "安阳·内黄灌肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "内黄灌肠"
+    ],
+    "reason": "内黄灌肠体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（安阳门店）",
+    "cityId": "anyang",
+    "area": "center",
+    "address": "安阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hebi_s2",
+    "category": "sight",
+    "name": "云梦山",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·云梦山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云梦山"
+    ],
+    "reason": "云梦山是鹤壁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_s3",
+    "category": "sight",
+    "name": "淇河国家湿地公园",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·淇河国家湿地公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "淇河国家湿地公园"
+    ],
+    "reason": "淇河国家湿地公园是鹤壁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_s4",
+    "category": "sight",
+    "name": "鹤壁市博物馆",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·鹤壁市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鹤壁市博物馆"
+    ],
+    "reason": "鹤壁市博物馆是鹤壁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_f2",
+    "category": "food",
+    "name": "浚县子馍",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·浚县子馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "浚县子馍"
+    ],
+    "reason": "浚县子馍体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_f3",
+    "category": "food",
+    "name": "淇河缠丝鸭蛋",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·淇河缠丝鸭蛋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "淇河缠丝鸭蛋"
+    ],
+    "reason": "淇河缠丝鸭蛋体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_f4",
+    "category": "food",
+    "name": "鹤壁淇河三珍",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁·鹤壁淇河三珍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鹤壁淇河三珍"
+    ],
+    "reason": "鹤壁淇河三珍体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hebi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鹤壁门店）",
+    "cityId": "hebi",
+    "area": "center",
+    "address": "鹤壁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xinxiang_s3",
+    "category": "sight",
+    "name": "潞王陵",
+    "cityId": "xinxiang",
+    "area": "scenic",
+    "address": "新乡·潞王陵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "潞王陵"
+    ],
+    "reason": "潞王陵是新乡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinxiang_s4",
+    "category": "sight",
+    "name": "比干庙",
+    "cityId": "xinxiang",
+    "area": "scenic",
+    "address": "新乡·比干庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "比干庙"
+    ],
+    "reason": "比干庙是新乡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinxiang_f3",
+    "category": "food",
+    "name": "获嘉饸饹条",
+    "cityId": "xinxiang",
+    "area": "center",
+    "address": "新乡·获嘉饸饹条",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "获嘉饸饹条"
+    ],
+    "reason": "获嘉饸饹条体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinxiang_f4",
+    "category": "food",
+    "name": "封丘卷尖",
+    "cityId": "xinxiang",
+    "area": "center",
+    "address": "新乡·封丘卷尖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "封丘卷尖"
+    ],
+    "reason": "封丘卷尖体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinxiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（新乡门店）",
+    "cityId": "xinxiang",
+    "area": "center",
+    "address": "新乡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiaozuo_s3",
+    "category": "sight",
+    "name": "神农山",
+    "cityId": "jiaozuo",
+    "area": "scenic",
+    "address": "焦作·神农山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "神农山"
+    ],
+    "reason": "神农山是焦作具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaozuo_s4",
+    "category": "sight",
+    "name": "陈家沟",
+    "cityId": "jiaozuo",
+    "area": "scenic",
+    "address": "焦作·陈家沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "陈家沟"
+    ],
+    "reason": "陈家沟是焦作具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaozuo_f3",
+    "category": "food",
+    "name": "怀府闹汤驴肉",
+    "cityId": "jiaozuo",
+    "area": "center",
+    "address": "焦作·怀府闹汤驴肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "怀府闹汤驴肉"
+    ],
+    "reason": "怀府闹汤驴肉体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaozuo_f4",
+    "category": "food",
+    "name": "孟州炒面",
+    "cityId": "jiaozuo",
+    "area": "center",
+    "address": "焦作·孟州炒面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "孟州炒面"
+    ],
+    "reason": "孟州炒面体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiaozuo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（焦作门店）",
+    "cityId": "jiaozuo",
+    "area": "center",
+    "address": "焦作实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "puyang_s3",
+    "category": "sight",
+    "name": "濮上园",
+    "cityId": "puyang",
+    "area": "center",
+    "address": "濮阳·濮上园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "濮上园"
+    ],
+    "reason": "濮上园是濮阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puyang_s4",
+    "category": "sight",
+    "name": "仓颉陵",
+    "cityId": "puyang",
+    "area": "center",
+    "address": "濮阳·仓颉陵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "仓颉陵"
+    ],
+    "reason": "仓颉陵是濮阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puyang_f3",
+    "category": "food",
+    "name": "濮阳糟鱼",
+    "cityId": "puyang",
+    "area": "center",
+    "address": "濮阳·濮阳糟鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "濮阳糟鱼"
+    ],
+    "reason": "濮阳糟鱼体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puyang_f4",
+    "category": "food",
+    "name": "清丰热凉菜",
+    "cityId": "puyang",
+    "area": "center",
+    "address": "濮阳·清丰热凉菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "清丰热凉菜"
+    ],
+    "reason": "清丰热凉菜体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（濮阳门店）",
+    "cityId": "puyang",
+    "area": "center",
+    "address": "濮阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xuchang_s3",
+    "category": "sight",
+    "name": "神垕古镇",
+    "cityId": "xuchang",
+    "area": "scenic",
+    "address": "许昌·神垕古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "神垕古镇"
+    ],
+    "reason": "神垕古镇是许昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuchang_s4",
+    "category": "sight",
+    "name": "灞陵桥",
+    "cityId": "xuchang",
+    "area": "scenic",
+    "address": "许昌·灞陵桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "灞陵桥"
+    ],
+    "reason": "灞陵桥是许昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuchang_f3",
+    "category": "food",
+    "name": "许昌腐竹",
+    "cityId": "xuchang",
+    "area": "center",
+    "address": "许昌·许昌腐竹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "许昌腐竹"
+    ],
+    "reason": "许昌腐竹体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuchang_f4",
+    "category": "food",
+    "name": "襄城焖面",
+    "cityId": "xuchang",
+    "area": "center",
+    "address": "许昌·襄城焖面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "襄城焖面"
+    ],
+    "reason": "襄城焖面体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xuchang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（许昌门店）",
+    "cityId": "xuchang",
+    "area": "center",
+    "address": "许昌实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "luohe_s3",
+    "category": "sight",
+    "name": "许慎文化园",
+    "cityId": "luohe",
+    "area": "center",
+    "address": "漯河·许慎文化园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "许慎文化园"
+    ],
+    "reason": "许慎文化园是漯河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luohe_s4",
+    "category": "sight",
+    "name": "南街村观光园",
+    "cityId": "luohe",
+    "area": "center",
+    "address": "漯河·南街村观光园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南街村观光园"
+    ],
+    "reason": "南街村观光园是漯河具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luohe_f3",
+    "category": "food",
+    "name": "舞阳杠子馍",
+    "cityId": "luohe",
+    "area": "center",
+    "address": "漯河·舞阳杠子馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "舞阳杠子馍"
+    ],
+    "reason": "舞阳杠子馍体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luohe_f4",
+    "category": "food",
+    "name": "临颍五香牛肉",
+    "cityId": "luohe",
+    "area": "center",
+    "address": "漯河·临颍五香牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "临颍五香牛肉"
+    ],
+    "reason": "临颍五香牛肉体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luohe_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（漯河门店）",
+    "cityId": "luohe",
+    "area": "center",
+    "address": "漯河实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "sanmenxia_s3",
+    "category": "sight",
+    "name": "虢国博物馆",
+    "cityId": "sanmenxia",
+    "area": "scenic",
+    "address": "三门峡·虢国博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "虢国博物馆"
+    ],
+    "reason": "虢国博物馆是三门峡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanmenxia_s4",
+    "category": "sight",
+    "name": "陕州地坑院",
+    "cityId": "sanmenxia",
+    "area": "scenic",
+    "address": "三门峡·陕州地坑院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "陕州地坑院"
+    ],
+    "reason": "陕州地坑院是三门峡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanmenxia_f3",
+    "category": "food",
+    "name": "三门峡大刀面",
+    "cityId": "sanmenxia",
+    "area": "center",
+    "address": "三门峡·三门峡大刀面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三门峡大刀面"
+    ],
+    "reason": "三门峡大刀面体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanmenxia_f4",
+    "category": "food",
+    "name": "观音堂牛肉",
+    "cityId": "sanmenxia",
+    "area": "center",
+    "address": "三门峡·观音堂牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "观音堂牛肉"
+    ],
+    "reason": "观音堂牛肉体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanmenxia_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（三门峡门店）",
+    "cityId": "sanmenxia",
+    "area": "center",
+    "address": "三门峡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nanyang_s3",
+    "category": "sight",
+    "name": "卧龙岗武侯祠",
+    "cityId": "nanyang",
+    "area": "scenic",
+    "address": "南阳·卧龙岗武侯祠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "卧龙岗武侯祠"
+    ],
+    "reason": "卧龙岗武侯祠是南阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanyang_s4",
+    "category": "sight",
+    "name": "内乡县衙",
+    "cityId": "nanyang",
+    "area": "scenic",
+    "address": "南阳·内乡县衙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "内乡县衙"
+    ],
+    "reason": "内乡县衙是南阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanyang_f3",
+    "category": "food",
+    "name": "镇平烧鸡",
+    "cityId": "nanyang",
+    "area": "center",
+    "address": "南阳·镇平烧鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇平烧鸡"
+    ],
+    "reason": "镇平烧鸡体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanyang_f4",
+    "category": "food",
+    "name": "唐河凉粉",
+    "cityId": "nanyang",
+    "area": "center",
+    "address": "南阳·唐河凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "唐河凉粉"
+    ],
+    "reason": "唐河凉粉体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南阳门店）",
+    "cityId": "nanyang",
+    "area": "center",
+    "address": "南阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shangqiu_s3",
+    "category": "sight",
+    "name": "应天书院",
+    "cityId": "shangqiu",
+    "area": "scenic",
+    "address": "商丘·应天书院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "应天书院"
+    ],
+    "reason": "应天书院是商丘具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangqiu_s4",
+    "category": "sight",
+    "name": "燧皇陵",
+    "cityId": "shangqiu",
+    "area": "scenic",
+    "address": "商丘·燧皇陵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "燧皇陵"
+    ],
+    "reason": "燧皇陵是商丘具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangqiu_f3",
+    "category": "food",
+    "name": "夏邑糁汤",
+    "cityId": "shangqiu",
+    "area": "center",
+    "address": "商丘·夏邑糁汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "夏邑糁汤"
+    ],
+    "reason": "夏邑糁汤体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangqiu_f4",
+    "category": "food",
+    "name": "民权贡麻花",
+    "cityId": "shangqiu",
+    "area": "center",
+    "address": "商丘·民权贡麻花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "民权贡麻花"
+    ],
+    "reason": "民权贡麻花体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangqiu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（商丘门店）",
+    "cityId": "shangqiu",
+    "area": "center",
+    "address": "商丘实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xinyang_s3",
+    "category": "sight",
+    "name": "鄂豫皖苏区首府革命博物馆",
+    "cityId": "xinyang",
+    "area": "scenic",
+    "address": "信阳·鄂豫皖苏区首府革命博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鄂豫皖苏区首府革命博物馆"
+    ],
+    "reason": "鄂豫皖苏区首府革命博物馆是信阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyang_s4",
+    "category": "sight",
+    "name": "信阳灵山",
+    "cityId": "xinyang",
+    "area": "scenic",
+    "address": "信阳·信阳灵山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "信阳灵山"
+    ],
+    "reason": "信阳灵山是信阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyang_f3",
+    "category": "food",
+    "name": "固始鹅块",
+    "cityId": "xinyang",
+    "area": "center",
+    "address": "信阳·固始鹅块",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "固始鹅块"
+    ],
+    "reason": "固始鹅块体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyang_f4",
+    "category": "food",
+    "name": "商城筒鲜鱼",
+    "cityId": "xinyang",
+    "area": "center",
+    "address": "信阳·商城筒鲜鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "商城筒鲜鱼"
+    ],
+    "reason": "商城筒鲜鱼体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xinyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（信阳门店）",
+    "cityId": "xinyang",
+    "area": "center",
+    "address": "信阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhoukou_s3",
+    "category": "sight",
+    "name": "周口关帝庙",
+    "cityId": "zhoukou",
+    "area": "center",
+    "address": "周口·周口关帝庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "周口关帝庙"
+    ],
+    "reason": "周口关帝庙是周口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoukou_s4",
+    "category": "sight",
+    "name": "平粮台古城遗址",
+    "cityId": "zhoukou",
+    "area": "center",
+    "address": "周口·平粮台古城遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "平粮台古城遗址"
+    ],
+    "reason": "平粮台古城遗址是周口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoukou_f3",
+    "category": "food",
+    "name": "沈丘顾家馍",
+    "cityId": "zhoukou",
+    "area": "center",
+    "address": "周口·沈丘顾家馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沈丘顾家馍"
+    ],
+    "reason": "沈丘顾家馍体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoukou_f4",
+    "category": "food",
+    "name": "淮阳压缩馍",
+    "cityId": "zhoukou",
+    "area": "center",
+    "address": "周口·淮阳压缩馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "淮阳压缩馍"
+    ],
+    "reason": "淮阳压缩馍体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhoukou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（周口门店）",
+    "cityId": "zhoukou",
+    "area": "center",
+    "address": "周口实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhumadian_s3",
+    "category": "sight",
+    "name": "南海禅寺",
+    "cityId": "zhumadian",
+    "area": "scenic",
+    "address": "驻马店·南海禅寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南海禅寺"
+    ],
+    "reason": "南海禅寺是驻马店具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhumadian_s4",
+    "category": "sight",
+    "name": "薄山湖",
+    "cityId": "zhumadian",
+    "area": "scenic",
+    "address": "驻马店·薄山湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "薄山湖"
+    ],
+    "reason": "薄山湖是驻马店具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhumadian_f3",
+    "category": "food",
+    "name": "汝南鸡肉丸子",
+    "cityId": "zhumadian",
+    "area": "center",
+    "address": "驻马店·汝南鸡肉丸子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汝南鸡肉丸子"
+    ],
+    "reason": "汝南鸡肉丸子体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhumadian_f4",
+    "category": "food",
+    "name": "正阳花生",
+    "cityId": "zhumadian",
+    "area": "center",
+    "address": "驻马店·正阳花生",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "正阳花生"
+    ],
+    "reason": "正阳花生体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhumadian_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（驻马店门店）",
+    "cityId": "zhumadian",
+    "area": "center",
+    "address": "驻马店实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiyuan_s3",
+    "category": "sight",
+    "name": "黄河小浪底",
+    "cityId": "jiyuan",
+    "area": "scenic",
+    "address": "济源·黄河小浪底",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黄河小浪底"
+    ],
+    "reason": "黄河小浪底是济源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiyuan_s4",
+    "category": "sight",
+    "name": "济渎庙",
+    "cityId": "jiyuan",
+    "area": "scenic",
+    "address": "济源·济渎庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "济渎庙"
+    ],
+    "reason": "济渎庙是济源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiyuan_f3",
+    "category": "food",
+    "name": "济源麻糖",
+    "cityId": "jiyuan",
+    "area": "center",
+    "address": "济源·济源麻糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "济源麻糖"
+    ],
+    "reason": "济源麻糖体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiyuan_f4",
+    "category": "food",
+    "name": "济源牛肉丸",
+    "cityId": "jiyuan",
+    "area": "center",
+    "address": "济源·济源牛肉丸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "济源牛肉丸"
+    ],
+    "reason": "济源牛肉丸体现河南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（济源门店）",
+    "cityId": "jiyuan",
+    "area": "center",
+    "address": "济源实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuhan_s3",
+    "category": "sight",
+    "name": "东湖生态旅游风景区",
+    "cityId": "wuhan",
+    "area": "center",
+    "address": "武汉·东湖生态旅游风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东湖生态旅游风景区"
+    ],
+    "reason": "东湖生态旅游风景区是武汉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhan_s4",
+    "category": "sight",
+    "name": "晴川阁",
+    "cityId": "wuhan",
+    "area": "center",
+    "address": "武汉·晴川阁",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "晴川阁"
+    ],
+    "reason": "晴川阁是武汉具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhan_f3",
+    "category": "food",
+    "name": "精武鸭脖",
+    "cityId": "wuhan",
+    "area": "center",
+    "address": "武汉·精武鸭脖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "精武鸭脖"
+    ],
+    "reason": "精武鸭脖体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhan_f4",
+    "category": "food",
+    "name": "排骨藕汤",
+    "cityId": "wuhan",
+    "area": "center",
+    "address": "武汉·排骨藕汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "排骨藕汤"
+    ],
+    "reason": "排骨藕汤体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuhan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（武汉门店）",
+    "cityId": "wuhan",
+    "area": "center",
+    "address": "武汉实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yichang_s3",
+    "category": "sight",
+    "name": "清江画廊",
+    "cityId": "yichang",
+    "area": "scenic",
+    "address": "宜昌·清江画廊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "清江画廊"
+    ],
+    "reason": "清江画廊是宜昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichang_s4",
+    "category": "sight",
+    "name": "屈原故里",
+    "cityId": "yichang",
+    "area": "scenic",
+    "address": "宜昌·屈原故里",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "屈原故里"
+    ],
+    "reason": "屈原故里是宜昌具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichang_f3",
+    "category": "food",
+    "name": "宜昌凉虾",
+    "cityId": "yichang",
+    "area": "center",
+    "address": "宜昌·宜昌凉虾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宜昌凉虾"
+    ],
+    "reason": "宜昌凉虾体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichang_f4",
+    "category": "food",
+    "name": "宜昌萝卜饺子",
+    "cityId": "yichang",
+    "area": "center",
+    "address": "宜昌·宜昌萝卜饺子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宜昌萝卜饺子"
+    ],
+    "reason": "宜昌萝卜饺子体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yichang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宜昌门店）",
+    "cityId": "yichang",
+    "area": "center",
+    "address": "宜昌实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xiangyang_s3",
+    "category": "sight",
+    "name": "米公祠",
+    "cityId": "xiangyang",
+    "area": "scenic",
+    "address": "襄阳·米公祠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "米公祠"
+    ],
+    "reason": "米公祠是襄阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangyang_s4",
+    "category": "sight",
+    "name": "唐城影视基地",
+    "cityId": "xiangyang",
+    "area": "scenic",
+    "address": "襄阳·唐城影视基地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "唐城影视基地"
+    ],
+    "reason": "唐城影视基地是襄阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangyang_f3",
+    "category": "food",
+    "name": "襄阳孔明菜",
+    "cityId": "xiangyang",
+    "area": "center",
+    "address": "襄阳·襄阳孔明菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "襄阳孔明菜"
+    ],
+    "reason": "襄阳孔明菜体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangyang_f4",
+    "category": "food",
+    "name": "襄阳缠蹄",
+    "cityId": "xiangyang",
+    "area": "center",
+    "address": "襄阳·襄阳缠蹄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "襄阳缠蹄"
+    ],
+    "reason": "襄阳缠蹄体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（襄阳门店）",
+    "cityId": "xiangyang",
+    "area": "center",
+    "address": "襄阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huangshi_s3",
+    "category": "sight",
+    "name": "东方山",
+    "cityId": "huangshi",
+    "area": "scenic",
+    "address": "黄石·东方山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "东方山"
+    ],
+    "reason": "东方山是黄石具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshi_s4",
+    "category": "sight",
+    "name": "铜绿山古铜矿遗址",
+    "cityId": "huangshi",
+    "area": "scenic",
+    "address": "黄石·铜绿山古铜矿遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "铜绿山古铜矿遗址"
+    ],
+    "reason": "铜绿山古铜矿遗址是黄石具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshi_f3",
+    "category": "food",
+    "name": "阳新屯鸟汤",
+    "cityId": "huangshi",
+    "area": "center",
+    "address": "黄石·阳新屯鸟汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阳新屯鸟汤"
+    ],
+    "reason": "阳新屯鸟汤体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshi_f4",
+    "category": "food",
+    "name": "金牛麻花",
+    "cityId": "huangshi",
+    "area": "center",
+    "address": "黄石·金牛麻花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "金牛麻花"
+    ],
+    "reason": "金牛麻花体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huangshi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黄石门店）",
+    "cityId": "huangshi",
+    "area": "center",
+    "address": "黄石实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shiyan_s3",
+    "category": "sight",
+    "name": "五龙河",
+    "cityId": "shiyan",
+    "area": "scenic",
+    "address": "十堰·五龙河",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "五龙河"
+    ],
+    "reason": "五龙河是十堰具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shiyan_s4",
+    "category": "sight",
+    "name": "上津古城",
+    "cityId": "shiyan",
+    "area": "scenic",
+    "address": "十堰·上津古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "上津古城"
+    ],
+    "reason": "上津古城是十堰具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shiyan_f3",
+    "category": "food",
+    "name": "郧阳三合汤",
+    "cityId": "shiyan",
+    "area": "center",
+    "address": "十堰·郧阳三合汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "郧阳三合汤"
+    ],
+    "reason": "郧阳三合汤体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shiyan_f4",
+    "category": "food",
+    "name": "房县小花菇炖鸡",
+    "cityId": "shiyan",
+    "area": "center",
+    "address": "十堰·房县小花菇炖鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "房县小花菇炖鸡"
+    ],
+    "reason": "房县小花菇炖鸡体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shiyan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（十堰门店）",
+    "cityId": "shiyan",
+    "area": "center",
+    "address": "十堰实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jingzhou_s3",
+    "category": "sight",
+    "name": "楚王车马阵",
+    "cityId": "jingzhou",
+    "area": "center",
+    "address": "荆州·楚王车马阵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "楚王车马阵"
+    ],
+    "reason": "楚王车马阵是荆州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingzhou_s4",
+    "category": "sight",
+    "name": "张居正故居",
+    "cityId": "jingzhou",
+    "area": "center",
+    "address": "荆州·张居正故居",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张居正故居"
+    ],
+    "reason": "张居正故居是荆州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingzhou_f3",
+    "category": "food",
+    "name": "公安锅盔",
+    "cityId": "jingzhou",
+    "area": "center",
+    "address": "荆州·公安锅盔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "公安锅盔"
+    ],
+    "reason": "公安锅盔体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingzhou_f4",
+    "category": "food",
+    "name": "洪湖藕带",
+    "cityId": "jingzhou",
+    "area": "center",
+    "address": "荆州·洪湖藕带",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洪湖藕带"
+    ],
+    "reason": "洪湖藕带体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（荆州门店）",
+    "cityId": "jingzhou",
+    "area": "center",
+    "address": "荆州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jingmen_s3",
+    "category": "sight",
+    "name": "漳河风景区",
+    "cityId": "jingmen",
+    "area": "scenic",
+    "address": "荆门·漳河风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "漳河风景区"
+    ],
+    "reason": "漳河风景区是荆门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingmen_s4",
+    "category": "sight",
+    "name": "绿林山",
+    "cityId": "jingmen",
+    "area": "scenic",
+    "address": "荆门·绿林山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "绿林山"
+    ],
+    "reason": "绿林山是荆门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingmen_f3",
+    "category": "food",
+    "name": "荆门矮子馅饼",
+    "cityId": "jingmen",
+    "area": "center",
+    "address": "荆门·荆门矮子馅饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "荆门矮子馅饼"
+    ],
+    "reason": "荆门矮子馅饼体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingmen_f4",
+    "category": "food",
+    "name": "沙洋长湖鱼糕",
+    "cityId": "jingmen",
+    "area": "center",
+    "address": "荆门·沙洋长湖鱼糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沙洋长湖鱼糕"
+    ],
+    "reason": "沙洋长湖鱼糕体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jingmen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（荆门门店）",
+    "cityId": "jingmen",
+    "area": "center",
+    "address": "荆门实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ezhou_s3",
+    "category": "sight",
+    "name": "鄂州市博物馆",
+    "cityId": "ezhou",
+    "area": "center",
+    "address": "鄂州·鄂州市博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鄂州市博物馆"
+    ],
+    "reason": "鄂州市博物馆是鄂州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ezhou_s4",
+    "category": "sight",
+    "name": "鄂州观音阁",
+    "cityId": "ezhou",
+    "area": "center",
+    "address": "鄂州·鄂州观音阁",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "鄂州观音阁"
+    ],
+    "reason": "鄂州观音阁是鄂州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ezhou_f3",
+    "category": "food",
+    "name": "太和千张",
+    "cityId": "ezhou",
+    "area": "center",
+    "address": "鄂州·太和千张",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "太和千张"
+    ],
+    "reason": "太和千张体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ezhou_f4",
+    "category": "food",
+    "name": "鄂州鱼圆",
+    "cityId": "ezhou",
+    "area": "center",
+    "address": "鄂州·鄂州鱼圆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鄂州鱼圆"
+    ],
+    "reason": "鄂州鱼圆体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ezhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（鄂州门店）",
+    "cityId": "ezhou",
+    "area": "center",
+    "address": "鄂州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xiaogan_s3",
+    "category": "sight",
+    "name": "董永公园",
+    "cityId": "xiaogan",
+    "area": "scenic",
+    "address": "孝感·董永公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "董永公园"
+    ],
+    "reason": "董永公园是孝感具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiaogan_s4",
+    "category": "sight",
+    "name": "白兆山",
+    "cityId": "xiaogan",
+    "area": "scenic",
+    "address": "孝感·白兆山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白兆山"
+    ],
+    "reason": "白兆山是孝感具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiaogan_f3",
+    "category": "food",
+    "name": "云梦鱼面",
+    "cityId": "xiaogan",
+    "area": "center",
+    "address": "孝感·云梦鱼面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "云梦鱼面"
+    ],
+    "reason": "云梦鱼面体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiaogan_f4",
+    "category": "food",
+    "name": "汈汊湖莲藕",
+    "cityId": "xiaogan",
+    "area": "center",
+    "address": "孝感·汈汊湖莲藕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汈汊湖莲藕"
+    ],
+    "reason": "汈汊湖莲藕体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiaogan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（孝感门店）",
+    "cityId": "xiaogan",
+    "area": "center",
+    "address": "孝感实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huanggang_s3",
+    "category": "sight",
+    "name": "大别山薄刀峰",
+    "cityId": "huanggang",
+    "area": "scenic",
+    "address": "黄冈·大别山薄刀峰",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大别山薄刀峰"
+    ],
+    "reason": "大别山薄刀峰是黄冈具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huanggang_s4",
+    "category": "sight",
+    "name": "李时珍纪念馆",
+    "cityId": "huanggang",
+    "area": "scenic",
+    "address": "黄冈·李时珍纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "李时珍纪念馆"
+    ],
+    "reason": "李时珍纪念馆是黄冈具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huanggang_f3",
+    "category": "food",
+    "name": "罗田板栗炖鸡",
+    "cityId": "huanggang",
+    "area": "center",
+    "address": "黄冈·罗田板栗炖鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "罗田板栗炖鸡"
+    ],
+    "reason": "罗田板栗炖鸡体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huanggang_f4",
+    "category": "food",
+    "name": "浠水巴河莲藕",
+    "cityId": "huanggang",
+    "area": "center",
+    "address": "黄冈·浠水巴河莲藕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "浠水巴河莲藕"
+    ],
+    "reason": "浠水巴河莲藕体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huanggang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黄冈门店）",
+    "cityId": "huanggang",
+    "area": "center",
+    "address": "黄冈实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xianning_s3",
+    "category": "sight",
+    "name": "隐水洞",
+    "cityId": "xianning",
+    "area": "scenic",
+    "address": "咸宁·隐水洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "隐水洞"
+    ],
+    "reason": "隐水洞是咸宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianning_s4",
+    "category": "sight",
+    "name": "羊楼洞",
+    "cityId": "xianning",
+    "area": "scenic",
+    "address": "咸宁·羊楼洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "羊楼洞"
+    ],
+    "reason": "羊楼洞是咸宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianning_f3",
+    "category": "food",
+    "name": "咸宁桂花糕",
+    "cityId": "xianning",
+    "area": "center",
+    "address": "咸宁·咸宁桂花糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "咸宁桂花糕"
+    ],
+    "reason": "咸宁桂花糕体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianning_f4",
+    "category": "food",
+    "name": "贺胜桥鸡汤",
+    "cityId": "xianning",
+    "area": "center",
+    "address": "咸宁·贺胜桥鸡汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贺胜桥鸡汤"
+    ],
+    "reason": "贺胜桥鸡汤体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianning_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（咸宁门店）",
+    "cityId": "xianning",
+    "area": "center",
+    "address": "咸宁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "suizhou_s3",
+    "category": "sight",
+    "name": "大洪山",
+    "cityId": "suizhou",
+    "area": "scenic",
+    "address": "随州·大洪山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大洪山"
+    ],
+    "reason": "大洪山是随州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suizhou_s4",
+    "category": "sight",
+    "name": "随州千年银杏谷",
+    "cityId": "suizhou",
+    "area": "scenic",
+    "address": "随州·随州千年银杏谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "随州千年银杏谷"
+    ],
+    "reason": "随州千年银杏谷是随州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suizhou_f3",
+    "category": "food",
+    "name": "随州泡泡青",
+    "cityId": "suizhou",
+    "area": "center",
+    "address": "随州·随州泡泡青",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "随州泡泡青"
+    ],
+    "reason": "随州泡泡青体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suizhou_f4",
+    "category": "food",
+    "name": "广水滑肉",
+    "cityId": "suizhou",
+    "area": "center",
+    "address": "随州·广水滑肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "广水滑肉"
+    ],
+    "reason": "广水滑肉体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suizhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（随州门店）",
+    "cityId": "suizhou",
+    "area": "center",
+    "address": "随州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "enshi_s3",
+    "category": "sight",
+    "name": "腾龙洞",
+    "cityId": "enshi",
+    "area": "scenic",
+    "address": "恩施州·腾龙洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "腾龙洞"
+    ],
+    "reason": "腾龙洞是恩施州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "enshi_s4",
+    "category": "sight",
+    "name": "屏山峡谷",
+    "cityId": "enshi",
+    "area": "scenic",
+    "address": "恩施州·屏山峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "屏山峡谷"
+    ],
+    "reason": "屏山峡谷是恩施州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "enshi_f3",
+    "category": "food",
+    "name": "恩施土家腊肉",
+    "cityId": "enshi",
+    "area": "center",
+    "address": "恩施州·恩施土家腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "恩施土家腊肉"
+    ],
+    "reason": "恩施土家腊肉体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "enshi_f4",
+    "category": "food",
+    "name": "恩施油茶汤",
+    "cityId": "enshi",
+    "area": "center",
+    "address": "恩施州·恩施油茶汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "恩施油茶汤"
+    ],
+    "reason": "恩施油茶汤体现湖北地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "enshi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（恩施州门店）",
+    "cityId": "enshi",
+    "area": "center",
+    "address": "恩施州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhuzhou_s3",
+    "category": "sight",
+    "name": "株洲博物馆",
+    "cityId": "zhuzhou",
+    "area": "scenic",
+    "address": "株洲·株洲博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "株洲博物馆"
+    ],
+    "reason": "株洲博物馆是株洲具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuzhou_s4",
+    "category": "sight",
+    "name": "酒仙湖",
+    "cityId": "zhuzhou",
+    "area": "scenic",
+    "address": "株洲·酒仙湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "酒仙湖"
+    ],
+    "reason": "酒仙湖是株洲具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuzhou_f3",
+    "category": "food",
+    "name": "醴陵焙肉",
+    "cityId": "zhuzhou",
+    "area": "center",
+    "address": "株洲·醴陵焙肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "醴陵焙肉"
+    ],
+    "reason": "醴陵焙肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuzhou_f4",
+    "category": "food",
+    "name": "炎陵黄桃",
+    "cityId": "zhuzhou",
+    "area": "center",
+    "address": "株洲·炎陵黄桃",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "炎陵黄桃"
+    ],
+    "reason": "炎陵黄桃体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（株洲门店）",
+    "cityId": "zhuzhou",
+    "area": "center",
+    "address": "株洲实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xiangtan_s3",
+    "category": "sight",
+    "name": "盘龙大观园",
+    "cityId": "xiangtan",
+    "area": "scenic",
+    "address": "湘潭·盘龙大观园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "盘龙大观园"
+    ],
+    "reason": "盘龙大观园是湘潭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangtan_s4",
+    "category": "sight",
+    "name": "昭山",
+    "cityId": "xiangtan",
+    "area": "scenic",
+    "address": "湘潭·昭山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "昭山"
+    ],
+    "reason": "昭山是湘潭具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangtan_f3",
+    "category": "food",
+    "name": "湘潭湘莲",
+    "cityId": "xiangtan",
+    "area": "center",
+    "address": "湘潭·湘潭湘莲",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "湘潭湘莲"
+    ],
+    "reason": "湘潭湘莲体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangtan_f4",
+    "category": "food",
+    "name": "湘潭灯芯糕",
+    "cityId": "xiangtan",
+    "area": "center",
+    "address": "湘潭·湘潭灯芯糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "湘潭灯芯糕"
+    ],
+    "reason": "湘潭灯芯糕体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangtan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（湘潭门店）",
+    "cityId": "xiangtan",
+    "area": "center",
+    "address": "湘潭实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hengyang_s3",
+    "category": "sight",
+    "name": "回雁峰",
+    "cityId": "hengyang",
+    "area": "scenic",
+    "address": "衡阳·回雁峰",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "回雁峰"
+    ],
+    "reason": "回雁峰是衡阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengyang_s4",
+    "category": "sight",
+    "name": "蔡伦竹海",
+    "cityId": "hengyang",
+    "area": "scenic",
+    "address": "衡阳·蔡伦竹海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "蔡伦竹海"
+    ],
+    "reason": "蔡伦竹海是衡阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengyang_f3",
+    "category": "food",
+    "name": "渣江假羊肉",
+    "cityId": "hengyang",
+    "area": "center",
+    "address": "衡阳·渣江假羊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "渣江假羊肉"
+    ],
+    "reason": "渣江假羊肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengyang_f4",
+    "category": "food",
+    "name": "常宁凉粉",
+    "cityId": "hengyang",
+    "area": "center",
+    "address": "衡阳·常宁凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "常宁凉粉"
+    ],
+    "reason": "常宁凉粉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hengyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（衡阳门店）",
+    "cityId": "hengyang",
+    "area": "center",
+    "address": "衡阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shaoyang_s3",
+    "category": "sight",
+    "name": "南山国家公园",
+    "cityId": "shaoyang",
+    "area": "scenic",
+    "address": "邵阳·南山国家公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南山国家公园"
+    ],
+    "reason": "南山国家公园是邵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoyang_s4",
+    "category": "sight",
+    "name": "白水洞",
+    "cityId": "shaoyang",
+    "area": "scenic",
+    "address": "邵阳·白水洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白水洞"
+    ],
+    "reason": "白水洞是邵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoyang_f3",
+    "category": "food",
+    "name": "邵阳猪血丸子",
+    "cityId": "shaoyang",
+    "area": "center",
+    "address": "邵阳·邵阳猪血丸子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "邵阳猪血丸子"
+    ],
+    "reason": "邵阳猪血丸子体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoyang_f4",
+    "category": "food",
+    "name": "武冈卤铜鹅",
+    "cityId": "shaoyang",
+    "area": "center",
+    "address": "邵阳·武冈卤铜鹅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "武冈卤铜鹅"
+    ],
+    "reason": "武冈卤铜鹅体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（邵阳门店）",
+    "cityId": "shaoyang",
+    "area": "center",
+    "address": "邵阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yueyang_s3",
+    "category": "sight",
+    "name": "张谷英村",
+    "cityId": "yueyang",
+    "area": "scenic",
+    "address": "岳阳·张谷英村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张谷英村"
+    ],
+    "reason": "张谷英村是岳阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yueyang_s4",
+    "category": "sight",
+    "name": "屈子文化园",
+    "cityId": "yueyang",
+    "area": "scenic",
+    "address": "岳阳·屈子文化园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "屈子文化园"
+    ],
+    "reason": "屈子文化园是岳阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yueyang_f3",
+    "category": "food",
+    "name": "平江酱干",
+    "cityId": "yueyang",
+    "area": "center",
+    "address": "岳阳·平江酱干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "平江酱干"
+    ],
+    "reason": "平江酱干体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yueyang_f4",
+    "category": "food",
+    "name": "华容团子",
+    "cityId": "yueyang",
+    "area": "center",
+    "address": "岳阳·华容团子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "华容团子"
+    ],
+    "reason": "华容团子体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yueyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（岳阳门店）",
+    "cityId": "yueyang",
+    "area": "center",
+    "address": "岳阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changde_s3",
+    "category": "sight",
+    "name": "城头山旅游景区",
+    "cityId": "changde",
+    "area": "scenic",
+    "address": "常德·城头山旅游景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "城头山旅游景区"
+    ],
+    "reason": "城头山旅游景区是常德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changde_s4",
+    "category": "sight",
+    "name": "夹山国家森林公园",
+    "cityId": "changde",
+    "area": "scenic",
+    "address": "常德·夹山国家森林公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "夹山国家森林公园"
+    ],
+    "reason": "夹山国家森林公园是常德具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changde_f3",
+    "category": "food",
+    "name": "津市牛肉粉",
+    "cityId": "changde",
+    "area": "center",
+    "address": "常德·津市牛肉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "津市牛肉粉"
+    ],
+    "reason": "津市牛肉粉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changde_f4",
+    "category": "food",
+    "name": "石门肥肠",
+    "cityId": "changde",
+    "area": "center",
+    "address": "常德·石门肥肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石门肥肠"
+    ],
+    "reason": "石门肥肠体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changde_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（常德门店）",
+    "cityId": "changde",
+    "area": "center",
+    "address": "常德实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhangjiajie_s3",
+    "category": "sight",
+    "name": "黄龙洞",
+    "cityId": "zhangjiajie",
+    "area": "scenic",
+    "address": "张家界·黄龙洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黄龙洞"
+    ],
+    "reason": "黄龙洞是张家界具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiajie_s4",
+    "category": "sight",
+    "name": "张家界大峡谷玻璃桥",
+    "cityId": "zhangjiajie",
+    "area": "scenic",
+    "address": "张家界·张家界大峡谷玻璃桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张家界大峡谷玻璃桥"
+    ],
+    "reason": "张家界大峡谷玻璃桥是张家界具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiajie_f3",
+    "category": "food",
+    "name": "岩耳炖土鸡",
+    "cityId": "zhangjiajie",
+    "area": "center",
+    "address": "张家界·岩耳炖土鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "岩耳炖土鸡"
+    ],
+    "reason": "岩耳炖土鸡体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiajie_f4",
+    "category": "food",
+    "name": "张家界葛根粉",
+    "cityId": "zhangjiajie",
+    "area": "center",
+    "address": "张家界·张家界葛根粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "张家界葛根粉"
+    ],
+    "reason": "张家界葛根粉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhangjiajie_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（张家界门店）",
+    "cityId": "zhangjiajie",
+    "area": "center",
+    "address": "张家界实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yiyang_s3",
+    "category": "sight",
+    "name": "山乡巨变清溪村",
+    "cityId": "yiyang",
+    "area": "scenic",
+    "address": "益阳·山乡巨变清溪村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "山乡巨变清溪村"
+    ],
+    "reason": "山乡巨变清溪村是益阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yiyang_s4",
+    "category": "sight",
+    "name": "会龙山",
+    "cityId": "yiyang",
+    "area": "scenic",
+    "address": "益阳·会龙山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "会龙山"
+    ],
+    "reason": "会龙山是益阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yiyang_f3",
+    "category": "food",
+    "name": "南县麻辣肉",
+    "cityId": "yiyang",
+    "area": "center",
+    "address": "益阳·南县麻辣肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南县麻辣肉"
+    ],
+    "reason": "南县麻辣肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yiyang_f4",
+    "category": "food",
+    "name": "安化腊肉",
+    "cityId": "yiyang",
+    "area": "center",
+    "address": "益阳·安化腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安化腊肉"
+    ],
+    "reason": "安化腊肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yiyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（益阳门店）",
+    "cityId": "yiyang",
+    "area": "center",
+    "address": "益阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chenzhou_s3",
+    "category": "sight",
+    "name": "高椅岭",
+    "cityId": "chenzhou",
+    "area": "scenic",
+    "address": "郴州·高椅岭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "高椅岭"
+    ],
+    "reason": "高椅岭是郴州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chenzhou_s4",
+    "category": "sight",
+    "name": "莽山",
+    "cityId": "chenzhou",
+    "area": "scenic",
+    "address": "郴州·莽山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "莽山"
+    ],
+    "reason": "莽山是郴州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chenzhou_f3",
+    "category": "food",
+    "name": "桂阳坛子肉",
+    "cityId": "chenzhou",
+    "area": "center",
+    "address": "郴州·桂阳坛子肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "桂阳坛子肉"
+    ],
+    "reason": "桂阳坛子肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chenzhou_f4",
+    "category": "food",
+    "name": "嘉禾血灌肠",
+    "cityId": "chenzhou",
+    "area": "center",
+    "address": "郴州·嘉禾血灌肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "嘉禾血灌肠"
+    ],
+    "reason": "嘉禾血灌肠体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chenzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（郴州门店）",
+    "cityId": "chenzhou",
+    "area": "center",
+    "address": "郴州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yongzhou_s3",
+    "category": "sight",
+    "name": "零陵古城",
+    "cityId": "yongzhou",
+    "area": "scenic",
+    "address": "永州·零陵古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "零陵古城"
+    ],
+    "reason": "零陵古城是永州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yongzhou_s4",
+    "category": "sight",
+    "name": "浯溪碑林",
+    "cityId": "yongzhou",
+    "area": "scenic",
+    "address": "永州·浯溪碑林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "浯溪碑林"
+    ],
+    "reason": "浯溪碑林是永州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yongzhou_f3",
+    "category": "food",
+    "name": "江永香芋",
+    "cityId": "yongzhou",
+    "area": "center",
+    "address": "永州·江永香芋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "江永香芋"
+    ],
+    "reason": "江永香芋体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yongzhou_f4",
+    "category": "food",
+    "name": "新田血鹅",
+    "cityId": "yongzhou",
+    "area": "center",
+    "address": "永州·新田血鹅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新田血鹅"
+    ],
+    "reason": "新田血鹅体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yongzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（永州门店）",
+    "cityId": "yongzhou",
+    "area": "center",
+    "address": "永州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huaihua_s3",
+    "category": "sight",
+    "name": "黔阳古城",
+    "cityId": "huaihua",
+    "area": "scenic",
+    "address": "怀化·黔阳古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黔阳古城"
+    ],
+    "reason": "黔阳古城是怀化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaihua_s4",
+    "category": "sight",
+    "name": "万佛山",
+    "cityId": "huaihua",
+    "area": "scenic",
+    "address": "怀化·万佛山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "万佛山"
+    ],
+    "reason": "万佛山是怀化具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaihua_f3",
+    "category": "food",
+    "name": "通道侗家腌肉",
+    "cityId": "huaihua",
+    "area": "center",
+    "address": "怀化·通道侗家腌肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "通道侗家腌肉"
+    ],
+    "reason": "通道侗家腌肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaihua_f4",
+    "category": "food",
+    "name": "沅陵晒兰肉",
+    "cityId": "huaihua",
+    "area": "center",
+    "address": "怀化·沅陵晒兰肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沅陵晒兰肉"
+    ],
+    "reason": "沅陵晒兰肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huaihua_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（怀化门店）",
+    "cityId": "huaihua",
+    "area": "center",
+    "address": "怀化实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "loudi_s3",
+    "category": "sight",
+    "name": "曾国藩故居",
+    "cityId": "loudi",
+    "area": "scenic",
+    "address": "娄底·曾国藩故居",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "曾国藩故居"
+    ],
+    "reason": "曾国藩故居是娄底具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "loudi_s4",
+    "category": "sight",
+    "name": "湄江",
+    "cityId": "loudi",
+    "area": "scenic",
+    "address": "娄底·湄江",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "湄江"
+    ],
+    "reason": "湄江是娄底具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "loudi_f3",
+    "category": "food",
+    "name": "娄底雪花丸子",
+    "cityId": "loudi",
+    "area": "center",
+    "address": "娄底·娄底雪花丸子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "娄底雪花丸子"
+    ],
+    "reason": "娄底雪花丸子体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "loudi_f4",
+    "category": "food",
+    "name": "涟源南粉合菜",
+    "cityId": "loudi",
+    "area": "center",
+    "address": "娄底·涟源南粉合菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "涟源南粉合菜"
+    ],
+    "reason": "涟源南粉合菜体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "loudi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（娄底门店）",
+    "cityId": "loudi",
+    "area": "center",
+    "address": "娄底实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xiangxi_s3",
+    "category": "sight",
+    "name": "矮寨大桥",
+    "cityId": "xiangxi",
+    "area": "scenic",
+    "address": "湘西州·矮寨大桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "矮寨大桥"
+    ],
+    "reason": "矮寨大桥是湘西州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangxi_s4",
+    "category": "sight",
+    "name": "老司城遗址",
+    "cityId": "xiangxi",
+    "area": "scenic",
+    "address": "湘西州·老司城遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "老司城遗址"
+    ],
+    "reason": "老司城遗址是湘西州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangxi_f3",
+    "category": "food",
+    "name": "湘西腊肉",
+    "cityId": "xiangxi",
+    "area": "center",
+    "address": "湘西州·湘西腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "湘西腊肉"
+    ],
+    "reason": "湘西腊肉体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangxi_f4",
+    "category": "food",
+    "name": "保靖松花皮蛋",
+    "cityId": "xiangxi",
+    "area": "center",
+    "address": "湘西州·保靖松花皮蛋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "保靖松花皮蛋"
+    ],
+    "reason": "保靖松花皮蛋体现湖南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xiangxi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（湘西州门店）",
+    "cityId": "xiangxi",
+    "area": "center",
+    "address": "湘西州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shenzhen_s3",
+    "category": "sight",
+    "name": "莲花山公园",
+    "cityId": "shenzhen",
+    "area": "scenic",
+    "address": "深圳·莲花山公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "莲花山公园"
+    ],
+    "reason": "莲花山公园是深圳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenzhen_s4",
+    "category": "sight",
+    "name": "深圳博物馆",
+    "cityId": "shenzhen",
+    "area": "scenic",
+    "address": "深圳·深圳博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "深圳博物馆"
+    ],
+    "reason": "深圳博物馆是深圳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenzhen_f3",
+    "category": "food",
+    "name": "光明乳鸽",
+    "cityId": "shenzhen",
+    "area": "center",
+    "address": "深圳·光明乳鸽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "光明乳鸽"
+    ],
+    "reason": "光明乳鸽体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenzhen_f4",
+    "category": "food",
+    "name": "南澳海胆粽",
+    "cityId": "shenzhen",
+    "area": "center",
+    "address": "深圳·南澳海胆粽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南澳海胆粽"
+    ],
+    "reason": "南澳海胆粽体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shenzhen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（深圳门店）",
+    "cityId": "shenzhen",
+    "area": "center",
+    "address": "深圳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhuhai_s3",
+    "category": "sight",
+    "name": "圆明新园",
+    "cityId": "zhuhai",
+    "area": "scenic",
+    "address": "珠海·圆明新园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "圆明新园"
+    ],
+    "reason": "圆明新园是珠海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuhai_s4",
+    "category": "sight",
+    "name": "外伶仃岛",
+    "cityId": "zhuhai",
+    "area": "scenic",
+    "address": "珠海·外伶仃岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "外伶仃岛"
+    ],
+    "reason": "外伶仃岛是珠海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuhai_f3",
+    "category": "food",
+    "name": "斗门禾虫",
+    "cityId": "zhuhai",
+    "area": "center",
+    "address": "珠海·斗门禾虫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "斗门禾虫"
+    ],
+    "reason": "斗门禾虫体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuhai_f4",
+    "category": "food",
+    "name": "唐家茶果",
+    "cityId": "zhuhai",
+    "area": "center",
+    "address": "珠海·唐家茶果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "唐家茶果"
+    ],
+    "reason": "唐家茶果体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhuhai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（珠海门店）",
+    "cityId": "zhuhai",
+    "area": "center",
+    "address": "珠海实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shantou_s3",
+    "category": "sight",
+    "name": "陈慈黉故居",
+    "cityId": "shantou",
+    "area": "scenic",
+    "address": "汕头·陈慈黉故居",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "陈慈黉故居"
+    ],
+    "reason": "陈慈黉故居是汕头具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shantou_s4",
+    "category": "sight",
+    "name": "礐石风景区",
+    "cityId": "shantou",
+    "area": "scenic",
+    "address": "汕头·礐石风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "礐石风景区"
+    ],
+    "reason": "礐石风景区是汕头具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shantou_f3",
+    "category": "food",
+    "name": "汕头牛肉丸",
+    "cityId": "shantou",
+    "area": "center",
+    "address": "汕头·汕头牛肉丸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汕头牛肉丸"
+    ],
+    "reason": "汕头牛肉丸体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shantou_f4",
+    "category": "food",
+    "name": "达濠鱼丸",
+    "cityId": "shantou",
+    "area": "center",
+    "address": "汕头·达濠鱼丸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "达濠鱼丸"
+    ],
+    "reason": "达濠鱼丸体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shantou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（汕头门店）",
+    "cityId": "shantou",
+    "area": "center",
+    "address": "汕头实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "foshan_s3",
+    "category": "sight",
+    "name": "清晖园",
+    "cityId": "foshan",
+    "area": "scenic",
+    "address": "佛山·清晖园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "清晖园"
+    ],
+    "reason": "清晖园是佛山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "foshan_s4",
+    "category": "sight",
+    "name": "南风古灶",
+    "cityId": "foshan",
+    "area": "scenic",
+    "address": "佛山·南风古灶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南风古灶"
+    ],
+    "reason": "南风古灶是佛山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "foshan_f3",
+    "category": "food",
+    "name": "佛山扎蹄",
+    "cityId": "foshan",
+    "area": "center",
+    "address": "佛山·佛山扎蹄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "佛山扎蹄"
+    ],
+    "reason": "佛山扎蹄体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "foshan_f4",
+    "category": "food",
+    "name": "均安蒸猪",
+    "cityId": "foshan",
+    "area": "center",
+    "address": "佛山·均安蒸猪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "均安蒸猪"
+    ],
+    "reason": "均安蒸猪体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "foshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（佛山门店）",
+    "cityId": "foshan",
+    "area": "center",
+    "address": "佛山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shaoguan_s3",
+    "category": "sight",
+    "name": "广东大峡谷",
+    "cityId": "shaoguan",
+    "area": "scenic",
+    "address": "韶关·广东大峡谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "广东大峡谷"
+    ],
+    "reason": "广东大峡谷是韶关具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoguan_s4",
+    "category": "sight",
+    "name": "珠玑古巷",
+    "cityId": "shaoguan",
+    "area": "scenic",
+    "address": "韶关·珠玑古巷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "珠玑古巷"
+    ],
+    "reason": "珠玑古巷是韶关具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoguan_f3",
+    "category": "food",
+    "name": "韶关冷水猪肚",
+    "cityId": "shaoguan",
+    "area": "center",
+    "address": "韶关·韶关冷水猪肚",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "韶关冷水猪肚"
+    ],
+    "reason": "韶关冷水猪肚体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoguan_f4",
+    "category": "food",
+    "name": "乐昌芋头",
+    "cityId": "shaoguan",
+    "area": "center",
+    "address": "韶关·乐昌芋头",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乐昌芋头"
+    ],
+    "reason": "乐昌芋头体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shaoguan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（韶关门店）",
+    "cityId": "shaoguan",
+    "area": "center",
+    "address": "韶关实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhanjiang_s3",
+    "category": "sight",
+    "name": "金沙湾",
+    "cityId": "zhanjiang",
+    "area": "scenic",
+    "address": "湛江·金沙湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金沙湾"
+    ],
+    "reason": "金沙湾是湛江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhanjiang_s4",
+    "category": "sight",
+    "name": "特呈岛",
+    "cityId": "zhanjiang",
+    "area": "scenic",
+    "address": "湛江·特呈岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "特呈岛"
+    ],
+    "reason": "特呈岛是湛江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhanjiang_f3",
+    "category": "food",
+    "name": "湛江沙虫",
+    "cityId": "zhanjiang",
+    "area": "center",
+    "address": "湛江·湛江沙虫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "湛江沙虫"
+    ],
+    "reason": "湛江沙虫体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhanjiang_f4",
+    "category": "food",
+    "name": "吴川月饼",
+    "cityId": "zhanjiang",
+    "area": "center",
+    "address": "湛江·吴川月饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "吴川月饼"
+    ],
+    "reason": "吴川月饼体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhanjiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（湛江门店）",
+    "cityId": "zhanjiang",
+    "area": "center",
+    "address": "湛江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhaoqing_s3",
+    "category": "sight",
+    "name": "肇庆宋城墙",
+    "cityId": "zhaoqing",
+    "area": "scenic",
+    "address": "肇庆·肇庆宋城墙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "肇庆宋城墙"
+    ],
+    "reason": "肇庆宋城墙是肇庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaoqing_s4",
+    "category": "sight",
+    "name": "悦城龙母祖庙",
+    "cityId": "zhaoqing",
+    "area": "scenic",
+    "address": "肇庆·悦城龙母祖庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "悦城龙母祖庙"
+    ],
+    "reason": "悦城龙母祖庙是肇庆具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaoqing_f3",
+    "category": "food",
+    "name": "四会茶油鸡",
+    "cityId": "zhaoqing",
+    "area": "center",
+    "address": "肇庆·四会茶油鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "四会茶油鸡"
+    ],
+    "reason": "四会茶油鸡体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaoqing_f4",
+    "category": "food",
+    "name": "广宁云吞",
+    "cityId": "zhaoqing",
+    "area": "center",
+    "address": "肇庆·广宁云吞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "广宁云吞"
+    ],
+    "reason": "广宁云吞体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaoqing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（肇庆门店）",
+    "cityId": "zhaoqing",
+    "area": "center",
+    "address": "肇庆实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jiangmen_s3",
+    "category": "sight",
+    "name": "圭峰山",
+    "cityId": "jiangmen",
+    "area": "scenic",
+    "address": "江门·圭峰山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "圭峰山"
+    ],
+    "reason": "圭峰山是江门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiangmen_s4",
+    "category": "sight",
+    "name": "赤坎华侨古镇",
+    "cityId": "jiangmen",
+    "area": "scenic",
+    "address": "江门·赤坎华侨古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "赤坎华侨古镇"
+    ],
+    "reason": "赤坎华侨古镇是江门具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiangmen_f3",
+    "category": "food",
+    "name": "台山黄鳝饭",
+    "cityId": "jiangmen",
+    "area": "center",
+    "address": "江门·台山黄鳝饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "台山黄鳝饭"
+    ],
+    "reason": "台山黄鳝饭体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiangmen_f4",
+    "category": "food",
+    "name": "恩平濑粉",
+    "cityId": "jiangmen",
+    "area": "center",
+    "address": "江门·恩平濑粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "恩平濑粉"
+    ],
+    "reason": "恩平濑粉体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jiangmen_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（江门门店）",
+    "cityId": "jiangmen",
+    "area": "center",
+    "address": "江门实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "maoming_s3",
+    "category": "sight",
+    "name": "浪漫海岸",
+    "cityId": "maoming",
+    "area": "scenic",
+    "address": "茂名·浪漫海岸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "浪漫海岸"
+    ],
+    "reason": "浪漫海岸是茂名具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maoming_s4",
+    "category": "sight",
+    "name": "高州根子荔枝文化旅游区",
+    "cityId": "maoming",
+    "area": "scenic",
+    "address": "茂名·高州根子荔枝文化旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "高州根子荔枝文化旅游区"
+    ],
+    "reason": "高州根子荔枝文化旅游区是茂名具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maoming_f3",
+    "category": "food",
+    "name": "化州糖水",
+    "cityId": "maoming",
+    "area": "center",
+    "address": "茂名·化州糖水",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "化州糖水"
+    ],
+    "reason": "化州糖水体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maoming_f4",
+    "category": "food",
+    "name": "电城蚝炸",
+    "cityId": "maoming",
+    "area": "center",
+    "address": "茂名·电城蚝炸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "电城蚝炸"
+    ],
+    "reason": "电城蚝炸体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "maoming_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（茂名门店）",
+    "cityId": "maoming",
+    "area": "center",
+    "address": "茂名实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "huizhou_s3",
+    "category": "sight",
+    "name": "双月湾",
+    "cityId": "huizhou",
+    "area": "scenic",
+    "address": "惠州·双月湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "双月湾"
+    ],
+    "reason": "双月湾是惠州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huizhou_s4",
+    "category": "sight",
+    "name": "巽寮湾",
+    "cityId": "huizhou",
+    "area": "scenic",
+    "address": "惠州·巽寮湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巽寮湾"
+    ],
+    "reason": "巽寮湾是惠州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huizhou_f3",
+    "category": "food",
+    "name": "龙门胡须鸡",
+    "cityId": "huizhou",
+    "area": "center",
+    "address": "惠州·龙门胡须鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙门胡须鸡"
+    ],
+    "reason": "龙门胡须鸡体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huizhou_f4",
+    "category": "food",
+    "name": "博罗酥醪菜",
+    "cityId": "huizhou",
+    "area": "center",
+    "address": "惠州·博罗酥醪菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "博罗酥醪菜"
+    ],
+    "reason": "博罗酥醪菜体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "huizhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（惠州门店）",
+    "cityId": "huizhou",
+    "area": "center",
+    "address": "惠州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "meizhou_s3",
+    "category": "sight",
+    "name": "叶剑英纪念园",
+    "cityId": "meizhou",
+    "area": "scenic",
+    "address": "梅州·叶剑英纪念园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "叶剑英纪念园"
+    ],
+    "reason": "叶剑英纪念园是梅州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meizhou_s4",
+    "category": "sight",
+    "name": "桥溪古韵",
+    "cityId": "meizhou",
+    "area": "scenic",
+    "address": "梅州·桥溪古韵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "桥溪古韵"
+    ],
+    "reason": "桥溪古韵是梅州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meizhou_f3",
+    "category": "food",
+    "name": "客家酿豆腐",
+    "cityId": "meizhou",
+    "area": "center",
+    "address": "梅州·客家酿豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "客家酿豆腐"
+    ],
+    "reason": "客家酿豆腐体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meizhou_f4",
+    "category": "food",
+    "name": "梅州仙人粄",
+    "cityId": "meizhou",
+    "area": "center",
+    "address": "梅州·梅州仙人粄",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "梅州仙人粄"
+    ],
+    "reason": "梅州仙人粄体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meizhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（梅州门店）",
+    "cityId": "meizhou",
+    "area": "center",
+    "address": "梅州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shanwei_s3",
+    "category": "sight",
+    "name": "玄武山",
+    "cityId": "shanwei",
+    "area": "scenic",
+    "address": "汕尾·玄武山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玄武山"
+    ],
+    "reason": "玄武山是汕尾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shanwei_s4",
+    "category": "sight",
+    "name": "凤山祖庙",
+    "cityId": "shanwei",
+    "area": "scenic",
+    "address": "汕尾·凤山祖庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "凤山祖庙"
+    ],
+    "reason": "凤山祖庙是汕尾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shanwei_f3",
+    "category": "food",
+    "name": "汕尾菜茶",
+    "cityId": "shanwei",
+    "area": "center",
+    "address": "汕尾·汕尾菜茶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汕尾菜茶"
+    ],
+    "reason": "汕尾菜茶体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shanwei_f4",
+    "category": "food",
+    "name": "陆丰咸茶",
+    "cityId": "shanwei",
+    "area": "center",
+    "address": "汕尾·陆丰咸茶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "陆丰咸茶"
+    ],
+    "reason": "陆丰咸茶体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shanwei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（汕尾门店）",
+    "cityId": "shanwei",
+    "area": "center",
+    "address": "汕尾实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "heyuan_s3",
+    "category": "sight",
+    "name": "巴伐利亚庄园",
+    "cityId": "heyuan",
+    "area": "scenic",
+    "address": "河源·巴伐利亚庄园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴伐利亚庄园"
+    ],
+    "reason": "巴伐利亚庄园是河源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heyuan_s4",
+    "category": "sight",
+    "name": "霍山",
+    "cityId": "heyuan",
+    "area": "scenic",
+    "address": "河源·霍山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "霍山"
+    ],
+    "reason": "霍山是河源具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heyuan_f3",
+    "category": "food",
+    "name": "紫金八刀汤",
+    "cityId": "heyuan",
+    "area": "center",
+    "address": "河源·紫金八刀汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "紫金八刀汤"
+    ],
+    "reason": "紫金八刀汤体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heyuan_f4",
+    "category": "food",
+    "name": "龙川牛筋糕",
+    "cityId": "heyuan",
+    "area": "center",
+    "address": "河源·龙川牛筋糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙川牛筋糕"
+    ],
+    "reason": "龙川牛筋糕体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "heyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（河源门店）",
+    "cityId": "heyuan",
+    "area": "center",
+    "address": "河源实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yangjiang_s3",
+    "category": "sight",
+    "name": "凌霄岩",
+    "cityId": "yangjiang",
+    "area": "scenic",
+    "address": "阳江·凌霄岩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "凌霄岩"
+    ],
+    "reason": "凌霄岩是阳江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangjiang_s4",
+    "category": "sight",
+    "name": "春湾石林",
+    "cityId": "yangjiang",
+    "area": "scenic",
+    "address": "阳江·春湾石林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "春湾石林"
+    ],
+    "reason": "春湾石林是阳江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangjiang_f3",
+    "category": "food",
+    "name": "阳江豆豉",
+    "cityId": "yangjiang",
+    "area": "center",
+    "address": "阳江·阳江豆豉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阳江豆豉"
+    ],
+    "reason": "阳江豆豉体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangjiang_f4",
+    "category": "food",
+    "name": "春砂仁排骨",
+    "cityId": "yangjiang",
+    "area": "center",
+    "address": "阳江·春砂仁排骨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "春砂仁排骨"
+    ],
+    "reason": "春砂仁排骨体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yangjiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阳江门店）",
+    "cityId": "yangjiang",
+    "area": "center",
+    "address": "阳江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qingyuan_s3",
+    "category": "sight",
+    "name": "连州地下河",
+    "cityId": "qingyuan",
+    "area": "scenic",
+    "address": "清远·连州地下河",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "连州地下河"
+    ],
+    "reason": "连州地下河是清远具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyuan_s4",
+    "category": "sight",
+    "name": "千年瑶寨",
+    "cityId": "qingyuan",
+    "area": "scenic",
+    "address": "清远·千年瑶寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千年瑶寨"
+    ],
+    "reason": "千年瑶寨是清远具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyuan_f3",
+    "category": "food",
+    "name": "洲心烧肉",
+    "cityId": "qingyuan",
+    "area": "center",
+    "address": "清远·洲心烧肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洲心烧肉"
+    ],
+    "reason": "洲心烧肉体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyuan_f4",
+    "category": "food",
+    "name": "清远刀切糍",
+    "cityId": "qingyuan",
+    "area": "center",
+    "address": "清远·清远刀切糍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "清远刀切糍"
+    ],
+    "reason": "清远刀切糍体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qingyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（清远门店）",
+    "cityId": "qingyuan",
+    "area": "center",
+    "address": "清远实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dongguan_s3",
+    "category": "sight",
+    "name": "松山湖",
+    "cityId": "dongguan",
+    "area": "scenic",
+    "address": "东莞·松山湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "松山湖"
+    ],
+    "reason": "松山湖是东莞具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongguan_s4",
+    "category": "sight",
+    "name": "南社明清古村落",
+    "cityId": "dongguan",
+    "area": "scenic",
+    "address": "东莞·南社明清古村落",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南社明清古村落"
+    ],
+    "reason": "南社明清古村落是东莞具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongguan_f3",
+    "category": "food",
+    "name": "石龙麦芽糖",
+    "cityId": "dongguan",
+    "area": "center",
+    "address": "东莞·石龙麦芽糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石龙麦芽糖"
+    ],
+    "reason": "石龙麦芽糖体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongguan_f4",
+    "category": "food",
+    "name": "白沙油鸭",
+    "cityId": "dongguan",
+    "area": "center",
+    "address": "东莞·白沙油鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "白沙油鸭"
+    ],
+    "reason": "白沙油鸭体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dongguan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（东莞门店）",
+    "cityId": "dongguan",
+    "area": "center",
+    "address": "东莞实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhongshan_s3",
+    "category": "sight",
+    "name": "岐江公园",
+    "cityId": "zhongshan",
+    "area": "scenic",
+    "address": "中山·岐江公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "岐江公园"
+    ],
+    "reason": "岐江公园是中山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongshan_s4",
+    "category": "sight",
+    "name": "中山影视城",
+    "cityId": "zhongshan",
+    "area": "scenic",
+    "address": "中山·中山影视城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中山影视城"
+    ],
+    "reason": "中山影视城是中山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongshan_f3",
+    "category": "food",
+    "name": "小榄菊花肉",
+    "cityId": "zhongshan",
+    "area": "center",
+    "address": "中山·小榄菊花肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "小榄菊花肉"
+    ],
+    "reason": "小榄菊花肉体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongshan_f4",
+    "category": "food",
+    "name": "三乡濑粉",
+    "cityId": "zhongshan",
+    "area": "center",
+    "address": "中山·三乡濑粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三乡濑粉"
+    ],
+    "reason": "三乡濑粉体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（中山门店）",
+    "cityId": "zhongshan",
+    "area": "center",
+    "address": "中山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chaozhou_s3",
+    "category": "sight",
+    "name": "韩文公祠",
+    "cityId": "chaozhou",
+    "area": "scenic",
+    "address": "潮州·韩文公祠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "韩文公祠"
+    ],
+    "reason": "韩文公祠是潮州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaozhou_s4",
+    "category": "sight",
+    "name": "龙湖古寨",
+    "cityId": "chaozhou",
+    "area": "scenic",
+    "address": "潮州·龙湖古寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙湖古寨"
+    ],
+    "reason": "龙湖古寨是潮州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaozhou_f3",
+    "category": "food",
+    "name": "潮州蚝烙",
+    "cityId": "chaozhou",
+    "area": "center",
+    "address": "潮州·潮州蚝烙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "潮州蚝烙"
+    ],
+    "reason": "潮州蚝烙体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaozhou_f4",
+    "category": "food",
+    "name": "潮州鸭母捻",
+    "cityId": "chaozhou",
+    "area": "center",
+    "address": "潮州·潮州鸭母捻",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "潮州鸭母捻"
+    ],
+    "reason": "潮州鸭母捻体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chaozhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（潮州门店）",
+    "cityId": "chaozhou",
+    "area": "center",
+    "address": "潮州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "jieyang_s3",
+    "category": "sight",
+    "name": "揭阳楼",
+    "cityId": "jieyang",
+    "area": "scenic",
+    "address": "揭阳·揭阳楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "揭阳楼"
+    ],
+    "reason": "揭阳楼是揭阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jieyang_s4",
+    "category": "sight",
+    "name": "德安里",
+    "cityId": "jieyang",
+    "area": "scenic",
+    "address": "揭阳·德安里",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "德安里"
+    ],
+    "reason": "德安里是揭阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jieyang_f3",
+    "category": "food",
+    "name": "揭西擂茶",
+    "cityId": "jieyang",
+    "area": "center",
+    "address": "揭阳·揭西擂茶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "揭西擂茶"
+    ],
+    "reason": "揭西擂茶体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jieyang_f4",
+    "category": "food",
+    "name": "隆江猪脚",
+    "cityId": "jieyang",
+    "area": "center",
+    "address": "揭阳·隆江猪脚",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "隆江猪脚"
+    ],
+    "reason": "隆江猪脚体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "jieyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（揭阳门店）",
+    "cityId": "jieyang",
+    "area": "center",
+    "address": "揭阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yunfu_s3",
+    "category": "sight",
+    "name": "国恩寺",
+    "cityId": "yunfu",
+    "area": "scenic",
+    "address": "云浮·国恩寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "国恩寺"
+    ],
+    "reason": "国恩寺是云浮具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yunfu_s4",
+    "category": "sight",
+    "name": "天露山",
+    "cityId": "yunfu",
+    "area": "scenic",
+    "address": "云浮·天露山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天露山"
+    ],
+    "reason": "天露山是云浮具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yunfu_f3",
+    "category": "food",
+    "name": "新兴裹蒸粽",
+    "cityId": "yunfu",
+    "area": "center",
+    "address": "云浮·新兴裹蒸粽",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "新兴裹蒸粽"
+    ],
+    "reason": "新兴裹蒸粽体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yunfu_f4",
+    "category": "food",
+    "name": "郁南无核黄皮",
+    "cityId": "yunfu",
+    "area": "center",
+    "address": "云浮·郁南无核黄皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "郁南无核黄皮"
+    ],
+    "reason": "郁南无核黄皮体现广东地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yunfu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（云浮门店）",
+    "cityId": "yunfu",
+    "area": "center",
+    "address": "云浮实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nanning_s3",
+    "category": "sight",
+    "name": "南宁孔庙",
+    "cityId": "nanning",
+    "area": "scenic",
+    "address": "南宁·南宁孔庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南宁孔庙"
+    ],
+    "reason": "南宁孔庙是南宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanning_s4",
+    "category": "sight",
+    "name": "扬美古镇",
+    "cityId": "nanning",
+    "area": "scenic",
+    "address": "南宁·扬美古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "扬美古镇"
+    ],
+    "reason": "扬美古镇是南宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanning_f3",
+    "category": "food",
+    "name": "南宁粉饺",
+    "cityId": "nanning",
+    "area": "center",
+    "address": "南宁·南宁粉饺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南宁粉饺"
+    ],
+    "reason": "南宁粉饺体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanning_f4",
+    "category": "food",
+    "name": "南宁生榨米粉",
+    "cityId": "nanning",
+    "area": "center",
+    "address": "南宁·南宁生榨米粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南宁生榨米粉"
+    ],
+    "reason": "南宁生榨米粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanning_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南宁门店）",
+    "cityId": "nanning",
+    "area": "center",
+    "address": "南宁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liuzhou_s3",
+    "category": "sight",
+    "name": "程阳八寨",
+    "cityId": "liuzhou",
+    "area": "scenic",
+    "address": "柳州·程阳八寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "程阳八寨"
+    ],
+    "reason": "程阳八寨是柳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liuzhou_s4",
+    "category": "sight",
+    "name": "中渡古镇",
+    "cityId": "liuzhou",
+    "area": "scenic",
+    "address": "柳州·中渡古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中渡古镇"
+    ],
+    "reason": "中渡古镇是柳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liuzhou_f3",
+    "category": "food",
+    "name": "融安滤粉",
+    "cityId": "liuzhou",
+    "area": "center",
+    "address": "柳州·融安滤粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "融安滤粉"
+    ],
+    "reason": "融安滤粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liuzhou_f4",
+    "category": "food",
+    "name": "柳城云片糕",
+    "cityId": "liuzhou",
+    "area": "center",
+    "address": "柳州·柳城云片糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "柳城云片糕"
+    ],
+    "reason": "柳城云片糕体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（柳州门店）",
+    "cityId": "liuzhou",
+    "area": "center",
+    "address": "柳州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guilin_s3",
+    "category": "sight",
+    "name": "靖江王城",
+    "cityId": "guilin",
+    "area": "scenic",
+    "address": "桂林·靖江王城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "靖江王城"
+    ],
+    "reason": "靖江王城是桂林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guilin_s4",
+    "category": "sight",
+    "name": "龙脊梯田",
+    "cityId": "guilin",
+    "area": "scenic",
+    "address": "桂林·龙脊梯田",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙脊梯田"
+    ],
+    "reason": "龙脊梯田是桂林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guilin_f3",
+    "category": "food",
+    "name": "荔浦芋扣肉",
+    "cityId": "guilin",
+    "area": "center",
+    "address": "桂林·荔浦芋扣肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "荔浦芋扣肉"
+    ],
+    "reason": "荔浦芋扣肉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guilin_f4",
+    "category": "food",
+    "name": "全州醋血鸭",
+    "cityId": "guilin",
+    "area": "center",
+    "address": "桂林·全州醋血鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "全州醋血鸭"
+    ],
+    "reason": "全州醋血鸭体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guilin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（桂林门店）",
+    "cityId": "guilin",
+    "area": "center",
+    "address": "桂林实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuzhou_s3",
+    "category": "sight",
+    "name": "梧州龙母庙",
+    "cityId": "wuzhou",
+    "area": "oldtown",
+    "address": "梧州·梧州龙母庙",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "梧州龙母庙"
+    ],
+    "reason": "梧州龙母庙是梧州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhou_s4",
+    "category": "sight",
+    "name": "石表山",
+    "cityId": "wuzhou",
+    "area": "oldtown",
+    "address": "梧州·石表山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "石表山"
+    ],
+    "reason": "石表山是梧州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhou_f3",
+    "category": "food",
+    "name": "冰泉豆浆",
+    "cityId": "wuzhou",
+    "area": "oldtown",
+    "address": "梧州·冰泉豆浆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "冰泉豆浆"
+    ],
+    "reason": "冰泉豆浆体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhou_f4",
+    "category": "food",
+    "name": "岑溪古典鸡",
+    "cityId": "wuzhou",
+    "area": "oldtown",
+    "address": "梧州·岑溪古典鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "岑溪古典鸡"
+    ],
+    "reason": "岑溪古典鸡体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（梧州门店）",
+    "cityId": "wuzhou",
+    "area": "oldtown",
+    "address": "梧州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "beihai_s3",
+    "category": "sight",
+    "name": "涠洲岛",
+    "cityId": "beihai",
+    "area": "scenic",
+    "address": "北海·涠洲岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "涠洲岛"
+    ],
+    "reason": "涠洲岛是北海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "beihai_s4",
+    "category": "sight",
+    "name": "金海湾红树林",
+    "cityId": "beihai",
+    "area": "scenic",
+    "address": "北海·金海湾红树林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金海湾红树林"
+    ],
+    "reason": "金海湾红树林是北海具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "beihai_f3",
+    "category": "food",
+    "name": "沙蟹汁豆角",
+    "cityId": "beihai",
+    "area": "center",
+    "address": "北海·沙蟹汁豆角",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "沙蟹汁豆角"
+    ],
+    "reason": "沙蟹汁豆角体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "beihai_f4",
+    "category": "food",
+    "name": "合浦大月饼",
+    "cityId": "beihai",
+    "area": "center",
+    "address": "北海·合浦大月饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "合浦大月饼"
+    ],
+    "reason": "合浦大月饼体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "beihai_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（北海门店）",
+    "cityId": "beihai",
+    "area": "center",
+    "address": "北海实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "fangchenggang_s3",
+    "category": "sight",
+    "name": "白浪滩",
+    "cityId": "fangchenggang",
+    "area": "scenic",
+    "address": "防城港·白浪滩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白浪滩"
+    ],
+    "reason": "白浪滩是防城港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fangchenggang_s4",
+    "category": "sight",
+    "name": "十万大山",
+    "cityId": "fangchenggang",
+    "area": "scenic",
+    "address": "防城港·十万大山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "十万大山"
+    ],
+    "reason": "十万大山是防城港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fangchenggang_f3",
+    "category": "food",
+    "name": "京族风吹饼",
+    "cityId": "fangchenggang",
+    "area": "scenic",
+    "address": "防城港·京族风吹饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "京族风吹饼"
+    ],
+    "reason": "京族风吹饼体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fangchenggang_f4",
+    "category": "food",
+    "name": "防城卷粉",
+    "cityId": "fangchenggang",
+    "area": "scenic",
+    "address": "防城港·防城卷粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "防城卷粉"
+    ],
+    "reason": "防城卷粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "fangchenggang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（防城港门店）",
+    "cityId": "fangchenggang",
+    "area": "scenic",
+    "address": "防城港实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qinzhou_s3",
+    "category": "sight",
+    "name": "刘永福故居",
+    "cityId": "qinzhou",
+    "area": "scenic",
+    "address": "钦州·刘永福故居",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "刘永福故居"
+    ],
+    "reason": "刘永福故居是钦州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinzhou_s4",
+    "category": "sight",
+    "name": "八寨沟",
+    "cityId": "qinzhou",
+    "area": "scenic",
+    "address": "钦州·八寨沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "八寨沟"
+    ],
+    "reason": "八寨沟是钦州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinzhou_f3",
+    "category": "food",
+    "name": "小董麻通",
+    "cityId": "qinzhou",
+    "area": "center",
+    "address": "钦州·小董麻通",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "小董麻通"
+    ],
+    "reason": "小董麻通体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinzhou_f4",
+    "category": "food",
+    "name": "灵山粉利",
+    "cityId": "qinzhou",
+    "area": "center",
+    "address": "钦州·灵山粉利",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "灵山粉利"
+    ],
+    "reason": "灵山粉利体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qinzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（钦州门店）",
+    "cityId": "qinzhou",
+    "area": "center",
+    "address": "钦州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guigang_s3",
+    "category": "sight",
+    "name": "龙潭国家森林公园",
+    "cityId": "guigang",
+    "area": "scenic",
+    "address": "贵港·龙潭国家森林公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙潭国家森林公园"
+    ],
+    "reason": "龙潭国家森林公园是贵港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guigang_s4",
+    "category": "sight",
+    "name": "太平天国金田起义旧址",
+    "cityId": "guigang",
+    "area": "scenic",
+    "address": "贵港·太平天国金田起义旧址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "太平天国金田起义旧址"
+    ],
+    "reason": "太平天国金田起义旧址是贵港具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guigang_f3",
+    "category": "food",
+    "name": "桥圩鸭肉粉",
+    "cityId": "guigang",
+    "area": "center",
+    "address": "贵港·桥圩鸭肉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "桥圩鸭肉粉"
+    ],
+    "reason": "桥圩鸭肉粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guigang_f4",
+    "category": "food",
+    "name": "社坡腐竹",
+    "cityId": "guigang",
+    "area": "center",
+    "address": "贵港·社坡腐竹",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "社坡腐竹"
+    ],
+    "reason": "社坡腐竹体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guigang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（贵港门店）",
+    "cityId": "guigang",
+    "area": "center",
+    "address": "贵港实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yulin_gx_s3",
+    "category": "sight",
+    "name": "大容山",
+    "cityId": "yulin_gx",
+    "area": "scenic",
+    "address": "玉林·大容山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大容山"
+    ],
+    "reason": "大容山是玉林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_gx_s4",
+    "category": "sight",
+    "name": "都峤山",
+    "cityId": "yulin_gx",
+    "area": "scenic",
+    "address": "玉林·都峤山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "都峤山"
+    ],
+    "reason": "都峤山是玉林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_gx_f3",
+    "category": "food",
+    "name": "玉林生料粉",
+    "cityId": "yulin_gx",
+    "area": "center",
+    "address": "玉林·玉林生料粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "玉林生料粉"
+    ],
+    "reason": "玉林生料粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_gx_f4",
+    "category": "food",
+    "name": "陆川猪扣肉",
+    "cityId": "yulin_gx",
+    "area": "center",
+    "address": "玉林·陆川猪扣肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "陆川猪扣肉"
+    ],
+    "reason": "陆川猪扣肉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_gx_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（玉林门店）",
+    "cityId": "yulin_gx",
+    "area": "center",
+    "address": "玉林实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baise_s3",
+    "category": "sight",
+    "name": "乐业大石围天坑",
+    "cityId": "baise",
+    "area": "scenic",
+    "address": "百色·乐业大石围天坑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "乐业大石围天坑"
+    ],
+    "reason": "乐业大石围天坑是百色具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baise_s4",
+    "category": "sight",
+    "name": "旧州古城",
+    "cityId": "baise",
+    "area": "scenic",
+    "address": "百色·旧州古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "旧州古城"
+    ],
+    "reason": "旧州古城是百色具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baise_f3",
+    "category": "food",
+    "name": "隆林黑山羊",
+    "cityId": "baise",
+    "area": "center",
+    "address": "百色·隆林黑山羊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "隆林黑山羊"
+    ],
+    "reason": "隆林黑山羊体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baise_f4",
+    "category": "food",
+    "name": "田东七里香猪",
+    "cityId": "baise",
+    "area": "center",
+    "address": "百色·田东七里香猪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "田东七里香猪"
+    ],
+    "reason": "田东七里香猪体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baise_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（百色门店）",
+    "cityId": "baise",
+    "area": "center",
+    "address": "百色实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hezhou_s3",
+    "category": "sight",
+    "name": "玉石林",
+    "cityId": "hezhou",
+    "area": "scenic",
+    "address": "贺州·玉石林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玉石林"
+    ],
+    "reason": "玉石林是贺州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hezhou_s4",
+    "category": "sight",
+    "name": "十八水原生态景区",
+    "cityId": "hezhou",
+    "area": "scenic",
+    "address": "贺州·十八水原生态景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "十八水原生态景区"
+    ],
+    "reason": "十八水原生态景区是贺州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hezhou_f3",
+    "category": "food",
+    "name": "贺州牛肠酸",
+    "cityId": "hezhou",
+    "area": "scenic",
+    "address": "贺州·贺州牛肠酸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贺州牛肠酸"
+    ],
+    "reason": "贺州牛肠酸体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hezhou_f4",
+    "category": "food",
+    "name": "黄田扣肉",
+    "cityId": "hezhou",
+    "area": "scenic",
+    "address": "贺州·黄田扣肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黄田扣肉"
+    ],
+    "reason": "黄田扣肉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hezhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（贺州门店）",
+    "cityId": "hezhou",
+    "area": "scenic",
+    "address": "贺州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hechi_s3",
+    "category": "sight",
+    "name": "巴马长寿村",
+    "cityId": "hechi",
+    "area": "scenic",
+    "address": "河池·巴马长寿村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴马长寿村"
+    ],
+    "reason": "巴马长寿村是河池具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hechi_s4",
+    "category": "sight",
+    "name": "宜州下枧河",
+    "cityId": "hechi",
+    "area": "scenic",
+    "address": "河池·宜州下枧河",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宜州下枧河"
+    ],
+    "reason": "宜州下枧河是河池具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hechi_f3",
+    "category": "food",
+    "name": "河池煮粉",
+    "cityId": "hechi",
+    "area": "scenic",
+    "address": "河池·河池煮粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "河池煮粉"
+    ],
+    "reason": "河池煮粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hechi_f4",
+    "category": "food",
+    "name": "环江香牛",
+    "cityId": "hechi",
+    "area": "scenic",
+    "address": "河池·环江香牛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "环江香牛"
+    ],
+    "reason": "环江香牛体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hechi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（河池门店）",
+    "cityId": "hechi",
+    "area": "scenic",
+    "address": "河池实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "laibin_s3",
+    "category": "sight",
+    "name": "忻城莫土司衙署",
+    "cityId": "laibin",
+    "area": "scenic",
+    "address": "来宾·忻城莫土司衙署",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "忻城莫土司衙署"
+    ],
+    "reason": "忻城莫土司衙署是来宾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "laibin_s4",
+    "category": "sight",
+    "name": "金秀莲花山",
+    "cityId": "laibin",
+    "area": "scenic",
+    "address": "来宾·金秀莲花山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "金秀莲花山"
+    ],
+    "reason": "金秀莲花山是来宾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "laibin_f3",
+    "category": "food",
+    "name": "来宾红糟酸",
+    "cityId": "laibin",
+    "area": "scenic",
+    "address": "来宾·来宾红糟酸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "来宾红糟酸"
+    ],
+    "reason": "来宾红糟酸体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "laibin_f4",
+    "category": "food",
+    "name": "象州红米",
+    "cityId": "laibin",
+    "area": "scenic",
+    "address": "来宾·象州红米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "象州红米"
+    ],
+    "reason": "象州红米体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "laibin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（来宾门店）",
+    "cityId": "laibin",
+    "area": "scenic",
+    "address": "来宾实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chongzuo_s3",
+    "category": "sight",
+    "name": "花山岩画",
+    "cityId": "chongzuo",
+    "area": "scenic",
+    "address": "崇左·花山岩画",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "花山岩画"
+    ],
+    "reason": "花山岩画是崇左具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chongzuo_s4",
+    "category": "sight",
+    "name": "友谊关",
+    "cityId": "chongzuo",
+    "area": "scenic",
+    "address": "崇左·友谊关",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "友谊关"
+    ],
+    "reason": "友谊关是崇左具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chongzuo_f3",
+    "category": "food",
+    "name": "崇左酸粥",
+    "cityId": "chongzuo",
+    "area": "scenic",
+    "address": "崇左·崇左酸粥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "崇左酸粥"
+    ],
+    "reason": "崇左酸粥体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chongzuo_f4",
+    "category": "food",
+    "name": "龙州桄榔粉",
+    "cityId": "chongzuo",
+    "area": "scenic",
+    "address": "崇左·龙州桄榔粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "龙州桄榔粉"
+    ],
+    "reason": "龙州桄榔粉体现广西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chongzuo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（崇左门店）",
+    "cityId": "chongzuo",
+    "area": "scenic",
+    "address": "崇左实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "haikou_s3",
+    "category": "sight",
+    "name": "火山口国家地质公园",
+    "cityId": "haikou",
+    "area": "scenic",
+    "address": "海口·火山口国家地质公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "火山口国家地质公园"
+    ],
+    "reason": "火山口国家地质公园是海口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haikou_s4",
+    "category": "sight",
+    "name": "假日海滩",
+    "cityId": "haikou",
+    "area": "scenic",
+    "address": "海口·假日海滩",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "假日海滩"
+    ],
+    "reason": "假日海滩是海口具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haikou_f3",
+    "category": "food",
+    "name": "海口辣汤饭",
+    "cityId": "haikou",
+    "area": "oldtown",
+    "address": "海口·海口辣汤饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海口辣汤饭"
+    ],
+    "reason": "海口辣汤饭体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haikou_f4",
+    "category": "food",
+    "name": "海口老爸茶点",
+    "cityId": "haikou",
+    "area": "oldtown",
+    "address": "海口·海口老爸茶点",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海口老爸茶点"
+    ],
+    "reason": "海口老爸茶点体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "haikou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（海口门店）",
+    "cityId": "haikou",
+    "area": "oldtown",
+    "address": "海口实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "sanya_s3",
+    "category": "sight",
+    "name": "亚龙湾",
+    "cityId": "sanya",
+    "area": "scenic",
+    "address": "三亚·亚龙湾",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "亚龙湾"
+    ],
+    "reason": "亚龙湾是三亚具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanya_s4",
+    "category": "sight",
+    "name": "天涯海角",
+    "cityId": "sanya",
+    "area": "scenic",
+    "address": "三亚·天涯海角",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天涯海角"
+    ],
+    "reason": "天涯海角是三亚具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanya_f3",
+    "category": "food",
+    "name": "藤桥排骨",
+    "cityId": "sanya",
+    "area": "center",
+    "address": "三亚·藤桥排骨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "藤桥排骨"
+    ],
+    "reason": "藤桥排骨体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanya_f4",
+    "category": "food",
+    "name": "三亚港门粉",
+    "cityId": "sanya",
+    "area": "center",
+    "address": "三亚·三亚港门粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三亚港门粉"
+    ],
+    "reason": "三亚港门粉体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sanya_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（三亚门店）",
+    "cityId": "sanya",
+    "area": "center",
+    "address": "三亚实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "sansha_s2",
+    "category": "sight",
+    "name": "石岛",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·石岛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "石岛"
+    ],
+    "reason": "石岛是三沙具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_s3",
+    "category": "sight",
+    "name": "收复西沙纪念碑",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·收复西沙纪念碑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "收复西沙纪念碑"
+    ],
+    "reason": "收复西沙纪念碑是三沙具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_s4",
+    "category": "sight",
+    "name": "西沙将军林",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·西沙将军林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西沙将军林"
+    ],
+    "reason": "西沙将军林是三沙具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_f2",
+    "category": "food",
+    "name": "三沙海胆",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·三沙海胆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三沙海胆"
+    ],
+    "reason": "三沙海胆体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_f3",
+    "category": "food",
+    "name": "西沙石斑鱼",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·西沙石斑鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "西沙石斑鱼"
+    ],
+    "reason": "西沙石斑鱼体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_f4",
+    "category": "food",
+    "name": "三沙海螺",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙·三沙海螺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三沙海螺"
+    ],
+    "reason": "三沙海螺体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "sansha_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（三沙门店）",
+    "cityId": "sansha",
+    "area": "scenic",
+    "address": "三沙实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "danzhou_s3",
+    "category": "sight",
+    "name": "千年古盐田",
+    "cityId": "danzhou",
+    "area": "scenic",
+    "address": "儋州·千年古盐田",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千年古盐田"
+    ],
+    "reason": "千年古盐田是儋州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "danzhou_s4",
+    "category": "sight",
+    "name": "石花水洞",
+    "cityId": "danzhou",
+    "area": "scenic",
+    "address": "儋州·石花水洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "石花水洞"
+    ],
+    "reason": "石花水洞是儋州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "danzhou_f3",
+    "category": "food",
+    "name": "儋州米烂",
+    "cityId": "danzhou",
+    "area": "center",
+    "address": "儋州·儋州米烂",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "儋州米烂"
+    ],
+    "reason": "儋州米烂体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "danzhou_f4",
+    "category": "food",
+    "name": "光村沙虫",
+    "cityId": "danzhou",
+    "area": "center",
+    "address": "儋州·光村沙虫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "光村沙虫"
+    ],
+    "reason": "光村沙虫体现海南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "danzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（儋州门店）",
+    "cityId": "danzhou",
+    "area": "center",
+    "address": "儋州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guiyang_s3",
+    "category": "sight",
+    "name": "甲秀楼",
+    "cityId": "guiyang",
+    "area": "scenic",
+    "address": "贵阳·甲秀楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "甲秀楼"
+    ],
+    "reason": "甲秀楼是贵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guiyang_s4",
+    "category": "sight",
+    "name": "青岩古镇",
+    "cityId": "guiyang",
+    "area": "scenic",
+    "address": "贵阳·青岩古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "青岩古镇"
+    ],
+    "reason": "青岩古镇是贵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guiyang_f3",
+    "category": "food",
+    "name": "贵阳肠旺面",
+    "cityId": "guiyang",
+    "area": "center",
+    "address": "贵阳·贵阳肠旺面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贵阳肠旺面"
+    ],
+    "reason": "贵阳肠旺面体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guiyang_f4",
+    "category": "food",
+    "name": "花溪牛肉粉",
+    "cityId": "guiyang",
+    "area": "center",
+    "address": "贵阳·花溪牛肉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "花溪牛肉粉"
+    ],
+    "reason": "花溪牛肉粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guiyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（贵阳门店）",
+    "cityId": "guiyang",
+    "area": "center",
+    "address": "贵阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liupanshui_s3",
+    "category": "sight",
+    "name": "梅花山",
+    "cityId": "liupanshui",
+    "area": "scenic",
+    "address": "六盘水·梅花山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "梅花山"
+    ],
+    "reason": "梅花山是六盘水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liupanshui_s4",
+    "category": "sight",
+    "name": "妥乐古银杏",
+    "cityId": "liupanshui",
+    "area": "scenic",
+    "address": "六盘水·妥乐古银杏",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "妥乐古银杏"
+    ],
+    "reason": "妥乐古银杏是六盘水具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liupanshui_f3",
+    "category": "food",
+    "name": "盘县火腿",
+    "cityId": "liupanshui",
+    "area": "center",
+    "address": "六盘水·盘县火腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盘县火腿"
+    ],
+    "reason": "盘县火腿体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liupanshui_f4",
+    "category": "food",
+    "name": "水城茨冲鸡",
+    "cityId": "liupanshui",
+    "area": "center",
+    "address": "六盘水·水城茨冲鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "水城茨冲鸡"
+    ],
+    "reason": "水城茨冲鸡体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liupanshui_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（六盘水门店）",
+    "cityId": "liupanshui",
+    "area": "center",
+    "address": "六盘水实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zunyi_s3",
+    "category": "sight",
+    "name": "海龙屯",
+    "cityId": "zunyi",
+    "area": "scenic",
+    "address": "遵义·海龙屯",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "海龙屯"
+    ],
+    "reason": "海龙屯是遵义具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zunyi_s4",
+    "category": "sight",
+    "name": "茅台中国酒文化城",
+    "cityId": "zunyi",
+    "area": "scenic",
+    "address": "遵义·茅台中国酒文化城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "茅台中国酒文化城"
+    ],
+    "reason": "茅台中国酒文化城是遵义具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zunyi_f3",
+    "category": "food",
+    "name": "鸭溪凉粉",
+    "cityId": "zunyi",
+    "area": "center",
+    "address": "遵义·鸭溪凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "鸭溪凉粉"
+    ],
+    "reason": "鸭溪凉粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zunyi_f4",
+    "category": "food",
+    "name": "湄潭绿豆粉",
+    "cityId": "zunyi",
+    "area": "center",
+    "address": "遵义·湄潭绿豆粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "湄潭绿豆粉"
+    ],
+    "reason": "湄潭绿豆粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zunyi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（遵义门店）",
+    "cityId": "zunyi",
+    "area": "center",
+    "address": "遵义实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "anshun_s3",
+    "category": "sight",
+    "name": "天龙屯堡",
+    "cityId": "anshun",
+    "area": "scenic",
+    "address": "安顺·天龙屯堡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天龙屯堡"
+    ],
+    "reason": "天龙屯堡是安顺具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshun_s4",
+    "category": "sight",
+    "name": "旧州古镇",
+    "cityId": "anshun",
+    "area": "scenic",
+    "address": "安顺·旧州古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "旧州古镇"
+    ],
+    "reason": "旧州古镇是安顺具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshun_f3",
+    "category": "food",
+    "name": "安顺油炸粑稀饭",
+    "cityId": "anshun",
+    "area": "scenic",
+    "address": "安顺·安顺油炸粑稀饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安顺油炸粑稀饭"
+    ],
+    "reason": "安顺油炸粑稀饭体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshun_f4",
+    "category": "food",
+    "name": "安顺小锅凉粉",
+    "cityId": "anshun",
+    "area": "scenic",
+    "address": "安顺·安顺小锅凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安顺小锅凉粉"
+    ],
+    "reason": "安顺小锅凉粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "anshun_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（安顺门店）",
+    "cityId": "anshun",
+    "area": "scenic",
+    "address": "安顺实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bijie_s3",
+    "category": "sight",
+    "name": "织金洞",
+    "cityId": "bijie",
+    "area": "scenic",
+    "address": "毕节·织金洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "织金洞"
+    ],
+    "reason": "织金洞是毕节具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bijie_s4",
+    "category": "sight",
+    "name": "韭菜坪",
+    "cityId": "bijie",
+    "area": "scenic",
+    "address": "毕节·韭菜坪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "韭菜坪"
+    ],
+    "reason": "韭菜坪是毕节具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bijie_f3",
+    "category": "food",
+    "name": "威宁火腿",
+    "cityId": "bijie",
+    "area": "center",
+    "address": "毕节·威宁火腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "威宁火腿"
+    ],
+    "reason": "威宁火腿体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bijie_f4",
+    "category": "food",
+    "name": "大方手撕豆腐",
+    "cityId": "bijie",
+    "area": "center",
+    "address": "毕节·大方手撕豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "大方手撕豆腐"
+    ],
+    "reason": "大方手撕豆腐体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bijie_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（毕节门店）",
+    "cityId": "bijie",
+    "area": "center",
+    "address": "毕节实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tongren_s3",
+    "category": "sight",
+    "name": "中南门历史文化旅游区",
+    "cityId": "tongren",
+    "area": "scenic",
+    "address": "铜仁·中南门历史文化旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中南门历史文化旅游区"
+    ],
+    "reason": "中南门历史文化旅游区是铜仁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongren_s4",
+    "category": "sight",
+    "name": "亚木沟",
+    "cityId": "tongren",
+    "area": "scenic",
+    "address": "铜仁·亚木沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "亚木沟"
+    ],
+    "reason": "亚木沟是铜仁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongren_f3",
+    "category": "food",
+    "name": "江口米豆腐",
+    "cityId": "tongren",
+    "area": "center",
+    "address": "铜仁·江口米豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "江口米豆腐"
+    ],
+    "reason": "江口米豆腐体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongren_f4",
+    "category": "food",
+    "name": "思南花甜粑",
+    "cityId": "tongren",
+    "area": "center",
+    "address": "铜仁·思南花甜粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "思南花甜粑"
+    ],
+    "reason": "思南花甜粑体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongren_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（铜仁门店）",
+    "cityId": "tongren",
+    "area": "center",
+    "address": "铜仁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qianxinan_s3",
+    "category": "sight",
+    "name": "双乳峰",
+    "cityId": "qianxinan",
+    "area": "scenic",
+    "address": "黔西南州·双乳峰",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "双乳峰"
+    ],
+    "reason": "双乳峰是黔西南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qianxinan_s4",
+    "category": "sight",
+    "name": "二十四道拐",
+    "cityId": "qianxinan",
+    "area": "scenic",
+    "address": "黔西南州·二十四道拐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "二十四道拐"
+    ],
+    "reason": "二十四道拐是黔西南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qianxinan_f3",
+    "category": "food",
+    "name": "贞丰糯米饭",
+    "cityId": "qianxinan",
+    "area": "center",
+    "address": "黔西南州·贞丰糯米饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贞丰糯米饭"
+    ],
+    "reason": "贞丰糯米饭体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qianxinan_f4",
+    "category": "food",
+    "name": "安龙剪粉",
+    "cityId": "qianxinan",
+    "area": "center",
+    "address": "黔西南州·安龙剪粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安龙剪粉"
+    ],
+    "reason": "安龙剪粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qianxinan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黔西南州门店）",
+    "cityId": "qianxinan",
+    "area": "center",
+    "address": "黔西南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qiandongnan_s3",
+    "category": "sight",
+    "name": "肇兴侗寨",
+    "cityId": "qiandongnan",
+    "area": "scenic",
+    "address": "黔东南州·肇兴侗寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "肇兴侗寨"
+    ],
+    "reason": "肇兴侗寨是黔东南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiandongnan_s4",
+    "category": "sight",
+    "name": "下司古镇",
+    "cityId": "qiandongnan",
+    "area": "scenic",
+    "address": "黔东南州·下司古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "下司古镇"
+    ],
+    "reason": "下司古镇是黔东南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiandongnan_f3",
+    "category": "food",
+    "name": "黔东南牛瘪火锅",
+    "cityId": "qiandongnan",
+    "area": "center",
+    "address": "黔东南州·黔东南牛瘪火锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "黔东南牛瘪火锅"
+    ],
+    "reason": "黔东南牛瘪火锅体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiandongnan_f4",
+    "category": "food",
+    "name": "榕江卷粉",
+    "cityId": "qiandongnan",
+    "area": "center",
+    "address": "黔东南州·榕江卷粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "榕江卷粉"
+    ],
+    "reason": "榕江卷粉体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiandongnan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黔东南州门店）",
+    "cityId": "qiandongnan",
+    "area": "center",
+    "address": "黔东南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qiannan_s3",
+    "category": "sight",
+    "name": "都匀秦汉影视城",
+    "cityId": "qiannan",
+    "area": "scenic",
+    "address": "黔南州·都匀秦汉影视城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "都匀秦汉影视城"
+    ],
+    "reason": "都匀秦汉影视城是黔南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiannan_s4",
+    "category": "sight",
+    "name": "福泉古城",
+    "cityId": "qiannan",
+    "area": "scenic",
+    "address": "黔南州·福泉古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "福泉古城"
+    ],
+    "reason": "福泉古城是黔南州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiannan_f3",
+    "category": "food",
+    "name": "都匀冲冲糕",
+    "cityId": "qiannan",
+    "area": "center",
+    "address": "黔南州·都匀冲冲糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "都匀冲冲糕"
+    ],
+    "reason": "都匀冲冲糕体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiannan_f4",
+    "category": "food",
+    "name": "独山虾酸",
+    "cityId": "qiannan",
+    "area": "center",
+    "address": "黔南州·独山虾酸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "独山虾酸"
+    ],
+    "reason": "独山虾酸体现贵州地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qiannan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（黔南州门店）",
+    "cityId": "qiannan",
+    "area": "center",
+    "address": "黔南州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zigong_s3",
+    "category": "sight",
+    "name": "中华彩灯大世界",
+    "cityId": "zigong",
+    "area": "scenic",
+    "address": "自贡·中华彩灯大世界",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中华彩灯大世界"
+    ],
+    "reason": "中华彩灯大世界是自贡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zigong_s4",
+    "category": "sight",
+    "name": "仙市古镇",
+    "cityId": "zigong",
+    "area": "scenic",
+    "address": "自贡·仙市古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "仙市古镇"
+    ],
+    "reason": "仙市古镇是自贡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zigong_f3",
+    "category": "food",
+    "name": "自贡鲜锅兔",
+    "cityId": "zigong",
+    "area": "center",
+    "address": "自贡·自贡鲜锅兔",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "自贡鲜锅兔"
+    ],
+    "reason": "自贡鲜锅兔体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zigong_f4",
+    "category": "food",
+    "name": "火边子牛肉",
+    "cityId": "zigong",
+    "area": "center",
+    "address": "自贡·火边子牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "火边子牛肉"
+    ],
+    "reason": "火边子牛肉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zigong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（自贡门店）",
+    "cityId": "zigong",
+    "area": "center",
+    "address": "自贡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "panzhihua_s3",
+    "category": "sight",
+    "name": "攀枝花中国三线建设博物馆",
+    "cityId": "panzhihua",
+    "area": "scenic",
+    "address": "攀枝花·攀枝花中国三线建设博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "攀枝花中国三线建设博物馆"
+    ],
+    "reason": "攀枝花中国三线建设博物馆是攀枝花具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panzhihua_s4",
+    "category": "sight",
+    "name": "颛顼龙洞",
+    "cityId": "panzhihua",
+    "area": "scenic",
+    "address": "攀枝花·颛顼龙洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "颛顼龙洞"
+    ],
+    "reason": "颛顼龙洞是攀枝花具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panzhihua_f3",
+    "category": "food",
+    "name": "米易铜火锅",
+    "cityId": "panzhihua",
+    "area": "center",
+    "address": "攀枝花·米易铜火锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "米易铜火锅"
+    ],
+    "reason": "米易铜火锅体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panzhihua_f4",
+    "category": "food",
+    "name": "盐边爬沙虫",
+    "cityId": "panzhihua",
+    "area": "center",
+    "address": "攀枝花·盐边爬沙虫",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盐边爬沙虫"
+    ],
+    "reason": "盐边爬沙虫体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "panzhihua_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（攀枝花门店）",
+    "cityId": "panzhihua",
+    "area": "center",
+    "address": "攀枝花实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "luzhou_s3",
+    "category": "sight",
+    "name": "张坝桂圆林",
+    "cityId": "luzhou",
+    "area": "scenic",
+    "address": "泸州·张坝桂圆林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "张坝桂圆林"
+    ],
+    "reason": "张坝桂圆林是泸州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luzhou_s4",
+    "category": "sight",
+    "name": "太平古镇",
+    "cityId": "luzhou",
+    "area": "scenic",
+    "address": "泸州·太平古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "太平古镇"
+    ],
+    "reason": "太平古镇是泸州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luzhou_f3",
+    "category": "food",
+    "name": "合江豆花",
+    "cityId": "luzhou",
+    "area": "center",
+    "address": "泸州·合江豆花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "合江豆花"
+    ],
+    "reason": "合江豆花体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luzhou_f4",
+    "category": "food",
+    "name": "叙永豆汤面",
+    "cityId": "luzhou",
+    "area": "center",
+    "address": "泸州·叙永豆汤面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "叙永豆汤面"
+    ],
+    "reason": "叙永豆汤面体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "luzhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（泸州门店）",
+    "cityId": "luzhou",
+    "area": "center",
+    "address": "泸州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "deyang_s3",
+    "category": "sight",
+    "name": "白马关",
+    "cityId": "deyang",
+    "area": "scenic",
+    "address": "德阳·白马关",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白马关"
+    ],
+    "reason": "白马关是德阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "deyang_s4",
+    "category": "sight",
+    "name": "绵竹年画村",
+    "cityId": "deyang",
+    "area": "scenic",
+    "address": "德阳·绵竹年画村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "绵竹年画村"
+    ],
+    "reason": "绵竹年画村是德阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "deyang_f3",
+    "category": "food",
+    "name": "罗江豆鸡",
+    "cityId": "deyang",
+    "area": "center",
+    "address": "德阳·罗江豆鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "罗江豆鸡"
+    ],
+    "reason": "罗江豆鸡体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "deyang_f4",
+    "category": "food",
+    "name": "什邡板鸭",
+    "cityId": "deyang",
+    "area": "center",
+    "address": "德阳·什邡板鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "什邡板鸭"
+    ],
+    "reason": "什邡板鸭体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "deyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（德阳门店）",
+    "cityId": "deyang",
+    "area": "center",
+    "address": "德阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "mianyang_s3",
+    "category": "sight",
+    "name": "北川羌城旅游区",
+    "cityId": "mianyang",
+    "area": "scenic",
+    "address": "绵阳·北川羌城旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "北川羌城旅游区"
+    ],
+    "reason": "北川羌城旅游区是绵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mianyang_s4",
+    "category": "sight",
+    "name": "越王楼",
+    "cityId": "mianyang",
+    "area": "scenic",
+    "address": "绵阳·越王楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "越王楼"
+    ],
+    "reason": "越王楼是绵阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mianyang_f3",
+    "category": "food",
+    "name": "梓潼酥饼",
+    "cityId": "mianyang",
+    "area": "center",
+    "address": "绵阳·梓潼酥饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "梓潼酥饼"
+    ],
+    "reason": "梓潼酥饼体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mianyang_f4",
+    "category": "food",
+    "name": "梓潼片粉",
+    "cityId": "mianyang",
+    "area": "center",
+    "address": "绵阳·梓潼片粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "梓潼片粉"
+    ],
+    "reason": "梓潼片粉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "mianyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（绵阳门店）",
+    "cityId": "mianyang",
+    "area": "center",
+    "address": "绵阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guangyuan_s3",
+    "category": "sight",
+    "name": "皇泽寺",
+    "cityId": "guangyuan",
+    "area": "scenic",
+    "address": "广元·皇泽寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "皇泽寺"
+    ],
+    "reason": "皇泽寺是广元具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangyuan_s4",
+    "category": "sight",
+    "name": "千佛崖",
+    "cityId": "guangyuan",
+    "area": "scenic",
+    "address": "广元·千佛崖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "千佛崖"
+    ],
+    "reason": "千佛崖是广元具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangyuan_f3",
+    "category": "food",
+    "name": "旺苍酸辣粉",
+    "cityId": "guangyuan",
+    "area": "center",
+    "address": "广元·旺苍酸辣粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "旺苍酸辣粉"
+    ],
+    "reason": "旺苍酸辣粉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangyuan_f4",
+    "category": "food",
+    "name": "苍溪雪梨",
+    "cityId": "guangyuan",
+    "area": "center",
+    "address": "广元·苍溪雪梨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "苍溪雪梨"
+    ],
+    "reason": "苍溪雪梨体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（广元门店）",
+    "cityId": "guangyuan",
+    "area": "center",
+    "address": "广元实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "suining_s3",
+    "category": "sight",
+    "name": "龙凤古镇",
+    "cityId": "suining",
+    "area": "scenic",
+    "address": "遂宁·龙凤古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙凤古镇"
+    ],
+    "reason": "龙凤古镇是遂宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suining_s4",
+    "category": "sight",
+    "name": "四川宋瓷博物馆",
+    "cityId": "suining",
+    "area": "scenic",
+    "address": "遂宁·四川宋瓷博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "四川宋瓷博物馆"
+    ],
+    "reason": "四川宋瓷博物馆是遂宁具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suining_f3",
+    "category": "food",
+    "name": "射洪春卷",
+    "cityId": "suining",
+    "area": "center",
+    "address": "遂宁·射洪春卷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "射洪春卷"
+    ],
+    "reason": "射洪春卷体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suining_f4",
+    "category": "food",
+    "name": "蓬溪熨斗糕",
+    "cityId": "suining",
+    "area": "center",
+    "address": "遂宁·蓬溪熨斗糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "蓬溪熨斗糕"
+    ],
+    "reason": "蓬溪熨斗糕体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "suining_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（遂宁门店）",
+    "cityId": "suining",
+    "area": "center",
+    "address": "遂宁实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "neijiang_s3",
+    "category": "sight",
+    "name": "圣水寺",
+    "cityId": "neijiang",
+    "area": "scenic",
+    "address": "内江·圣水寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "圣水寺"
+    ],
+    "reason": "圣水寺是内江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "neijiang_s4",
+    "category": "sight",
+    "name": "罗泉古镇",
+    "cityId": "neijiang",
+    "area": "scenic",
+    "address": "内江·罗泉古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "罗泉古镇"
+    ],
+    "reason": "罗泉古镇是内江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "neijiang_f3",
+    "category": "food",
+    "name": "资中兔子面",
+    "cityId": "neijiang",
+    "area": "center",
+    "address": "内江·资中兔子面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "资中兔子面"
+    ],
+    "reason": "资中兔子面体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "neijiang_f4",
+    "category": "food",
+    "name": "威远羊肉汤",
+    "cityId": "neijiang",
+    "area": "center",
+    "address": "内江·威远羊肉汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "威远羊肉汤"
+    ],
+    "reason": "威远羊肉汤体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "neijiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（内江门店）",
+    "cityId": "neijiang",
+    "area": "center",
+    "address": "内江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "leshan_s3",
+    "category": "sight",
+    "name": "苏稽古镇",
+    "cityId": "leshan",
+    "area": "scenic",
+    "address": "乐山·苏稽古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "苏稽古镇"
+    ],
+    "reason": "苏稽古镇是乐山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "leshan_s4",
+    "category": "sight",
+    "name": "嘉阳小火车",
+    "cityId": "leshan",
+    "area": "scenic",
+    "address": "乐山·嘉阳小火车",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "嘉阳小火车"
+    ],
+    "reason": "嘉阳小火车是乐山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "leshan_f3",
+    "category": "food",
+    "name": "乐山豆腐脑",
+    "cityId": "leshan",
+    "area": "center",
+    "address": "乐山·乐山豆腐脑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "乐山豆腐脑"
+    ],
+    "reason": "乐山豆腐脑体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "leshan_f4",
+    "category": "food",
+    "name": "马边抄手",
+    "cityId": "leshan",
+    "area": "center",
+    "address": "乐山·马边抄手",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "马边抄手"
+    ],
+    "reason": "马边抄手体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "leshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（乐山门店）",
+    "cityId": "leshan",
+    "area": "center",
+    "address": "乐山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nanchong_s3",
+    "category": "sight",
+    "name": "凌云山",
+    "cityId": "nanchong",
+    "area": "scenic",
+    "address": "南充·凌云山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "凌云山"
+    ],
+    "reason": "凌云山是南充具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchong_s4",
+    "category": "sight",
+    "name": "南充西山风景区",
+    "cityId": "nanchong",
+    "area": "scenic",
+    "address": "南充·南充西山风景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南充西山风景区"
+    ],
+    "reason": "南充西山风景区是南充具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchong_f3",
+    "category": "food",
+    "name": "南部肥肠干饭",
+    "cityId": "nanchong",
+    "area": "center",
+    "address": "南充·南部肥肠干饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南部肥肠干饭"
+    ],
+    "reason": "南部肥肠干饭体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchong_f4",
+    "category": "food",
+    "name": "仪陇客家水席",
+    "cityId": "nanchong",
+    "area": "center",
+    "address": "南充·仪陇客家水席",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "仪陇客家水席"
+    ],
+    "reason": "仪陇客家水席体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nanchong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（南充门店）",
+    "cityId": "nanchong",
+    "area": "center",
+    "address": "南充实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "meishan_s3",
+    "category": "sight",
+    "name": "彭祖山",
+    "cityId": "meishan",
+    "area": "scenic",
+    "address": "眉山·彭祖山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "彭祖山"
+    ],
+    "reason": "彭祖山是眉山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meishan_s4",
+    "category": "sight",
+    "name": "青神中岩寺",
+    "cityId": "meishan",
+    "area": "scenic",
+    "address": "眉山·青神中岩寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "青神中岩寺"
+    ],
+    "reason": "青神中岩寺是眉山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meishan_f3",
+    "category": "food",
+    "name": "丹棱冻粑",
+    "cityId": "meishan",
+    "area": "center",
+    "address": "眉山·丹棱冻粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丹棱冻粑"
+    ],
+    "reason": "丹棱冻粑体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meishan_f4",
+    "category": "food",
+    "name": "青神汉阳鸡",
+    "cityId": "meishan",
+    "area": "center",
+    "address": "眉山·青神汉阳鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "青神汉阳鸡"
+    ],
+    "reason": "青神汉阳鸡体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "meishan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（眉山门店）",
+    "cityId": "meishan",
+    "area": "center",
+    "address": "眉山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yibin_s3",
+    "category": "sight",
+    "name": "兴文石海",
+    "cityId": "yibin",
+    "area": "scenic",
+    "address": "宜宾·兴文石海",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "兴文石海"
+    ],
+    "reason": "兴文石海是宜宾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yibin_s4",
+    "category": "sight",
+    "name": "僰王山",
+    "cityId": "yibin",
+    "area": "scenic",
+    "address": "宜宾·僰王山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "僰王山"
+    ],
+    "reason": "僰王山是宜宾具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yibin_f3",
+    "category": "food",
+    "name": "南溪豆腐干",
+    "cityId": "yibin",
+    "area": "center",
+    "address": "宜宾·南溪豆腐干",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南溪豆腐干"
+    ],
+    "reason": "南溪豆腐干体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yibin_f4",
+    "category": "food",
+    "name": "双河凉糕",
+    "cityId": "yibin",
+    "area": "center",
+    "address": "宜宾·双河凉糕",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "双河凉糕"
+    ],
+    "reason": "双河凉糕体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yibin_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宜宾门店）",
+    "cityId": "yibin",
+    "area": "center",
+    "address": "宜宾实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guangan_s3",
+    "category": "sight",
+    "name": "神龙山巴人石头城",
+    "cityId": "guangan",
+    "area": "scenic",
+    "address": "广安·神龙山巴人石头城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "神龙山巴人石头城"
+    ],
+    "reason": "神龙山巴人石头城是广安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangan_s4",
+    "category": "sight",
+    "name": "宝箴塞",
+    "cityId": "guangan",
+    "area": "scenic",
+    "address": "广安·宝箴塞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宝箴塞"
+    ],
+    "reason": "宝箴塞是广安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangan_f3",
+    "category": "food",
+    "name": "岳池羊杂汤",
+    "cityId": "guangan",
+    "area": "center",
+    "address": "广安·岳池羊杂汤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "岳池羊杂汤"
+    ],
+    "reason": "岳池羊杂汤体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangan_f4",
+    "category": "food",
+    "name": "邻水肉汤圆",
+    "cityId": "guangan",
+    "area": "center",
+    "address": "广安·邻水肉汤圆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "邻水肉汤圆"
+    ],
+    "reason": "邻水肉汤圆体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guangan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（广安门店）",
+    "cityId": "guangan",
+    "area": "center",
+    "address": "广安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dazhou_s3",
+    "category": "sight",
+    "name": "真佛山",
+    "cityId": "dazhou",
+    "area": "scenic",
+    "address": "达州·真佛山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "真佛山"
+    ],
+    "reason": "真佛山是达州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dazhou_s4",
+    "category": "sight",
+    "name": "賨人谷",
+    "cityId": "dazhou",
+    "area": "scenic",
+    "address": "达州·賨人谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "賨人谷"
+    ],
+    "reason": "賨人谷是达州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dazhou_f3",
+    "category": "food",
+    "name": "渠县黄花",
+    "cityId": "dazhou",
+    "area": "center",
+    "address": "达州·渠县黄花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "渠县黄花"
+    ],
+    "reason": "渠县黄花体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dazhou_f4",
+    "category": "food",
+    "name": "开江豆笋",
+    "cityId": "dazhou",
+    "area": "center",
+    "address": "达州·开江豆笋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "开江豆笋"
+    ],
+    "reason": "开江豆笋体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dazhou_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（达州门店）",
+    "cityId": "dazhou",
+    "area": "center",
+    "address": "达州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yaan_s3",
+    "category": "sight",
+    "name": "龙苍沟",
+    "cityId": "yaan",
+    "area": "scenic",
+    "address": "雅安·龙苍沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "龙苍沟"
+    ],
+    "reason": "龙苍沟是雅安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yaan_s4",
+    "category": "sight",
+    "name": "牛背山",
+    "cityId": "yaan",
+    "area": "scenic",
+    "address": "雅安·牛背山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "牛背山"
+    ],
+    "reason": "牛背山是雅安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yaan_f3",
+    "category": "food",
+    "name": "汉源坛子肉",
+    "cityId": "yaan",
+    "area": "center",
+    "address": "雅安·汉源坛子肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汉源坛子肉"
+    ],
+    "reason": "汉源坛子肉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yaan_f4",
+    "category": "food",
+    "name": "石棉烧烤",
+    "cityId": "yaan",
+    "area": "center",
+    "address": "雅安·石棉烧烤",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石棉烧烤"
+    ],
+    "reason": "石棉烧烤体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yaan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（雅安门店）",
+    "cityId": "yaan",
+    "area": "center",
+    "address": "雅安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "bazhong_s3",
+    "category": "sight",
+    "name": "川陕革命根据地红军烈士陵园",
+    "cityId": "bazhong",
+    "area": "scenic",
+    "address": "巴中·川陕革命根据地红军烈士陵园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "川陕革命根据地红军烈士陵园"
+    ],
+    "reason": "川陕革命根据地红军烈士陵园是巴中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bazhong_s4",
+    "category": "sight",
+    "name": "白衣古镇",
+    "cityId": "bazhong",
+    "area": "scenic",
+    "address": "巴中·白衣古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "白衣古镇"
+    ],
+    "reason": "白衣古镇是巴中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bazhong_f3",
+    "category": "food",
+    "name": "恩阳十大碗",
+    "cityId": "bazhong",
+    "area": "center",
+    "address": "巴中·恩阳十大碗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "恩阳十大碗"
+    ],
+    "reason": "恩阳十大碗体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bazhong_f4",
+    "category": "food",
+    "name": "通江板桥麻花",
+    "cityId": "bazhong",
+    "area": "center",
+    "address": "巴中·通江板桥麻花",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "通江板桥麻花"
+    ],
+    "reason": "通江板桥麻花体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "bazhong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（巴中门店）",
+    "cityId": "bazhong",
+    "area": "center",
+    "address": "巴中实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ziyang_s3",
+    "category": "sight",
+    "name": "安岳卧佛院",
+    "cityId": "ziyang",
+    "area": "scenic",
+    "address": "资阳·安岳卧佛院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "安岳卧佛院"
+    ],
+    "reason": "安岳卧佛院是资阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ziyang_s4",
+    "category": "sight",
+    "name": "半月山大佛",
+    "cityId": "ziyang",
+    "area": "scenic",
+    "address": "资阳·半月山大佛",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "半月山大佛"
+    ],
+    "reason": "半月山大佛是资阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ziyang_f3",
+    "category": "food",
+    "name": "周礼伤心凉粉",
+    "cityId": "ziyang",
+    "area": "center",
+    "address": "资阳·周礼伤心凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "周礼伤心凉粉"
+    ],
+    "reason": "周礼伤心凉粉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ziyang_f4",
+    "category": "food",
+    "name": "丹山凉粉",
+    "cityId": "ziyang",
+    "area": "center",
+    "address": "资阳·丹山凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丹山凉粉"
+    ],
+    "reason": "丹山凉粉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ziyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（资阳门店）",
+    "cityId": "ziyang",
+    "area": "center",
+    "address": "资阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "aba_s3",
+    "category": "sight",
+    "name": "四姑娘山",
+    "cityId": "aba",
+    "area": "scenic",
+    "address": "阿坝州·四姑娘山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "四姑娘山"
+    ],
+    "reason": "四姑娘山是阿坝州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aba_s4",
+    "category": "sight",
+    "name": "毕棚沟",
+    "cityId": "aba",
+    "area": "scenic",
+    "address": "阿坝州·毕棚沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "毕棚沟"
+    ],
+    "reason": "毕棚沟是阿坝州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aba_f2",
+    "category": "food",
+    "name": "阿坝糌粑",
+    "cityId": "aba",
+    "area": "center",
+    "address": "阿坝州·阿坝糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿坝糌粑"
+    ],
+    "reason": "阿坝糌粑体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aba_f3",
+    "category": "food",
+    "name": "羌族洋芋糍粑",
+    "cityId": "aba",
+    "area": "center",
+    "address": "阿坝州·羌族洋芋糍粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "羌族洋芋糍粑"
+    ],
+    "reason": "羌族洋芋糍粑体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aba_f4",
+    "category": "food",
+    "name": "若尔盖藏包",
+    "cityId": "aba",
+    "area": "center",
+    "address": "阿坝州·若尔盖藏包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "若尔盖藏包"
+    ],
+    "reason": "若尔盖藏包体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "aba_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阿坝州门店）",
+    "cityId": "aba",
+    "area": "center",
+    "address": "阿坝州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ganzi_s3",
+    "category": "sight",
+    "name": "新都桥",
+    "cityId": "ganzi",
+    "area": "scenic",
+    "address": "甘孜州·新都桥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "新都桥"
+    ],
+    "reason": "新都桥是甘孜州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzi_s4",
+    "category": "sight",
+    "name": "木格措",
+    "cityId": "ganzi",
+    "area": "scenic",
+    "address": "甘孜州·木格措",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "木格措"
+    ],
+    "reason": "木格措是甘孜州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzi_f2",
+    "category": "food",
+    "name": "丹巴香猪腿",
+    "cityId": "ganzi",
+    "area": "center",
+    "address": "甘孜州·丹巴香猪腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "丹巴香猪腿"
+    ],
+    "reason": "丹巴香猪腿体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzi_f3",
+    "category": "food",
+    "name": "康定凉粉",
+    "cityId": "ganzi",
+    "area": "center",
+    "address": "甘孜州·康定凉粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "康定凉粉"
+    ],
+    "reason": "康定凉粉体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzi_f4",
+    "category": "food",
+    "name": "甘孜青稞饼",
+    "cityId": "ganzi",
+    "area": "center",
+    "address": "甘孜州·甘孜青稞饼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "甘孜青稞饼"
+    ],
+    "reason": "甘孜青稞饼体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ganzi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（甘孜州门店）",
+    "cityId": "ganzi",
+    "area": "center",
+    "address": "甘孜州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "liangshan_s3",
+    "category": "sight",
+    "name": "泸沽湖四川片区",
+    "cityId": "liangshan",
+    "area": "scenic",
+    "address": "凉山州·泸沽湖四川片区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "泸沽湖四川片区"
+    ],
+    "reason": "泸沽湖四川片区是凉山州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liangshan_s4",
+    "category": "sight",
+    "name": "建昌古城",
+    "cityId": "liangshan",
+    "area": "scenic",
+    "address": "凉山州·建昌古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "建昌古城"
+    ],
+    "reason": "建昌古城是凉山州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liangshan_f3",
+    "category": "food",
+    "name": "会理饵块",
+    "cityId": "liangshan",
+    "area": "center",
+    "address": "凉山州·会理饵块",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "会理饵块"
+    ],
+    "reason": "会理饵块体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liangshan_f4",
+    "category": "food",
+    "name": "冕宁火腿",
+    "cityId": "liangshan",
+    "area": "center",
+    "address": "凉山州·冕宁火腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "冕宁火腿"
+    ],
+    "reason": "冕宁火腿体现四川地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "liangshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（凉山州门店）",
+    "cityId": "liangshan",
+    "area": "center",
+    "address": "凉山州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "kunming_s3",
+    "category": "sight",
+    "name": "云南民族村",
+    "cityId": "kunming",
+    "area": "scenic",
+    "address": "昆明·云南民族村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云南民族村"
+    ],
+    "reason": "云南民族村是昆明具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kunming_s4",
+    "category": "sight",
+    "name": "云南省博物馆",
+    "cityId": "kunming",
+    "area": "scenic",
+    "address": "昆明·云南省博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "云南省博物馆"
+    ],
+    "reason": "云南省博物馆是昆明具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kunming_f3",
+    "category": "food",
+    "name": "官渡粑粑",
+    "cityId": "kunming",
+    "area": "center",
+    "address": "昆明·官渡粑粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "官渡粑粑"
+    ],
+    "reason": "官渡粑粑体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kunming_f4",
+    "category": "food",
+    "name": "宜良烤鸭",
+    "cityId": "kunming",
+    "area": "center",
+    "address": "昆明·宜良烤鸭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宜良烤鸭"
+    ],
+    "reason": "宜良烤鸭体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "kunming_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（昆明门店）",
+    "cityId": "kunming",
+    "area": "center",
+    "address": "昆明实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "qujing_s3",
+    "category": "sight",
+    "name": "会泽古城",
+    "cityId": "qujing",
+    "area": "scenic",
+    "address": "曲靖·会泽古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "会泽古城"
+    ],
+    "reason": "会泽古城是曲靖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qujing_s4",
+    "category": "sight",
+    "name": "大海草山",
+    "cityId": "qujing",
+    "area": "scenic",
+    "address": "曲靖·大海草山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "大海草山"
+    ],
+    "reason": "大海草山是曲靖具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qujing_f3",
+    "category": "food",
+    "name": "陆良麻衣馓子",
+    "cityId": "qujing",
+    "area": "center",
+    "address": "曲靖·陆良麻衣馓子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "陆良麻衣馓子"
+    ],
+    "reason": "陆良麻衣馓子体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qujing_f4",
+    "category": "food",
+    "name": "富源酸菜猪脚",
+    "cityId": "qujing",
+    "area": "center",
+    "address": "曲靖·富源酸菜猪脚",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "富源酸菜猪脚"
+    ],
+    "reason": "富源酸菜猪脚体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "qujing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（曲靖门店）",
+    "cityId": "qujing",
+    "area": "center",
+    "address": "曲靖实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yuxi_s3",
+    "category": "sight",
+    "name": "通海秀山",
+    "cityId": "yuxi",
+    "area": "scenic",
+    "address": "玉溪·通海秀山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "通海秀山"
+    ],
+    "reason": "通海秀山是玉溪具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuxi_s4",
+    "category": "sight",
+    "name": "戛洒花腰傣风情旅游区",
+    "cityId": "yuxi",
+    "area": "scenic",
+    "address": "玉溪·戛洒花腰傣风情旅游区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "戛洒花腰傣风情旅游区"
+    ],
+    "reason": "戛洒花腰傣风情旅游区是玉溪具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuxi_f3",
+    "category": "food",
+    "name": "通海豆末糖",
+    "cityId": "yuxi",
+    "area": "center",
+    "address": "玉溪·通海豆末糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "通海豆末糖"
+    ],
+    "reason": "通海豆末糖体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuxi_f4",
+    "category": "food",
+    "name": "易门野生菌",
+    "cityId": "yuxi",
+    "area": "center",
+    "address": "玉溪·易门野生菌",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "易门野生菌"
+    ],
+    "reason": "易门野生菌体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yuxi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（玉溪门店）",
+    "cityId": "yuxi",
+    "area": "center",
+    "address": "玉溪实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baoshan_s3",
+    "category": "sight",
+    "name": "腾冲火山地热国家地质公园",
+    "cityId": "baoshan",
+    "area": "scenic",
+    "address": "保山·腾冲火山地热国家地质公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "腾冲火山地热国家地质公园"
+    ],
+    "reason": "腾冲火山地热国家地质公园是保山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoshan_s4",
+    "category": "sight",
+    "name": "滇西抗战纪念馆",
+    "cityId": "baoshan",
+    "area": "scenic",
+    "address": "保山·滇西抗战纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "滇西抗战纪念馆"
+    ],
+    "reason": "滇西抗战纪念馆是保山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoshan_f3",
+    "category": "food",
+    "name": "昌宁鸡枞",
+    "cityId": "baoshan",
+    "area": "center",
+    "address": "保山·昌宁鸡枞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "昌宁鸡枞"
+    ],
+    "reason": "昌宁鸡枞体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoshan_f4",
+    "category": "food",
+    "name": "施甸骨头鲊",
+    "cityId": "baoshan",
+    "area": "center",
+    "address": "保山·施甸骨头鲊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "施甸骨头鲊"
+    ],
+    "reason": "施甸骨头鲊体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（保山门店）",
+    "cityId": "baoshan",
+    "area": "center",
+    "address": "保山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhaotong_s3",
+    "category": "sight",
+    "name": "豆沙关",
+    "cityId": "zhaotong",
+    "area": "scenic",
+    "address": "昭通·豆沙关",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "豆沙关"
+    ],
+    "reason": "豆沙关是昭通具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaotong_s4",
+    "category": "sight",
+    "name": "扎西会议会址",
+    "cityId": "zhaotong",
+    "area": "scenic",
+    "address": "昭通·扎西会议会址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "扎西会议会址"
+    ],
+    "reason": "扎西会议会址是昭通具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaotong_f3",
+    "category": "food",
+    "name": "昭通苹果",
+    "cityId": "zhaotong",
+    "area": "center",
+    "address": "昭通·昭通苹果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "昭通苹果"
+    ],
+    "reason": "昭通苹果体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaotong_f4",
+    "category": "food",
+    "name": "威信酸鱼",
+    "cityId": "zhaotong",
+    "area": "center",
+    "address": "昭通·威信酸鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "威信酸鱼"
+    ],
+    "reason": "威信酸鱼体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhaotong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（昭通门店）",
+    "cityId": "zhaotong",
+    "area": "center",
+    "address": "昭通实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lijiang_s3",
+    "category": "sight",
+    "name": "泸沽湖",
+    "cityId": "lijiang",
+    "area": "scenic",
+    "address": "丽江·泸沽湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "泸沽湖"
+    ],
+    "reason": "泸沽湖是丽江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lijiang_s4",
+    "category": "sight",
+    "name": "束河古镇",
+    "cityId": "lijiang",
+    "area": "scenic",
+    "address": "丽江·束河古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "束河古镇"
+    ],
+    "reason": "束河古镇是丽江具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lijiang_f3",
+    "category": "food",
+    "name": "纳西烤鱼",
+    "cityId": "lijiang",
+    "area": "oldtown",
+    "address": "丽江·纳西烤鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "纳西烤鱼"
+    ],
+    "reason": "纳西烤鱼体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lijiang_f4",
+    "category": "food",
+    "name": "永胜油茶",
+    "cityId": "lijiang",
+    "area": "oldtown",
+    "address": "丽江·永胜油茶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "永胜油茶"
+    ],
+    "reason": "永胜油茶体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lijiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（丽江门店）",
+    "cityId": "lijiang",
+    "area": "oldtown",
+    "address": "丽江实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "puer_s3",
+    "category": "sight",
+    "name": "茶马古城旅游小镇",
+    "cityId": "puer",
+    "area": "scenic",
+    "address": "普洱·茶马古城旅游小镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "茶马古城旅游小镇"
+    ],
+    "reason": "茶马古城旅游小镇是普洱具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puer_s4",
+    "category": "sight",
+    "name": "墨江北回归线标志园",
+    "cityId": "puer",
+    "area": "scenic",
+    "address": "普洱·墨江北回归线标志园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "墨江北回归线标志园"
+    ],
+    "reason": "墨江北回归线标志园是普洱具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puer_f3",
+    "category": "food",
+    "name": "普洱茶香鸡",
+    "cityId": "puer",
+    "area": "center",
+    "address": "普洱·普洱茶香鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "普洱茶香鸡"
+    ],
+    "reason": "普洱茶香鸡体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puer_f4",
+    "category": "food",
+    "name": "江城牛烂烀",
+    "cityId": "puer",
+    "area": "center",
+    "address": "普洱·江城牛烂烀",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "江城牛烂烀"
+    ],
+    "reason": "江城牛烂烀体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "puer_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（普洱门店）",
+    "cityId": "puer",
+    "area": "center",
+    "address": "普洱实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lincang_s3",
+    "category": "sight",
+    "name": "南滚河国家级自然保护区",
+    "cityId": "lincang",
+    "area": "scenic",
+    "address": "临沧·南滚河国家级自然保护区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南滚河国家级自然保护区"
+    ],
+    "reason": "南滚河国家级自然保护区是临沧具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lincang_s4",
+    "category": "sight",
+    "name": "耿马总佛寺",
+    "cityId": "lincang",
+    "area": "scenic",
+    "address": "临沧·耿马总佛寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "耿马总佛寺"
+    ],
+    "reason": "耿马总佛寺是临沧具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lincang_f3",
+    "category": "food",
+    "name": "凤庆粑粑卷",
+    "cityId": "lincang",
+    "area": "center",
+    "address": "临沧·凤庆粑粑卷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "凤庆粑粑卷"
+    ],
+    "reason": "凤庆粑粑卷体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lincang_f4",
+    "category": "food",
+    "name": "永德芒果",
+    "cityId": "lincang",
+    "area": "center",
+    "address": "临沧·永德芒果",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "永德芒果"
+    ],
+    "reason": "永德芒果体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lincang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（临沧门店）",
+    "cityId": "lincang",
+    "area": "center",
+    "address": "临沧实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "chuxiong_s3",
+    "category": "sight",
+    "name": "黑井古镇",
+    "cityId": "chuxiong",
+    "area": "scenic",
+    "address": "楚雄州·黑井古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "黑井古镇"
+    ],
+    "reason": "黑井古镇是楚雄州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuxiong_s4",
+    "category": "sight",
+    "name": "武定狮子山",
+    "cityId": "chuxiong",
+    "area": "scenic",
+    "address": "楚雄州·武定狮子山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "武定狮子山"
+    ],
+    "reason": "武定狮子山是楚雄州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuxiong_f3",
+    "category": "food",
+    "name": "姚安套肠",
+    "cityId": "chuxiong",
+    "area": "center",
+    "address": "楚雄州·姚安套肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "姚安套肠"
+    ],
+    "reason": "姚安套肠体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuxiong_f4",
+    "category": "food",
+    "name": "南华松茸",
+    "cityId": "chuxiong",
+    "area": "center",
+    "address": "楚雄州·南华松茸",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "南华松茸"
+    ],
+    "reason": "南华松茸体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "chuxiong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（楚雄州门店）",
+    "cityId": "chuxiong",
+    "area": "center",
+    "address": "楚雄州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "honghe_s3",
+    "category": "sight",
+    "name": "团山民居",
+    "cityId": "honghe",
+    "area": "scenic",
+    "address": "红河州·团山民居",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "团山民居"
+    ],
+    "reason": "团山民居是红河州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "honghe_s4",
+    "category": "sight",
+    "name": "弥勒东风韵",
+    "cityId": "honghe",
+    "area": "scenic",
+    "address": "红河州·弥勒东风韵",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "弥勒东风韵"
+    ],
+    "reason": "弥勒东风韵是红河州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "honghe_f3",
+    "category": "food",
+    "name": "石屏豆腐",
+    "cityId": "honghe",
+    "area": "center",
+    "address": "红河州·石屏豆腐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石屏豆腐"
+    ],
+    "reason": "石屏豆腐体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "honghe_f4",
+    "category": "food",
+    "name": "河口小卷粉",
+    "cityId": "honghe",
+    "area": "center",
+    "address": "红河州·河口小卷粉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "河口小卷粉"
+    ],
+    "reason": "河口小卷粉体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "honghe_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（红河州门店）",
+    "cityId": "honghe",
+    "area": "center",
+    "address": "红河州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wenshan_s3",
+    "category": "sight",
+    "name": "麻栗坡老山",
+    "cityId": "wenshan",
+    "area": "scenic",
+    "address": "文山州·麻栗坡老山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "麻栗坡老山"
+    ],
+    "reason": "麻栗坡老山是文山州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenshan_s4",
+    "category": "sight",
+    "name": "广南八宝景区",
+    "cityId": "wenshan",
+    "area": "scenic",
+    "address": "文山州·广南八宝景区",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "广南八宝景区"
+    ],
+    "reason": "广南八宝景区是文山州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenshan_f3",
+    "category": "food",
+    "name": "广南八宝贡米",
+    "cityId": "wenshan",
+    "area": "center",
+    "address": "文山州·广南八宝贡米",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "广南八宝贡米"
+    ],
+    "reason": "广南八宝贡米体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenshan_f4",
+    "category": "food",
+    "name": "砚山米线",
+    "cityId": "wenshan",
+    "area": "center",
+    "address": "文山州·砚山米线",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "砚山米线"
+    ],
+    "reason": "砚山米线体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wenshan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（文山州门店）",
+    "cityId": "wenshan",
+    "area": "center",
+    "address": "文山州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xishuangbanna_s3",
+    "category": "sight",
+    "name": "曼听公园",
+    "cityId": "xishuangbanna",
+    "area": "scenic",
+    "address": "西双版纳州·曼听公园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "曼听公园"
+    ],
+    "reason": "曼听公园是西双版纳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xishuangbanna_s4",
+    "category": "sight",
+    "name": "西双版纳傣族园",
+    "cityId": "xishuangbanna",
+    "area": "scenic",
+    "address": "西双版纳州·西双版纳傣族园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西双版纳傣族园"
+    ],
+    "reason": "西双版纳傣族园是西双版纳州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xishuangbanna_f3",
+    "category": "food",
+    "name": "菠萝紫米饭",
+    "cityId": "xishuangbanna",
+    "area": "center",
+    "address": "西双版纳州·菠萝紫米饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "菠萝紫米饭"
+    ],
+    "reason": "菠萝紫米饭体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xishuangbanna_f4",
+    "category": "food",
+    "name": "版纳包烧",
+    "cityId": "xishuangbanna",
+    "area": "center",
+    "address": "西双版纳州·版纳包烧",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "版纳包烧"
+    ],
+    "reason": "版纳包烧体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xishuangbanna_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（西双版纳州门店）",
+    "cityId": "xishuangbanna",
+    "area": "center",
+    "address": "西双版纳州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dali_s3",
+    "category": "sight",
+    "name": "苍山",
+    "cityId": "dali",
+    "area": "scenic",
+    "address": "大理州·苍山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "苍山"
+    ],
+    "reason": "苍山是大理州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dali_s4",
+    "category": "sight",
+    "name": "沙溪古镇",
+    "cityId": "dali",
+    "area": "scenic",
+    "address": "大理州·沙溪古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "沙溪古镇"
+    ],
+    "reason": "沙溪古镇是大理州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dali_f3",
+    "category": "food",
+    "name": "巍山扒肉饵丝",
+    "cityId": "dali",
+    "area": "oldtown",
+    "address": "大理州·巍山扒肉饵丝",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "巍山扒肉饵丝"
+    ],
+    "reason": "巍山扒肉饵丝体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dali_f4",
+    "category": "food",
+    "name": "诺邓火腿",
+    "cityId": "dali",
+    "area": "oldtown",
+    "address": "大理州·诺邓火腿",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "诺邓火腿"
+    ],
+    "reason": "诺邓火腿体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dali_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（大理州门店）",
+    "cityId": "dali",
+    "area": "oldtown",
+    "address": "大理州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "dehong_s3",
+    "category": "sight",
+    "name": "姐告国门",
+    "cityId": "dehong",
+    "area": "scenic",
+    "address": "德宏州·姐告国门",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "姐告国门"
+    ],
+    "reason": "姐告国门是德宏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dehong_s4",
+    "category": "sight",
+    "name": "勐巴娜西珍奇园",
+    "cityId": "dehong",
+    "area": "scenic",
+    "address": "德宏州·勐巴娜西珍奇园",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "勐巴娜西珍奇园"
+    ],
+    "reason": "勐巴娜西珍奇园是德宏州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dehong_f3",
+    "category": "food",
+    "name": "瑞丽泡鲁达",
+    "cityId": "dehong",
+    "area": "center",
+    "address": "德宏州·瑞丽泡鲁达",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "瑞丽泡鲁达"
+    ],
+    "reason": "瑞丽泡鲁达体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dehong_f4",
+    "category": "food",
+    "name": "景颇绿叶宴",
+    "cityId": "dehong",
+    "area": "center",
+    "address": "德宏州·景颇绿叶宴",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "景颇绿叶宴"
+    ],
+    "reason": "景颇绿叶宴体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "dehong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（德宏州门店）",
+    "cityId": "dehong",
+    "area": "center",
+    "address": "德宏州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "nujiang_s2",
+    "category": "sight",
+    "name": "独龙江",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·独龙江",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "独龙江"
+    ],
+    "reason": "独龙江是怒江州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_s3",
+    "category": "sight",
+    "name": "老姆登村",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·老姆登村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "老姆登村"
+    ],
+    "reason": "老姆登村是怒江州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_s4",
+    "category": "sight",
+    "name": "知子罗",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·知子罗",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "知子罗"
+    ],
+    "reason": "知子罗是怒江州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_f2",
+    "category": "food",
+    "name": "傈僳族手抓饭",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·傈僳族手抓饭",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "傈僳族手抓饭"
+    ],
+    "reason": "傈僳族手抓饭体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_f3",
+    "category": "food",
+    "name": "福贡石板粑粑",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·福贡石板粑粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "福贡石板粑粑"
+    ],
+    "reason": "福贡石板粑粑体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_f4",
+    "category": "food",
+    "name": "贡山酸竹菜",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州·贡山酸竹菜",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "贡山酸竹菜"
+    ],
+    "reason": "贡山酸竹菜体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "nujiang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（怒江州门店）",
+    "cityId": "nujiang",
+    "area": "scenic",
+    "address": "怒江州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "diqing_s3",
+    "category": "sight",
+    "name": "独克宗古城",
+    "cityId": "diqing",
+    "area": "scenic",
+    "address": "迪庆州·独克宗古城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "独克宗古城"
+    ],
+    "reason": "独克宗古城是迪庆州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "diqing_s4",
+    "category": "sight",
+    "name": "虎跳峡",
+    "cityId": "diqing",
+    "area": "scenic",
+    "address": "迪庆州·虎跳峡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "虎跳峡"
+    ],
+    "reason": "虎跳峡是迪庆州具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "diqing_f2",
+    "category": "food",
+    "name": "香格里拉藏香猪",
+    "cityId": "diqing",
+    "area": "center",
+    "address": "迪庆州·香格里拉藏香猪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "香格里拉藏香猪"
+    ],
+    "reason": "香格里拉藏香猪体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "diqing_f3",
+    "category": "food",
+    "name": "维西氽灌肠",
+    "cityId": "diqing",
+    "area": "center",
+    "address": "迪庆州·维西氽灌肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "维西氽灌肠"
+    ],
+    "reason": "维西氽灌肠体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "diqing_f4",
+    "category": "food",
+    "name": "德钦酥油煎奶渣",
+    "cityId": "diqing",
+    "area": "center",
+    "address": "迪庆州·德钦酥油煎奶渣",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "德钦酥油煎奶渣"
+    ],
+    "reason": "德钦酥油煎奶渣体现云南地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "diqing_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（迪庆州门店）",
+    "cityId": "diqing",
+    "area": "center",
+    "address": "迪庆州实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "lasa_s3",
+    "category": "sight",
+    "name": "罗布林卡",
+    "cityId": "lasa",
+    "area": "scenic",
+    "address": "拉萨·罗布林卡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "罗布林卡"
+    ],
+    "reason": "罗布林卡是拉萨具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lasa_s4",
+    "category": "sight",
+    "name": "西藏博物馆",
+    "cityId": "lasa",
+    "area": "scenic",
+    "address": "拉萨·西藏博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "西藏博物馆"
+    ],
+    "reason": "西藏博物馆是拉萨具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lasa_f3",
+    "category": "food",
+    "name": "拉萨牦牛肉火锅",
+    "cityId": "lasa",
+    "area": "center",
+    "address": "拉萨·拉萨牦牛肉火锅",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "拉萨牦牛肉火锅"
+    ],
+    "reason": "拉萨牦牛肉火锅体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lasa_f4",
+    "category": "food",
+    "name": "拉萨糌粑",
+    "cityId": "lasa",
+    "area": "center",
+    "address": "拉萨·拉萨糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "拉萨糌粑"
+    ],
+    "reason": "拉萨糌粑体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "lasa_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（拉萨门店）",
+    "cityId": "lasa",
+    "area": "center",
+    "address": "拉萨实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "rikaze_s3",
+    "category": "sight",
+    "name": "江孜宗山古堡",
+    "cityId": "rikaze",
+    "area": "scenic",
+    "address": "日喀则·江孜宗山古堡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "江孜宗山古堡"
+    ],
+    "reason": "江孜宗山古堡是日喀则具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rikaze_s4",
+    "category": "sight",
+    "name": "萨迦寺",
+    "cityId": "rikaze",
+    "area": "scenic",
+    "address": "日喀则·萨迦寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "萨迦寺"
+    ],
+    "reason": "萨迦寺是日喀则具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rikaze_f3",
+    "category": "food",
+    "name": "日喀则朋必",
+    "cityId": "rikaze",
+    "area": "center",
+    "address": "日喀则·日喀则朋必",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "日喀则朋必"
+    ],
+    "reason": "日喀则朋必体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rikaze_f4",
+    "category": "food",
+    "name": "亚东鲑鱼",
+    "cityId": "rikaze",
+    "area": "center",
+    "address": "日喀则·亚东鲑鱼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "亚东鲑鱼"
+    ],
+    "reason": "亚东鲑鱼体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "rikaze_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（日喀则门店）",
+    "cityId": "rikaze",
+    "area": "center",
+    "address": "日喀则实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "changdu_s3",
+    "category": "sight",
+    "name": "卡若遗址",
+    "cityId": "changdu",
+    "area": "scenic",
+    "address": "昌都·卡若遗址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "卡若遗址"
+    ],
+    "reason": "卡若遗址是昌都具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changdu_s4",
+    "category": "sight",
+    "name": "孜珠寺",
+    "cityId": "changdu",
+    "area": "scenic",
+    "address": "昌都·孜珠寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "孜珠寺"
+    ],
+    "reason": "孜珠寺是昌都具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changdu_f2",
+    "category": "food",
+    "name": "昌都加加面",
+    "cityId": "changdu",
+    "area": "center",
+    "address": "昌都·昌都加加面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "昌都加加面"
+    ],
+    "reason": "昌都加加面体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changdu_f3",
+    "category": "food",
+    "name": "类乌齐牦牛肉",
+    "cityId": "changdu",
+    "area": "center",
+    "address": "昌都·类乌齐牦牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "类乌齐牦牛肉"
+    ],
+    "reason": "类乌齐牦牛肉体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changdu_f4",
+    "category": "food",
+    "name": "洛隆糌粑",
+    "cityId": "changdu",
+    "area": "center",
+    "address": "昌都·洛隆糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "洛隆糌粑"
+    ],
+    "reason": "洛隆糌粑体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "changdu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（昌都门店）",
+    "cityId": "changdu",
+    "area": "center",
+    "address": "昌都实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "linzhi_s3",
+    "category": "sight",
+    "name": "巴松措",
+    "cityId": "linzhi",
+    "area": "scenic",
+    "address": "林芝·巴松措",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "巴松措"
+    ],
+    "reason": "巴松措是林芝具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linzhi_s4",
+    "category": "sight",
+    "name": "南伊沟",
+    "cityId": "linzhi",
+    "area": "scenic",
+    "address": "林芝·南伊沟",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "南伊沟"
+    ],
+    "reason": "南伊沟是林芝具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linzhi_f3",
+    "category": "food",
+    "name": "察隅鸡爪谷",
+    "cityId": "linzhi",
+    "area": "center",
+    "address": "林芝·察隅鸡爪谷",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "察隅鸡爪谷"
+    ],
+    "reason": "察隅鸡爪谷体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linzhi_f4",
+    "category": "food",
+    "name": "波密野生菌",
+    "cityId": "linzhi",
+    "area": "center",
+    "address": "林芝·波密野生菌",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "波密野生菌"
+    ],
+    "reason": "波密野生菌体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "linzhi_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（林芝门店）",
+    "cityId": "linzhi",
+    "area": "center",
+    "address": "林芝实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shannan_s3",
+    "category": "sight",
+    "name": "桑耶寺",
+    "cityId": "shannan",
+    "area": "scenic",
+    "address": "山南·桑耶寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "桑耶寺"
+    ],
+    "reason": "桑耶寺是山南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shannan_s4",
+    "category": "sight",
+    "name": "昌珠寺",
+    "cityId": "shannan",
+    "area": "scenic",
+    "address": "山南·昌珠寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "昌珠寺"
+    ],
+    "reason": "昌珠寺是山南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shannan_f3",
+    "category": "food",
+    "name": "琼结牦牛肉",
+    "cityId": "shannan",
+    "area": "center",
+    "address": "山南·琼结牦牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "琼结牦牛肉"
+    ],
+    "reason": "琼结牦牛肉体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shannan_f4",
+    "category": "food",
+    "name": "浪卡子干酪",
+    "cityId": "shannan",
+    "area": "center",
+    "address": "山南·浪卡子干酪",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "浪卡子干酪"
+    ],
+    "reason": "浪卡子干酪体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shannan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（山南门店）",
+    "cityId": "shannan",
+    "area": "center",
+    "address": "山南实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "naqu_s3",
+    "category": "sight",
+    "name": "萨普神山",
+    "cityId": "naqu",
+    "area": "scenic",
+    "address": "那曲·萨普神山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "萨普神山"
+    ],
+    "reason": "萨普神山是那曲具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "naqu_s4",
+    "category": "sight",
+    "name": "色林错",
+    "cityId": "naqu",
+    "area": "scenic",
+    "address": "那曲·色林错",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "色林错"
+    ],
+    "reason": "色林错是那曲具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "naqu_f2",
+    "category": "food",
+    "name": "那曲风干牦牛肉",
+    "cityId": "naqu",
+    "area": "center",
+    "address": "那曲·那曲风干牦牛肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "那曲风干牦牛肉"
+    ],
+    "reason": "那曲风干牦牛肉体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "naqu_f3",
+    "category": "food",
+    "name": "藏北酸奶",
+    "cityId": "naqu",
+    "area": "center",
+    "address": "那曲·藏北酸奶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "藏北酸奶"
+    ],
+    "reason": "藏北酸奶体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "naqu_f4",
+    "category": "food",
+    "name": "安多藏包",
+    "cityId": "naqu",
+    "area": "center",
+    "address": "那曲·安多藏包",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "安多藏包"
+    ],
+    "reason": "安多藏包体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "naqu_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（那曲门店）",
+    "cityId": "naqu",
+    "area": "center",
+    "address": "那曲实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ali_s3",
+    "category": "sight",
+    "name": "玛旁雍措",
+    "cityId": "ali",
+    "area": "scenic",
+    "address": "阿里地区·玛旁雍措",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "玛旁雍措"
+    ],
+    "reason": "玛旁雍措是阿里地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ali_s4",
+    "category": "sight",
+    "name": "札达土林",
+    "cityId": "ali",
+    "area": "scenic",
+    "address": "阿里地区·札达土林",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "札达土林"
+    ],
+    "reason": "札达土林是阿里地区具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ali_f2",
+    "category": "food",
+    "name": "阿里风干肉",
+    "cityId": "ali",
+    "area": "center",
+    "address": "阿里地区·阿里风干肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "阿里风干肉"
+    ],
+    "reason": "阿里风干肉体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ali_f3",
+    "category": "food",
+    "name": "普兰藏餐",
+    "cityId": "ali",
+    "area": "center",
+    "address": "阿里地区·普兰藏餐",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "普兰藏餐"
+    ],
+    "reason": "普兰藏餐体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ali_f4",
+    "category": "food",
+    "name": "札达糌粑",
+    "cityId": "ali",
+    "area": "center",
+    "address": "阿里地区·札达糌粑",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "札达糌粑"
+    ],
+    "reason": "札达糌粑体现西藏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ali_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（阿里地区门店）",
+    "cityId": "ali",
+    "area": "center",
+    "address": "阿里地区实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "tongchuan_s3",
+    "category": "sight",
+    "name": "耀州窑博物馆",
+    "cityId": "tongchuan",
+    "area": "scenic",
+    "address": "铜川·耀州窑博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "耀州窑博物馆"
+    ],
+    "reason": "耀州窑博物馆是铜川具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongchuan_s4",
+    "category": "sight",
+    "name": "陈炉古镇",
+    "cityId": "tongchuan",
+    "area": "scenic",
+    "address": "铜川·陈炉古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "陈炉古镇"
+    ],
+    "reason": "陈炉古镇是铜川具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongchuan_f3",
+    "category": "food",
+    "name": "印台驴蹄子面",
+    "cityId": "tongchuan",
+    "area": "center",
+    "address": "铜川·印台驴蹄子面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "印台驴蹄子面"
+    ],
+    "reason": "印台驴蹄子面体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongchuan_f4",
+    "category": "food",
+    "name": "宜君耳朵套",
+    "cityId": "tongchuan",
+    "area": "center",
+    "address": "铜川·宜君耳朵套",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宜君耳朵套"
+    ],
+    "reason": "宜君耳朵套体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "tongchuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（铜川门店）",
+    "cityId": "tongchuan",
+    "area": "center",
+    "address": "铜川实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "baoji_s3",
+    "category": "sight",
+    "name": "宝鸡青铜器博物院",
+    "cityId": "baoji",
+    "area": "scenic",
+    "address": "宝鸡·宝鸡青铜器博物院",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宝鸡青铜器博物院"
+    ],
+    "reason": "宝鸡青铜器博物院是宝鸡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoji_s4",
+    "category": "sight",
+    "name": "关山草原",
+    "cityId": "baoji",
+    "area": "scenic",
+    "address": "宝鸡·关山草原",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "关山草原"
+    ],
+    "reason": "关山草原是宝鸡具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoji_f3",
+    "category": "food",
+    "name": "宝鸡豆花泡馍",
+    "cityId": "baoji",
+    "area": "center",
+    "address": "宝鸡·宝鸡豆花泡馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宝鸡豆花泡馍"
+    ],
+    "reason": "宝鸡豆花泡馍体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoji_f4",
+    "category": "food",
+    "name": "陇县马蹄酥",
+    "cityId": "baoji",
+    "area": "center",
+    "address": "宝鸡·陇县马蹄酥",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "陇县马蹄酥"
+    ],
+    "reason": "陇县马蹄酥体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "baoji_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（宝鸡门店）",
+    "cityId": "baoji",
+    "area": "center",
+    "address": "宝鸡实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "xianyang_s3",
+    "category": "sight",
+    "name": "茂陵博物馆",
+    "cityId": "xianyang",
+    "area": "scenic",
+    "address": "咸阳·茂陵博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "茂陵博物馆"
+    ],
+    "reason": "茂陵博物馆是咸阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianyang_s4",
+    "category": "sight",
+    "name": "袁家村",
+    "cityId": "xianyang",
+    "area": "scenic",
+    "address": "咸阳·袁家村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "袁家村"
+    ],
+    "reason": "袁家村是咸阳具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianyang_f3",
+    "category": "food",
+    "name": "礼泉烙面",
+    "cityId": "xianyang",
+    "area": "center",
+    "address": "咸阳·礼泉烙面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "礼泉烙面"
+    ],
+    "reason": "礼泉烙面体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianyang_f4",
+    "category": "food",
+    "name": "三原蓼花糖",
+    "cityId": "xianyang",
+    "area": "center",
+    "address": "咸阳·三原蓼花糖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "三原蓼花糖"
+    ],
+    "reason": "三原蓼花糖体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "xianyang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（咸阳门店）",
+    "cityId": "xianyang",
+    "area": "center",
+    "address": "咸阳实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "weinan_s3",
+    "category": "sight",
+    "name": "党家村",
+    "cityId": "weinan",
+    "area": "scenic",
+    "address": "渭南·党家村",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "党家村"
+    ],
+    "reason": "党家村是渭南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weinan_s4",
+    "category": "sight",
+    "name": "洽川湿地",
+    "cityId": "weinan",
+    "area": "scenic",
+    "address": "渭南·洽川湿地",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "洽川湿地"
+    ],
+    "reason": "洽川湿地是渭南具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weinan_f3",
+    "category": "food",
+    "name": "合阳踅面",
+    "cityId": "weinan",
+    "area": "center",
+    "address": "渭南·合阳踅面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "合阳踅面"
+    ],
+    "reason": "合阳踅面体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weinan_f4",
+    "category": "food",
+    "name": "澄城麦子泡",
+    "cityId": "weinan",
+    "area": "center",
+    "address": "渭南·澄城麦子泡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "澄城麦子泡"
+    ],
+    "reason": "澄城麦子泡体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "weinan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（渭南门店）",
+    "cityId": "weinan",
+    "area": "center",
+    "address": "渭南实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yanan_s3",
+    "category": "sight",
+    "name": "宝塔山",
+    "cityId": "yanan",
+    "area": "scenic",
+    "address": "延安·宝塔山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宝塔山"
+    ],
+    "reason": "宝塔山是延安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanan_s4",
+    "category": "sight",
+    "name": "枣园革命旧址",
+    "cityId": "yanan",
+    "area": "scenic",
+    "address": "延安·枣园革命旧址",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "枣园革命旧址"
+    ],
+    "reason": "枣园革命旧址是延安具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanan_f3",
+    "category": "food",
+    "name": "延安香菇面",
+    "cityId": "yanan",
+    "area": "center",
+    "address": "延安·延安香菇面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "延安香菇面"
+    ],
+    "reason": "延安香菇面体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanan_f4",
+    "category": "food",
+    "name": "志丹剁荞面",
+    "cityId": "yanan",
+    "area": "center",
+    "address": "延安·志丹剁荞面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "志丹剁荞面"
+    ],
+    "reason": "志丹剁荞面体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yanan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（延安门店）",
+    "cityId": "yanan",
+    "area": "center",
+    "address": "延安实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "hanzhong_s3",
+    "category": "sight",
+    "name": "石门栈道",
+    "cityId": "hanzhong",
+    "area": "scenic",
+    "address": "汉中·石门栈道",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "石门栈道"
+    ],
+    "reason": "石门栈道是汉中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hanzhong_s4",
+    "category": "sight",
+    "name": "兴汉胜境",
+    "cityId": "hanzhong",
+    "area": "scenic",
+    "address": "汉中·兴汉胜境",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "兴汉胜境"
+    ],
+    "reason": "兴汉胜境是汉中具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hanzhong_f3",
+    "category": "food",
+    "name": "宁强核桃馍",
+    "cityId": "hanzhong",
+    "area": "center",
+    "address": "汉中·宁强核桃馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "宁强核桃馍"
+    ],
+    "reason": "宁强核桃馍体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hanzhong_f4",
+    "category": "food",
+    "name": "镇巴腊肉",
+    "cityId": "hanzhong",
+    "area": "center",
+    "address": "汉中·镇巴腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇巴腊肉"
+    ],
+    "reason": "镇巴腊肉体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "hanzhong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（汉中门店）",
+    "cityId": "hanzhong",
+    "area": "center",
+    "address": "汉中实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yulin_sn_s3",
+    "category": "sight",
+    "name": "统万城",
+    "cityId": "yulin_sn",
+    "area": "scenic",
+    "address": "榆林·统万城",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "统万城"
+    ],
+    "reason": "统万城是榆林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_sn_s4",
+    "category": "sight",
+    "name": "佳县白云山",
+    "cityId": "yulin_sn",
+    "area": "scenic",
+    "address": "榆林·佳县白云山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "佳县白云山"
+    ],
+    "reason": "佳县白云山是榆林具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_sn_f3",
+    "category": "food",
+    "name": "绥德油旋",
+    "cityId": "yulin_sn",
+    "area": "center",
+    "address": "榆林·绥德油旋",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "绥德油旋"
+    ],
+    "reason": "绥德油旋体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_sn_f4",
+    "category": "food",
+    "name": "米脂驴板肠",
+    "cityId": "yulin_sn",
+    "area": "center",
+    "address": "榆林·米脂驴板肠",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "米脂驴板肠"
+    ],
+    "reason": "米脂驴板肠体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yulin_sn_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（榆林门店）",
+    "cityId": "yulin_sn",
+    "area": "center",
+    "address": "榆林实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "ankang_s3",
+    "category": "sight",
+    "name": "香溪洞",
+    "cityId": "ankang",
+    "area": "scenic",
+    "address": "安康·香溪洞",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "香溪洞"
+    ],
+    "reason": "香溪洞是安康具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ankang_s4",
+    "category": "sight",
+    "name": "蜀河古镇",
+    "cityId": "ankang",
+    "area": "scenic",
+    "address": "安康·蜀河古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "蜀河古镇"
+    ],
+    "reason": "蜀河古镇是安康具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ankang_f3",
+    "category": "food",
+    "name": "汉阴炕炕馍",
+    "cityId": "ankang",
+    "area": "center",
+    "address": "安康·汉阴炕炕馍",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "汉阴炕炕馍"
+    ],
+    "reason": "汉阴炕炕馍体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ankang_f4",
+    "category": "food",
+    "name": "石泉鬼谷子腊肉",
+    "cityId": "ankang",
+    "area": "center",
+    "address": "安康·石泉鬼谷子腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "石泉鬼谷子腊肉"
+    ],
+    "reason": "石泉鬼谷子腊肉体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "ankang_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（安康门店）",
+    "cityId": "ankang",
+    "area": "center",
+    "address": "安康实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shangluo_s3",
+    "category": "sight",
+    "name": "棣花古镇",
+    "cityId": "shangluo",
+    "area": "scenic",
+    "address": "商洛·棣花古镇",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "棣花古镇"
+    ],
+    "reason": "棣花古镇是商洛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangluo_s4",
+    "category": "sight",
+    "name": "天竺山",
+    "cityId": "shangluo",
+    "area": "scenic",
+    "address": "商洛·天竺山",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "天竺山"
+    ],
+    "reason": "天竺山是商洛具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangluo_f3",
+    "category": "food",
+    "name": "商芝肉",
+    "cityId": "shangluo",
+    "area": "center",
+    "address": "商洛·商芝肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "商芝肉"
+    ],
+    "reason": "商芝肉体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangluo_f4",
+    "category": "food",
+    "name": "镇安腊肉",
+    "cityId": "shangluo",
+    "area": "center",
+    "address": "商洛·镇安腊肉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "镇安腊肉"
+    ],
+    "reason": "镇安腊肉体现陕西地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shangluo_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（商洛门店）",
+    "cityId": "shangluo",
+    "area": "center",
+    "address": "商洛实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "yinchuan_s3",
+    "category": "sight",
+    "name": "宁夏博物馆",
+    "cityId": "yinchuan",
+    "area": "scenic",
+    "address": "银川·宁夏博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "宁夏博物馆"
+    ],
+    "reason": "宁夏博物馆是银川具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yinchuan_s4",
+    "category": "sight",
+    "name": "贺兰山岩画",
+    "cityId": "yinchuan",
+    "area": "scenic",
+    "address": "银川·贺兰山岩画",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "贺兰山岩画"
+    ],
+    "reason": "贺兰山岩画是银川具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yinchuan_f3",
+    "category": "food",
+    "name": "银川辣糊糊",
+    "cityId": "yinchuan",
+    "area": "center",
+    "address": "银川·银川辣糊糊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "银川辣糊糊"
+    ],
+    "reason": "银川辣糊糊体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yinchuan_f4",
+    "category": "food",
+    "name": "银川羊肉老搓面",
+    "cityId": "yinchuan",
+    "area": "center",
+    "address": "银川·银川羊肉老搓面",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "银川羊肉老搓面"
+    ],
+    "reason": "银川羊肉老搓面体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "yinchuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（银川门店）",
+    "cityId": "yinchuan",
+    "area": "center",
+    "address": "银川实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "shizuishan_s3",
+    "category": "sight",
+    "name": "星海湖",
+    "cityId": "shizuishan",
+    "area": "scenic",
+    "address": "石嘴山·星海湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "星海湖"
+    ],
+    "reason": "星海湖是石嘴山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shizuishan_s4",
+    "category": "sight",
+    "name": "石嘴山博物馆",
+    "cityId": "shizuishan",
+    "area": "scenic",
+    "address": "石嘴山·石嘴山博物馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "石嘴山博物馆"
+    ],
+    "reason": "石嘴山博物馆是石嘴山具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shizuishan_f3",
+    "category": "food",
+    "name": "平罗冷串",
+    "cityId": "shizuishan",
+    "area": "center",
+    "address": "石嘴山·平罗冷串",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "平罗冷串"
+    ],
+    "reason": "平罗冷串体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shizuishan_f4",
+    "category": "food",
+    "name": "惠农油香",
+    "cityId": "shizuishan",
+    "area": "center",
+    "address": "石嘴山·惠农油香",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "惠农油香"
+    ],
+    "reason": "惠农油香体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "shizuishan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（石嘴山门店）",
+    "cityId": "shizuishan",
+    "area": "center",
+    "address": "石嘴山实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "wuzhong_s3",
+    "category": "sight",
+    "name": "中华黄河楼",
+    "cityId": "wuzhong",
+    "area": "scenic",
+    "address": "吴忠·中华黄河楼",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "中华黄河楼"
+    ],
+    "reason": "中华黄河楼是吴忠具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhong_s4",
+    "category": "sight",
+    "name": "哈巴湖",
+    "cityId": "wuzhong",
+    "area": "scenic",
+    "address": "吴忠·哈巴湖",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "哈巴湖"
+    ],
+    "reason": "哈巴湖是吴忠具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhong_f3",
+    "category": "food",
+    "name": "吴忠早茶",
+    "cityId": "wuzhong",
+    "area": "center",
+    "address": "吴忠·吴忠早茶",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "吴忠早茶"
+    ],
+    "reason": "吴忠早茶体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhong_f4",
+    "category": "food",
+    "name": "盐池滩羊",
+    "cityId": "wuzhong",
+    "area": "center",
+    "address": "吴忠·盐池滩羊",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "盐池滩羊"
+    ],
+    "reason": "盐池滩羊体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "wuzhong_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（吴忠门店）",
+    "cityId": "wuzhong",
+    "area": "center",
+    "address": "吴忠实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "guyuan_s3",
+    "category": "sight",
+    "name": "六盘山红军长征纪念馆",
+    "cityId": "guyuan",
+    "area": "scenic",
+    "address": "固原·六盘山红军长征纪念馆",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "六盘山红军长征纪念馆"
+    ],
+    "reason": "六盘山红军长征纪念馆是固原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guyuan_s4",
+    "category": "sight",
+    "name": "火石寨",
+    "cityId": "guyuan",
+    "area": "scenic",
+    "address": "固原·火石寨",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "火石寨"
+    ],
+    "reason": "火石寨是固原具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guyuan_f3",
+    "category": "food",
+    "name": "固原燕面揉揉",
+    "cityId": "guyuan",
+    "area": "center",
+    "address": "固原·固原燕面揉揉",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "固原燕面揉揉"
+    ],
+    "reason": "固原燕面揉揉体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guyuan_f4",
+    "category": "food",
+    "name": "泾源蒸鸡",
+    "cityId": "guyuan",
+    "area": "center",
+    "address": "固原·泾源蒸鸡",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "泾源蒸鸡"
+    ],
+    "reason": "泾源蒸鸡体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "guyuan_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（固原门店）",
+    "cityId": "guyuan",
+    "area": "center",
+    "address": "固原实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
+  },
+  {
+    "id": "zhongwei_s3",
+    "category": "sight",
+    "name": "高庙保安寺",
+    "cityId": "zhongwei",
+    "area": "scenic",
+    "address": "中卫·高庙保安寺",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "高庙保安寺"
+    ],
+    "reason": "高庙保安寺是中卫具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongwei_s4",
+    "category": "sight",
+    "name": "寺口子",
+    "cityId": "zhongwei",
+    "area": "scenic",
+    "address": "中卫·寺口子",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "城市代表性景点",
+        "year": 2026
+      }
+    ],
+    "rating": 4.6,
+    "price": "以景区官方公告为准",
+    "signature": [
+      "寺口子"
+    ],
+    "reason": "寺口子是中卫具有代表性的城市游览地，开放安排以官方公告为准。",
+    "openHours": "以景区官方公告为准",
+    "closedDays": [],
+    "duration": 2,
+    "slot": "morning",
+    "tags": [
+      "城市地标",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongwei_f3",
+    "category": "food",
+    "name": "中卫粉皮",
+    "cityId": "zhongwei",
+    "area": "center",
+    "address": "中卫·中卫粉皮",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "中卫粉皮"
+    ],
+    "reason": "中卫粉皮体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongwei_f4",
+    "category": "food",
+    "name": "海原油香",
+    "cityId": "zhongwei",
+    "area": "center",
+    "address": "中卫·海原油香",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "地方特色风味",
+        "year": 2026
+      }
+    ],
+    "rating": 4.5,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "海原油香"
+    ],
+    "reason": "海原油香体现宁夏地方风味，可在当地正规餐饮门店品尝。",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 1,
+    "slot": "any",
+    "tags": [
+      "地方风味",
+      "编辑精选"
+    ]
+  },
+  {
+    "id": "zhongwei_d2",
+    "category": "drink",
+    "name": "瑞幸咖啡（中卫门店）",
+    "cityId": "zhongwei",
+    "area": "center",
+    "address": "中卫实际营业门店以品牌官方查询为准",
+    "sources": [
+      {
+        "list": "编辑整理",
+        "honor": "全国连锁品牌参考",
+        "year": 2026
+      }
+    ],
+    "rating": 4.4,
+    "price": "以门店实际价格为准",
+    "signature": [
+      "生椰拿铁",
+      "美式咖啡"
+    ],
+    "reason": "连锁咖啡品牌，具体营业门店以品牌官方查询为准",
+    "openHours": "以门店实际营业为准",
+    "closedDays": [],
+    "duration": 0.5,
+    "slot": "afternoon",
+    "tags": [
+      "连锁饮品"
+    ]
   }
 ];
 })();

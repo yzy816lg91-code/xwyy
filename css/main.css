@@ -485,6 +485,8 @@ code { background: rgba(0,0,0,.05); padding: .05rem .35rem; border-radius: 4px; 
 .map-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .map-head h2 { margin: 0 0 .2rem; font-size: 1.3rem; }
 .map-head .muted { margin: 0; font-size: .85rem; }
+.map-head-actions { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.btn-blindbox { font-weight: 600; letter-spacing: .02em; }
 .map-stage { position: relative; margin-top: .8rem; }
 .china-svg { width: 100%; height: auto; max-height: 640px; display: block; }
 /* 地图根组：transform 由 rAF 驱动 flyTo，禁用 CSS transition 避免与 rAF 打架；

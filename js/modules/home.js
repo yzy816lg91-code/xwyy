@@ -381,6 +381,16 @@
     document.getElementById("module-cloud").addEventListener("click", function () { location.hash = "#cloud"; });
     document.getElementById("map-reset").addEventListener("click", resetMap);
     document.getElementById("crumb-country").addEventListener("click", resetMap);
+    document.getElementById("blindbox-btn").addEventListener("click", function () {
+      var all = cities();
+      if (!all.length) return;
+      var pick = all[Math.floor(Math.random() * all.length)];
+      App.toast("🎲 盲盒开启：" + pick.name + "（" + pick.province + "）", 2500);
+      setTimeout(function () {
+        location.hash = "#city";
+        if (App.city && App.city.selectCity) App.city.selectCity(pick.id);
+      }, 600);
+    });
   }
   function build() {
     if (state.built || !md()) return;

@@ -1,4 +1,4 @@
-/* 城市元信息与片区定义（全国 338 城）。数据为编辑精选，榜单信息以各平台官方为准。 */
+/* 城市元信息与片区定义（含港澳台，共 344 城）。 */
 (function () {
   window.DATA = window.DATA || {};
   window.DATA.cities = [
@@ -8789,9 +8789,8 @@
         "hint": "沙坡头景区距市区约30分钟，通湖草原在腾格里沙漠约1小时，建议包车"
       }
     ]
-  }
-,
-{
+  },
+  {
     "id": "tianjin",
     "name": "天津",
     "province": "天津",
@@ -8826,6 +8825,244 @@
         "id": "binhai",
         "name": "滨海-国家海洋博物馆方向",
         "hint": "距市区约1小时，建议地铁9号线转打车或自驾"
+      }
+    ]
+  },
+  {
+    "id": "hongkong",
+    "name": "香港",
+    "province": "香港",
+    "aliases": [
+      "香港",
+      "香港特别行政区",
+      "hk",
+      "hongkong",
+      "hong kong"
+    ],
+    "tagline": "维港天际线与山城街巷，茶餐厅烟火连接中西风味",
+    "heroImageKey": "city_hongkong",
+    "bestSeason": "10-12月、3-4月",
+    "hub": "香港国际机场 / 香港西九龙站 / 港珠澳大桥香港口岸",
+    "areas": [
+      {
+        "id": "hongkong_island",
+        "name": "中环-铜锣湾-太平山片区",
+        "hint": "港岛线、叮叮车与山顶缆车串联"
+      },
+      {
+        "id": "kowloon",
+        "name": "尖沙咀-旺角-西九龙片区",
+        "hint": "尖沙咀海滨适合傍晚与夜景"
+      },
+      {
+        "id": "lantau",
+        "name": "大屿山-迪士尼片区",
+        "hint": "迪士尼建议单独安排一天"
+      },
+      {
+        "id": "new_territories",
+        "name": "新界人文与自然片区",
+        "hint": "远足与郊野行程预留充足交通时间"
+      }
+    ]
+  },
+  {
+    "id": "macau",
+    "name": "澳门",
+    "province": "澳门",
+    "aliases": [
+      "澳门",
+      "澳门特别行政区",
+      "mo",
+      "macau",
+      "macao"
+    ],
+    "tagline": "世界遗产街巷与路氹度假村，粤葡风味在蛋挞香气里相遇",
+    "heroImageKey": "city_macau",
+    "bestSeason": "10-12月、3-4月",
+    "hub": "澳门国际机场 / 港珠澳大桥澳门口岸 / 外港客运码头",
+    "areas": [
+      {
+        "id": "peninsula",
+        "name": "澳门半岛历史城区",
+        "hint": "大三巴、议事亭前地可步行串联"
+      },
+      {
+        "id": "taipa",
+        "name": "氹仔-官也街-路氹城片区",
+        "hint": "官也街与度假村之间可乘轻轨或巴士"
+      },
+      {
+        "id": "coloane",
+        "name": "路环-黑沙-安德鲁总店片区",
+        "hint": "适合半日慢行，巴士往返半岛与氹仔"
+      }
+    ]
+  },
+  {
+    "id": "taipei",
+    "name": "台北",
+    "province": "台湾",
+    "aliases": [
+      "台北",
+      "臺北",
+      "tp",
+      "taipei"
+    ],
+    "tagline": "台北101与故宫珍藏之外，夜市和豆浆店组成日常风景",
+    "heroImageKey": "city_taipei",
+    "bestSeason": "10-12月、3-5月",
+    "hub": "台湾桃园国际机场 / 台北松山机场 / 台北车站",
+    "areas": [
+      {
+        "id": "xinyi",
+        "name": "信义-台北101-象山片区",
+        "hint": "捷运淡水信义线串联，象山适合傍晚"
+      },
+      {
+        "id": "shilin",
+        "name": "士林-故宫-北投片区",
+        "hint": "故宫建议预留半天，士林夜市安排晚间"
+      },
+      {
+        "id": "wanhua",
+        "name": "万华-龙山寺-西门町片区",
+        "hint": "历史街区与商圈可步行串联"
+      },
+      {
+        "id": "zhongzheng",
+        "name": "中正-台北车站-阜杭豆浆片区",
+        "hint": "台铁、高铁与捷运换乘方便"
+      },
+      {
+        "id": "daan",
+        "name": "大安-鼎泰丰信义店片区",
+        "hint": "捷运东门站周边餐饮集中"
+      }
+    ]
+  },
+  {
+    "id": "taichung",
+    "name": "台中",
+    "province": "台湾",
+    "aliases": [
+      "台中",
+      "臺中",
+      "tc",
+      "taichung"
+    ],
+    "tagline": "歌剧院建筑、高美湿地夕照与珍珠奶茶的城市日常",
+    "heroImageKey": "city_taichung",
+    "bestSeason": "10-12月、3-5月",
+    "hub": "台中国际机场 / 高铁台中站 / 台铁台中车站",
+    "areas": [
+      {
+        "id": "central",
+        "name": "中区-宫原眼科-旧城区",
+        "hint": "旧火车站周边适合步行"
+      },
+      {
+        "id": "xitun",
+        "name": "西屯-歌剧院-逢甲片区",
+        "hint": "逢甲夜市安排晚间"
+      },
+      {
+        "id": "nantun",
+        "name": "南屯-彩虹眷村片区",
+        "hint": "可搭公交或出租车前往"
+      },
+      {
+        "id": "qingshui",
+        "name": "清水-高美湿地片区",
+        "hint": "湿地风大，日落前预留交通时间"
+      },
+      {
+        "id": "fengyuan",
+        "name": "丰原-庙东夜市片区",
+        "hint": "台铁丰原车站周边可步行逛夜市"
+      },
+      {
+        "id": "west",
+        "name": "西区-春水堂四维店片区",
+        "hint": "市区公交或出租车前往"
+      }
+    ]
+  },
+  {
+    "id": "kaohsiung",
+    "name": "高雄",
+    "province": "台湾",
+    "aliases": [
+      "高雄",
+      "kh",
+      "kaohsiung"
+    ],
+    "tagline": "港都海风穿过驳二与爱河，奶茶和夜市有南台湾的热情",
+    "heroImageKey": "city_kaohsiung",
+    "bestSeason": "10月至次年3月",
+    "hub": "高雄国际机场 / 高铁左营站 / 高雄车站",
+    "areas": [
+      {
+        "id": "yancheng",
+        "name": "盐埕-驳二-爱河片区",
+        "hint": "轻轨与步行串联港区景点"
+      },
+      {
+        "id": "xinxing",
+        "name": "新兴-六合夜市-美丽岛片区",
+        "hint": "捷运红线与橘线交会"
+      },
+      {
+        "id": "qijin",
+        "name": "旗津半岛片区",
+        "hint": "鼓山轮渡站乘渡轮前往"
+      },
+      {
+        "id": "zuoying",
+        "name": "左营-莲池潭片区",
+        "hint": "高铁左营站与台铁新左营站共构"
+      },
+      {
+        "id": "lingya",
+        "name": "苓雅-白糖粿-城市街区",
+        "hint": "可搭捷运或公交前往"
+      }
+    ]
+  },
+  {
+    "id": "tainan",
+    "name": "台南",
+    "province": "台湾",
+    "aliases": [
+      "台南",
+      "臺南",
+      "tn",
+      "tainan"
+    ],
+    "tagline": "古城庙宇与安平夕照，牛肉汤和冬瓜茶慢调出府城滋味",
+    "heroImageKey": "city_tainan",
+    "bestSeason": "10月至次年3月",
+    "hub": "台南机场 / 高铁台南站 / 台铁台南车站",
+    "areas": [
+      {
+        "id": "westcentral",
+        "name": "中西区-赤崁楼-国华街片区",
+        "hint": "古蹟与小吃密集，适合步行"
+      },
+      {
+        "id": "anping",
+        "name": "安平古堡-安平老街片区",
+        "hint": "傍晚可看渔光岛与安平夕照"
+      },
+      {
+        "id": "annan",
+        "name": "安南-四草绿色隧道片区",
+        "hint": "建议预留半日并留意船班"
+      },
+      {
+        "id": "east",
+        "name": "东区-台南车站-成功大学片区",
+        "hint": "台铁与市区公交换乘便利"
       }
     ]
   }
