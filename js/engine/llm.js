@@ -97,7 +97,9 @@
   }
 
   function generate(params) {
-    var base = App.engine.generate(params);
+    var base;
+    try { base = App.engine.generate(params); }
+    catch (err) { return Promise.reject(err); }
     var cfg = App.store.getLLM();
     if (!cfg.enabled || !cfg.apiKey) return Promise.resolve(base);
 
