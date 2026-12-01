@@ -23,22 +23,41 @@
   function $(id) { return document.getElementById(id); }
   function cityName(id) { var c = window.DATA.cities.find(function (x) { return x.id === id; }); return c ? c.name : id; }
 
-  function fillCities(sel, chosen) {
-    sel.innerHTML = "";
-    var byProv = {};
-    window.DATA.cities.forEach(function (c) { (byProv[c.province] = byProv[c.province] || []).push(c); });
-    Object.keys(byProv).sort(function (a, b) { return a.localeCompare(b, "zh"); }).forEach(function (prov) {
-      var grp = U.h("optgroup", { label: prov });
-      byProv[prov].forEach(function (c) { grp.appendChild(U.h("option", { value: c.id }, c.name)); });
-      sel.appendChild(grp);
+  function fillCities(chosenFrom, chosenTo) {
+    var dl = $("city-suggest");
+    if (!dl) return;
+    dl.innerHTML = "";
+    window.DATA.cities.forEach(function (c) {
+      var o = U.h("option", { value: c.id, label: c.name + " · " + c.province });
+      dl.appendChild(o);
     });
-    sel.value = chosen;
+    /* 出发城市：优先按 id 找，其次按中文名找 */
+    var fromInput = $("from-city");
+    var toInput = $("to-city");
+    if (fromInput && chosenFrom) fromInput.value = resolveCity(chosenFrom);
+    if (toInput && chosenTo) toInput.value = resolveCity(chosenTo);
+  }
+
+  /* 兼容旧 id、中文名、自由文本：如果在已知列表里匹配到，返回 id；否则原样返回用户输入 */
+  function resolveCity(raw) {
+    if (!raw) return raw || "";
+    if (window.DATA.cities.find(function (c) { return c.id === raw; })) return raw;
+    var hit = window.DATA.cities.find(function (c) { return c.name === raw || c.name + " · " + c.province === raw; });
+    return hit ? hit.id : raw;
+  }
+
+  /* 读表单值：尽量解析成城市 id，实在解析不到保留用户输入（引擎层会处理） */
+  function readCity(input) {
+    var v = (input.value || "").trim();
+    if (!v) return v;
+    var hit = window.DATA.cities.find(function (c) { return c.id === v || c.name === v; });
+    return hit ? hit.id : v;
   }
 
   function readParams() {
     return {
-      fromCity: $("from-city").value,
-      toCity: $("to-city").value,
+      fromCity: readCity($("from-city")),
+      toCity: readCity($("to-city")),
       startDate: $("start-date").value || U.todayStr(),
       days: U.clamp(parseInt($("days").value, 10) || 3, 1, 7),
       pace: $("pace").value,
@@ -268,14 +287,12 @@
   }
 
   function refresh() {
-    fillCities($("from-city"), $("from-city").value || "beijing");
-    fillCities($("to-city"), $("to-city").value || "chengdu");
+    fillCities($("from-city") ? $("from-city").value || "beijing" : "beijing", $("to-city") ? $("to-city").value || "chengdu" : "chengdu");
     renderHistory();
   }
 
   function init() {
-    fillCities($("from-city"), "beijing");
-    fillCities($("to-city"), "chengdu");
+    fillCities("beijing", "chengdu");
     var dateInput = $("start-date");
     dateInput.value = U.addDays(U.todayStr(), 7);
     dateInput.min = U.todayStr();

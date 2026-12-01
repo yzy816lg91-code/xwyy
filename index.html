@@ -6,7 +6,7 @@
   <title>寻味云游 · 吃喝玩乐推荐与云游四方</title>
   <meta name="description" content="聚合高德扫街榜、美团必吃榜等榜单的吃喝玩乐推荐，智能攻略生成，以及博物馆云游系列。" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8632b'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%E5%AF%BB%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="css/main.css?v=c83b4f7be11" />
+  <link rel="stylesheet" href="css/main.css?v=cb9312efaf2" />
   <link rel="stylesheet" href="css/print.css" media="print" />
 </head>
 <body>
@@ -164,8 +164,9 @@
         <h2>智能攻略生成</h2>
         <p class="muted">输入出发城市、游玩城市与时间，自动生成逐日攻略，可导出 Markdown / 打印，或导入日历。</p>
         <form id="planner-form" class="planner-form">
-          <label>出发城市<select id="from-city" required></select></label>
-          <label>游玩城市<select id="to-city" required></select></label>
+          <label>出发城市<input type="text" id="from-city" list="city-suggest" autocomplete="off" placeholder="可选择或自由输入" required /></label>
+          <label>游玩城市<input type="text" id="to-city" list="city-suggest" autocomplete="off" placeholder="可选择或自由输入" required /></label>
+          <datalist id="city-suggest"></datalist>
           <label>出发日期<input type="date" id="start-date" required /></label>
           <label>游玩天数<input type="number" id="days" min="1" max="7" value="3" required /></label>
           <label>节奏
@@ -333,31 +334,31 @@
   <script>
     window.XWYY_CONFIG = { remoteBase: "https://cdn.jsdelivr.net/gh/yzy816lg91-code/xwyy@main/data/" };
   </script>
-  <script defer src="js/data/version.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/cities.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/pois.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/hotels.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/schedules.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/exhibitions.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/transport.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/images.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/china-map.js?v=c83b4f7be11"></script>
-  <script defer src="js/data/china-cities-map.js?v=c83b4f7be11"></script>
-  <script defer src="js/core/loader.js?v=c83b4f7be11"></script>
-  <script defer src="js/core/store.js?v=c83b4f7be11"></script>
-  <script defer src="js/core/utils.js?v=c83b4f7be11"></script>
-  <script defer src="js/core/ics.js?v=c83b4f7be11"></script>
-  <script defer src="js/core/exporter.js?v=c83b4f7be11"></script>
-  <script defer src="js/engine/itinerary.js?v=c83b4f7be11"></script>
-  <script defer src="js/engine/llm.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/city.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/planner.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/cloud.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/home.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/admin.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/search.js?v=c83b4f7be11"></script>
-  <script defer src="js/modules/favorites.js?v=c83b4f7be11"></script>
-  <script defer src="js/app.js?v=c83b4f7be11"></script>
+  <script defer src="js/data/version.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/cities.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/pois.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/hotels.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/schedules.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/exhibitions.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/transport.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/images.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/china-map.js?v=cb9312efaf2"></script>
+  <script defer src="js/data/china-cities-map.js?v=cb9312efaf2"></script>
+  <script defer src="js/core/loader.js?v=cb9312efaf2"></script>
+  <script defer src="js/core/store.js?v=cb9312efaf2"></script>
+  <script defer src="js/core/utils.js?v=cb9312efaf2"></script>
+  <script defer src="js/core/ics.js?v=cb9312efaf2"></script>
+  <script defer src="js/core/exporter.js?v=cb9312efaf2"></script>
+  <script defer src="js/engine/itinerary.js?v=cb9312efaf2"></script>
+  <script defer src="js/engine/llm.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/city.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/planner.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/cloud.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/home.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/admin.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/search.js?v=cb9312efaf2"></script>
+  <script defer src="js/modules/favorites.js?v=cb9312efaf2"></script>
+  <script defer src="js/app.js?v=cb9312efaf2"></script>
   <script>
     /* 动态视图图片统一使用异步解码；未声明加载策略的图片均为非首屏内容。 */
     (function () {
