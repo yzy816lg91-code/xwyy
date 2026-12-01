@@ -54,6 +54,57 @@
     $("preference").value = p.preference;
   }
 
+  /* ---------- 分享链接：把生成条件编码进 #planner?...，打开后自动还原 ---------- */
+  function hashParams() {
+    var h = location.hash || "";
+    var i = h.indexOf("?");
+    if (i < 0) return null;
+    var out = {};
+    h.slice(i + 1).split("&").forEach(function (kv) {
+      if (!kv) return;
+      var p = kv.split("=");
+      try { out[decodeURIComponent(p[0])] = decodeURIComponent(p[1] || ""); } catch (e) { /* 忽略坏参数 */ }
+    });
+    return out;
+  }
+  function shareUrl(p) {
+    var q = [
+      "from=" + encodeURIComponent(p.fromCity),
+      "to=" + encodeURIComponent(p.toCity),
+      "date=" + encodeURIComponent(p.startDate),
+      "days=" + encodeURIComponent(p.days),
+      "pace=" + encodeURIComponent(p.pace),
+      "pref=" + encodeURIComponent(p.preference)
+    ].join("&");
+    return location.origin + location.pathname + "#planner?" + q;
+  }
+  function copyShare() {
+    var p = current && current.params ? current.params : readParams();
+    var url = shareUrl(p);
+    function done(ok) {
+      App.toast(ok ? "攻略链接已复制，发给朋友即可还原条件" : "复制失败，请手动复制地址栏链接");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { legacyCopy(url, done); });
+    } else {
+      legacyCopy(url, done);
+    }
+  }
+  function legacyCopy(text, done) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      done(ok);
+    } catch (e) { done(false); }
+  }
+
   function setStatus(html) {
     var el = $("planner-status");
     if (!html) { el.hidden = true; el.innerHTML = ""; return; }
@@ -113,6 +164,7 @@
         (PACE_LABEL[p.pace] || p.pace) + "节奏 ｜ " + (PREF_LABEL[p.preference] || p.preference)),
       U.h("span", { class: "source-badge " + (p.source === "llm" ? "source-llm" : "source-builtin") }, p.source === "llm" ? "大模型增强" : "内置行程引擎"),
       U.h("div", { class: "itin-actions" }, [
+        U.h("button", { class: "btn-ghost", onclick: copyShare }, "复制攻略链接"),
         U.h("button", { class: "btn-primary", onclick: function () { App.exporter.downloadMarkdown(itin); App.toast("Markdown 已导出"); } }, "导出 Markdown"),
         U.h("button", { class: "btn-ghost", onclick: function () { App.exporter.print(); } }, "打印 / PDF"),
         U.h("button", { class: "btn-ghost", onclick: function () { App.ics.download(itin); App.toast("日历文件已导出，可导入系统日历"); } }, "导入日历（.ics）")
@@ -192,23 +244,26 @@
     btn.disabled = true;
     var llmOn = App.store.getLLM().enabled;
     setStatus('<span class="spinner"></span> ' + (llmOn ? "大模型生成中，最长约 60 秒，失败将自动回退内置引擎…" : "内置引擎生成中…"));
-    App.llm.generate(params).then(function (itin) {
+    Promise.resolve().then(function () {
+      return App.llm.generate(params);
+    }).then(function (itin) {
       render(itin);
       learnFromItin(itin);
       App.store.addHistory(itin);
       renderHistory();
-      setStatus("");
-      btn.disabled = false;
       $("itinerary-result").scrollIntoView({ behavior: "smooth" });
     }).catch(function () {
-      var itin = App.engine.generate(params);
+      var itin;
+      try { itin = App.engine.generate(params); }
+      catch (e) { App.toast("生成失败，请检查出发/到达城市与日期后重试"); return; }
       render(itin);
       learnFromItin(itin);
       App.store.addHistory(itin);
       renderHistory();
-      setStatus("");
-      btn.disabled = false;
       App.toast("生成异常，已使用内置引擎");
+    }).finally(function () {
+      btn.disabled = false;
+      setStatus("");
     });
   }
 
@@ -226,6 +281,22 @@
     dateInput.min = U.todayStr();
     $("planner-form").addEventListener("submit", onSubmit);
     renderHistory();
+    /* 分享链接：还原条件并用内置引擎生成，避免自动触发可能计费的大模型 */
+    var hp = hashParams();
+    if (hp && hp.to) {
+      fillForm({
+        fromCity: hp.from || "beijing",
+        toCity: hp.to,
+        startDate: hp.date || U.addDays(U.todayStr(), 7),
+        days: U.clamp(parseInt(hp.days, 10) || 3, 1, 7),
+        pace: hp.pace || "standard",
+        preference: hp.pref || "balanced"
+      });
+      try {
+        render(App.engine.generate(readParams()));
+        App.toast("已按分享链接还原攻略条件");
+      } catch (e) { /* 条件异常时保持表单，不打断页面 */ }
+    }
   }
 
   App.planner = { init: init, render: render, refresh: refresh };
