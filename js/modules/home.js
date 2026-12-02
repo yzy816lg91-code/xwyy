@@ -60,13 +60,23 @@
         path.addEventListener("mouseleave", hideTip);
       }
       g.appendChild(path);
+      var tiny = p.key === "香港" || p.key === "澳门";  /* 港澳 path 仅 1~2px，需补热区+可点标签 */
+      if (interactive && tiny) {
+        var hit = svgEl("circle", { cx: p.cx, cy: p.cy, r: p.key === "澳门" ? 11 : 9, class: "province-hit" });
+        hit.addEventListener("click", function (e) { showRipple(e); selectProvince(p.key); });
+        hit.addEventListener("mouseenter", function (e) { showTip(p.name, "点击进入攻略", e); });
+        hit.addEventListener("mousemove", moveTip);
+        hit.addEventListener("mouseleave", hideTip);
+        g.appendChild(hit);
+      }
       if (interactive && !LABEL_HIDE[p.key]) {
         var off = LABEL_OFFSET[p.key] || [0, 0];
         var label = svgEl("text", {
           x: p.cx + off[0], y: p.cy + off[1],
-          class: "province-label" + (LABEL_SMALL[p.key] ? " label-small" : ""), "data-key": p.key
+          class: "province-label" + (LABEL_SMALL[p.key] ? " label-small" : "") + (tiny ? " label-clickable" : ""), "data-key": p.key
         });
         label.textContent = p.key;
+        if (tiny) { label.addEventListener("click", function (e) { showRipple(e); selectProvince(p.key); }); }
         g.appendChild(label);
       }
     });
@@ -280,7 +290,7 @@
     var p = m.provinces.find(function (x) { return x.key === key; });
     if (!p) return;
     var list = citiesOf(key);
-    if (list.length === 1 && key !== "香港" && key !== "澳门" && key !== "台湾") { goCity(list[0].id); return; }  /* 直辖市直达攻略 */
+    if (list.length === 1 && key !== "台湾") { goCity(list[0].id); return; }  /* 单城直达攻略（含港澳；台湾有市界需展开） */
     hideTip();
     if (state.province === key) { resetMap(); return; }  /* 同省二次点击 = 取消 */
 

@@ -524,6 +524,8 @@ code { background: rgba(0,0,0,.05); padding: .05rem .35rem; border-radius: 4px; 
   transition: fill .25s ease, opacity .35s ease;
 }
 .province-label.label-small { font-size: 10.5px; }
+.province-label.label-clickable { pointer-events: all; cursor: pointer; }
+.province-hit { fill: transparent; stroke: none; cursor: pointer; pointer-events: all; }
 .province-label.active { fill: #fff; stroke: rgba(160, 70, 25, .55); }
 .map-root.has-active .province-label:not(.active) { opacity: .35; }
 .province.subdivided { fill: transparent; stroke: none; }
