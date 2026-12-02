@@ -95,6 +95,40 @@ class TestAdapter(unittest.TestCase):
             sync.adapter_cleveland({"data": "oops"}, {"museum": "x"})
 
 
+class TestArtworkAdapter(unittest.TestCase):
+    SRC = {"museum": "克利夫兰艺术博物馆", "country": "美国", "countryCode": "US",
+           "city": "克利夫兰", "name": "官方馆藏", "endpoint": "https://x",
+           "allowedHosts": ["clevelandart.org"]}
+
+    def payload(self):
+        return {"data": [
+            {"id": 1, "title": "普通藏品", "url": "https://clevelandart.org/art/1",
+             "images": {"web": {"url": "https://cdn/x.jpg"}}, "type": "Painting"},
+            {"id": 2, "title": "精选藏品", "url": "https://clevelandart.org/art/2", "is_highlight": True,
+             "images": {"web": {"url": "https://cdn/y.jpg"}}, "type": "Print"},
+            {"id": 3, "title": "无图藏品", "url": "https://clevelandart.org/art/3", "images": {}},
+            {"id": 4, "title": "无链接藏品", "images": {"web": {"url": "https://cdn/z.jpg"}}},
+            {"id": 5, "title": "外域链接", "url": "https://evil.org/art/5",
+             "images": {"web": {"url": "https://cdn/w.jpg"}}},
+        ]}
+
+    def test_filters_and_fields(self):
+        items = sync.adapter_cleveland_artworks(self.payload(), self.SRC)
+        ids = sorted(x["id"] for x in items)
+        self.assertEqual(ids, ["expo_cma_art_1", "expo_cma_art_2"])  # 无图/无链接/外域均被过滤
+        self.assertEqual(items[0]["access"], "online")
+        self.assertEqual(items[0]["platform"], "官方在线馆藏")
+
+    def test_highlight_first(self):
+        items = sync.adapter_cleveland_artworks(self.payload(), self.SRC)
+        self.assertEqual(items[0]["id"], "expo_cma_art_2")
+        self.assertEqual(items[0]["seedPopularity"], 12000)
+
+    def test_rejects_bad_payload(self):
+        with self.assertRaises(sync.SyncError):
+            sync.adapter_cleveland_artworks({"data": 1}, self.SRC)
+
+
 class TestMerge(unittest.TestCase):
     def test_dedupe_and_update(self):
         existing = [

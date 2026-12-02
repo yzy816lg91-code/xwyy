@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "updatedAt": "2026-12-02",
   "channel": "remote",
   "counts": {
@@ -7,7 +7,7 @@
     "pois": 17200,
     "hotels": 2752,
     "schedules": 487,
-    "exhibitions": 56
+    "exhibitions": 68
   },
   "sourceMap": {
     "高德扫街榜": {

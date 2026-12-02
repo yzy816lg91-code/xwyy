@@ -12,6 +12,19 @@
       "locale": "en",
       "maxItems": 6,
       "allowedHosts": ["openaccess-api.clevelandart.org", "digitalarchives.clevelandart.org", "www.clevelandart.org"]
+    },
+    {
+      "id": "cleveland_art",
+      "name": "克利夫兰艺术博物馆开放在线馆藏",
+      "adapter": "cleveland_art",
+      "endpoint": "https://openaccess-api.clevelandart.org/api/artworks?has_image=1&limit=100",
+      "museum": "克利夫兰艺术博物馆",
+      "country": "美国",
+      "countryCode": "US",
+      "city": "克利夫兰",
+      "locale": "en",
+      "maxItems": 12,
+      "allowedHosts": ["clevelandart.org", "www.clevelandart.org", "openaccess-api.clevelandart.org"]
     }
   ]
 }

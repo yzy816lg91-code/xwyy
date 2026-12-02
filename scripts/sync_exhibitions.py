@@ -177,7 +177,55 @@ def adapter_cleveland(payload, source):
     return out
 
 
-ADAPTERS = {"cleveland": adapter_cleveland}
+def adapter_cleveland_artworks(payload, source):
+    """克利夫兰开放在线馆藏（artworks）。与 exhibitions 不同，这里每条是一件可在线看高清图的藏品。
+
+    只收录同时满足：有官方在线详情页（可在线观展）+ 有在线 web 图像（云游可看图）的记录。
+    """
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), list):
+        raise SyncError("克利夫兰馆藏 API 返回结构异常")
+    out = []
+    for item in payload["data"]:
+        if not isinstance(item, dict) or not item.get("id") or not item.get("title"):
+            continue
+        url = safe_text(item.get("url"), 500)
+        if not url or not host_ok(url, source.get("allowedHosts", [])):
+            continue  # 必须有官方在线详情页
+        images = item.get("images") or {}
+        web = (images.get("web") or {}).get("url") or ""
+        if not web:
+            continue  # 必须有在线图像，保证云游可看图
+        highlight = bool(item.get("is_highlight"))
+        out.append({
+            "id": "expo_cma_art_%s" % item["id"],
+            "type": "museum",
+            "region": "overseas",
+            "country": source.get("country", ""),
+            "countryCode": source.get("countryCode", ""),
+            "city": source.get("city", ""),
+            "access": "online",
+            "title": safe_text(item.get("title"), 120),
+            "museum": source.get("museum", ""),
+            "platform": "官方在线馆藏",
+            "launchDate": "",
+            "endDate": "",
+            "languages": [source.get("locale", "en")],
+            "description": safe_text(item.get("description") or item.get("tombstone"), 260) or
+                           "克利夫兰艺术博物馆官方在线馆藏，可在线查看高清图像与作品著录信息。",
+            "tags": ["在线馆藏", safe_text(item.get("type"), 40) or "艺术"],
+            "coverKey": "expo_cma_art_%s" % item["id"],
+            "url": url,
+            "sourceName": source.get("name", ""),
+            "sourceUrl": source.get("endpoint", ""),
+            "verifiedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "seedPopularity": 12000 if highlight else 8000
+        })
+    # 馆方 highlight 优先，其余按 id 稳定排序
+    out.sort(key=lambda r: (0 if r["seedPopularity"] >= 12000 else 1, r["id"]))
+    return out
+
+
+ADAPTERS = {"cleveland": adapter_cleveland, "cleveland_art": adapter_cleveland_artworks}
 
 
 # ---------- 校验 ----------
